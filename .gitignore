@@ -1,0 +1,6 @@
+.env
+.env.*
+refs/
+style-ref-*
+*.key
+node_modules/
