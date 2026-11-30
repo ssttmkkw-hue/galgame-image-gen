@@ -29,3 +29,8 @@
 - 藤丘琴叶由内置 image_gen 生成[全身 v1](../characters/03-kotoha/portraits/fullbody-v1.png)，通过[第十三轮评审](REVIEW-13.md)。以该图局部编辑得到[闭眼开心](../characters/03-kotoha/expressions/happy.png)，通过[第十四轮评审](REVIEW-14.md)。
 - 根目录 [index.html](../index.html) 汇集三位角色的全身及表情 PNG，标注当前通过版和试稿，支持点击放大。
 - 下一轮继续补齐建议表情，优先增加新差分。三人表情齐备后统一修整留白、背景和表情切换时的轻微色差。
+
+## 汐见澪惊讶差分
+
+- 沿用已通过的全身 v2，以内置 image_gen 编辑眉、眼、嘴，生成 1024 × 1536 的[惊讶差分](../characters/02-mio/expressions/surprised.png)。[第十五轮评审](REVIEW-15.md)通过。衣褶明暗的细微差异留待统一修整。
+- 已将惊讶差分加入[静态预览](../index.html)的汐见澪分组。下一轮继续补充三位角色的夏装表情，再统一检查切换对位和色差。
