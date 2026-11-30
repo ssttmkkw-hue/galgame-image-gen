@@ -1,0 +1,47 @@
+{
+  "name": "13_smug_得意",
+  "base": "delivery_1664x2496/雪音/bodies/P03_tender.png",
+  "donor": "sources/face_candidates/yukine/13_smug_得意.png",
+  "output": null,
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.000829815864563,
+        -0.001894296845421195,
+        1.193047046661377
+      ],
+      [
+        0.001894296845421195,
+        1.000829815864563,
+        -0.8736593127250671
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "1690f8eda14b7aca90d6fd455d3fd3de22f9437ae579a6d85bec0d1348aaa25d",
+  "outside_output_sha256": "1690f8eda14b7aca90d6fd455d3fd3de22f9437ae579a6d85bec0d1348aaa25d",
+  "editable_pixels": 37916,
+  "changed_pixels": 37906
+}

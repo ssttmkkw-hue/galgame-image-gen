@@ -1,0 +1,45 @@
+{
+  "name": "14_blink_half_半闭眼",
+  "base": "delivery_1664x2496/若叶/bodies/P03_hip.png",
+  "donor": "sources/face_candidates/wakaba/14_blink_half_半闭眼.png",
+  "output": null,
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        0.9989029169082642,
+        0.005416483618319035,
+        0.6397751569747925
+      ],
+      [
+        -0.005416483618319035,
+        0.9989029169082642,
+        0.9169051647186279
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "a36846ba080bc2851eddb552a29f1cedf56b5dc451ac77d68ec64596b01abaef",
+  "outside_output_sha256": "a36846ba080bc2851eddb552a29f1cedf56b5dc451ac77d68ec64596b01abaef",
+  "editable_pixels": 25324,
+  "changed_pixels": 25323
+}

@@ -1,0 +1,45 @@
+{
+  "name": "14_blink_half_半闭眼",
+  "base": "delivery_1664x2496/紫苑/bodies/P01_daily.png",
+  "donor": "sources/face_candidates/shion/14_blink_half_半闭眼.png",
+  "output": "delivery_1664x2496/紫苑/P01_daily/14_blink_half_半闭眼.png",
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        0.9998447895050049,
+        -0.00011639700824161991,
+        -0.1156025156378746
+      ],
+      [
+        0.00011639700824161991,
+        0.9998447895050049,
+        -0.3457393944263458
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "133861fe13c9eddb451dd26cb692f39d6a042ed5d9b23d4a90ebc82ab222a864",
+  "outside_output_sha256": "133861fe13c9eddb451dd26cb692f39d6a042ed5d9b23d4a90ebc82ab222a864",
+  "editable_pixels": 25324,
+  "changed_pixels": 25304
+}

@@ -1,0 +1,4174 @@
+{
+  "generator": "built-in image_gen",
+  "user_resolution_choice": "preserve native images plus separately upscaled delivery",
+  "delivery_canvas": [
+    1664,
+    2496
+  ],
+  "native_body_canvas": [
+    1024,
+    1536
+  ],
+  "body_upscaled": true,
+  "neutral_expression": "00 = use fixed body, no extra face layer",
+  "sets": {
+    "yukine/native_1024x1536/P01_daily": {
+      "character_name": "雪音",
+      "body": "native_1024x1536/雪音/bodies/P01_daily.png",
+      "canvas": [
+        1024,
+        1536
+      ],
+      "body_upscaled": false,
+      "origin": [
+        360,
+        120
+      ],
+      "expressions": [
+        {
+          "id": "01_soft_轻声开口",
+          "index": 1,
+          "label": "轻声开口",
+          "components": [
+            "mouth"
+          ],
+          "layers": "native_1024x1536/雪音/P01_daily/layers/01_soft_轻声开口",
+          "preview": "native_1024x1536/雪音/P01_daily/01_soft_轻声开口.png",
+          "config": "configs/runtime/native_1024x1536/yukine_P01_daily.json"
+        },
+        {
+          "id": "02_talk_自然说话",
+          "index": 2,
+          "label": "自然说话",
+          "components": [
+            "mouth"
+          ],
+          "layers": "native_1024x1536/雪音/P01_daily/layers/02_talk_自然说话",
+          "preview": "native_1024x1536/雪音/P01_daily/02_talk_自然说话.png",
+          "config": "configs/runtime/native_1024x1536/yukine_P01_daily.json"
+        },
+        {
+          "id": "03_happy_开心回应",
+          "index": 3,
+          "label": "开心回应",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P01_daily/layers/03_happy_开心回应",
+          "preview": "native_1024x1536/雪音/P01_daily/03_happy_开心回应.png",
+          "config": "configs/runtime/native_1024x1536/yukine_P01_daily.json"
+        },
+        {
+          "id": "04_hesitate_犹豫停顿",
+          "index": 4,
+          "label": "犹豫停顿",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P01_daily/layers/04_hesitate_犹豫停顿",
+          "preview": "native_1024x1536/雪音/P01_daily/04_hesitate_犹豫停顿.png",
+          "config": "configs/runtime/native_1024x1536/yukine_P01_daily.json"
+        },
+        {
+          "id": "05_shy_害羞轻语",
+          "index": 5,
+          "label": "害羞轻语",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P01_daily/layers/05_shy_害羞轻语",
+          "preview": "native_1024x1536/雪音/P01_daily/05_shy_害羞轻语.png",
+          "config": "configs/runtime/native_1024x1536/yukine_P01_daily.json"
+        },
+        {
+          "id": "06_explain_认真解释",
+          "index": 6,
+          "label": "认真解释",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P01_daily/layers/06_explain_认真解释",
+          "preview": "native_1024x1536/雪音/P01_daily/06_explain_认真解释.png",
+          "config": "configs/runtime/native_1024x1536/yukine_P01_daily.json"
+        },
+        {
+          "id": "07_angry_生气",
+          "index": 7,
+          "label": "生气",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P01_daily/layers/07_angry_生气",
+          "preview": "native_1024x1536/雪音/P01_daily/07_angry_生气.png",
+          "config": "configs/runtime/native_1024x1536/yukine_P01_daily.json"
+        },
+        {
+          "id": "08_cry_哭泣",
+          "index": 8,
+          "label": "哭泣",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P01_daily/layers/08_cry_哭泣",
+          "preview": "native_1024x1536/雪音/P01_daily/08_cry_哭泣.png",
+          "config": "configs/runtime/native_1024x1536/yukine_P01_daily.json"
+        },
+        {
+          "id": "09_surprise_惊讶",
+          "index": 9,
+          "label": "惊讶",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P01_daily/layers/09_surprise_惊讶",
+          "preview": "native_1024x1536/雪音/P01_daily/09_surprise_惊讶.png",
+          "config": "configs/runtime/native_1024x1536/yukine_P01_daily_surprise.json"
+        },
+        {
+          "id": "10_sad_难过",
+          "index": 10,
+          "label": "难过",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P01_daily/layers/10_sad_难过",
+          "preview": "native_1024x1536/雪音/P01_daily/10_sad_难过.png",
+          "config": "configs/runtime/native_1024x1536/yukine_P01_daily.json"
+        },
+        {
+          "id": "11_worried_担忧",
+          "index": 11,
+          "label": "担忧",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P01_daily/layers/11_worried_担忧",
+          "preview": "native_1024x1536/雪音/P01_daily/11_worried_担忧.png",
+          "config": "configs/runtime/native_1024x1536/yukine_P01_daily.json"
+        },
+        {
+          "id": "12_confused_困惑",
+          "index": 12,
+          "label": "困惑",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P01_daily/layers/12_confused_困惑",
+          "preview": "native_1024x1536/雪音/P01_daily/12_confused_困惑.png",
+          "config": "configs/runtime/native_1024x1536/yukine_P01_daily.json"
+        },
+        {
+          "id": "13_smug_得意",
+          "index": 13,
+          "label": "得意",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P01_daily/layers/13_smug_得意",
+          "preview": "native_1024x1536/雪音/P01_daily/13_smug_得意.png",
+          "config": "configs/runtime/native_1024x1536/yukine_P01_daily.json"
+        },
+        {
+          "id": "14_blink_half_半闭眼",
+          "index": 14,
+          "label": "半闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "native_1024x1536/雪音/P01_daily/layers/14_blink_half_半闭眼",
+          "preview": "native_1024x1536/雪音/P01_daily/14_blink_half_半闭眼.png",
+          "config": "configs/runtime/native_1024x1536/yukine_P01_daily_blink.json"
+        },
+        {
+          "id": "15_blink_closed_闭眼",
+          "index": 15,
+          "label": "闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "native_1024x1536/雪音/P01_daily/layers/15_blink_closed_闭眼",
+          "preview": "native_1024x1536/雪音/P01_daily/15_blink_closed_闭眼.png",
+          "config": "configs/runtime/native_1024x1536/yukine_P01_daily_blink.json"
+        }
+      ]
+    },
+    "yukine/native_1024x1536/P02_think": {
+      "character_name": "雪音",
+      "body": "native_1024x1536/雪音/bodies/P02_think.png",
+      "canvas": [
+        1024,
+        1536
+      ],
+      "body_upscaled": false,
+      "origin": [
+        360,
+        120
+      ],
+      "expressions": [
+        {
+          "id": "01_soft_轻声开口",
+          "index": 1,
+          "label": "轻声开口",
+          "components": [
+            "mouth"
+          ],
+          "layers": "native_1024x1536/雪音/P02_think/layers/01_soft_轻声开口",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P02_think.json"
+        },
+        {
+          "id": "02_talk_自然说话",
+          "index": 2,
+          "label": "自然说话",
+          "components": [
+            "mouth"
+          ],
+          "layers": "native_1024x1536/雪音/P02_think/layers/02_talk_自然说话",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P02_think.json"
+        },
+        {
+          "id": "03_happy_开心回应",
+          "index": 3,
+          "label": "开心回应",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P02_think/layers/03_happy_开心回应",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P02_think.json"
+        },
+        {
+          "id": "04_hesitate_犹豫停顿",
+          "index": 4,
+          "label": "犹豫停顿",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P02_think/layers/04_hesitate_犹豫停顿",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P02_think.json"
+        },
+        {
+          "id": "05_shy_害羞轻语",
+          "index": 5,
+          "label": "害羞轻语",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P02_think/layers/05_shy_害羞轻语",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P02_think.json"
+        },
+        {
+          "id": "06_explain_认真解释",
+          "index": 6,
+          "label": "认真解释",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P02_think/layers/06_explain_认真解释",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P02_think.json"
+        },
+        {
+          "id": "07_angry_生气",
+          "index": 7,
+          "label": "生气",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P02_think/layers/07_angry_生气",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P02_think.json"
+        },
+        {
+          "id": "08_cry_哭泣",
+          "index": 8,
+          "label": "哭泣",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P02_think/layers/08_cry_哭泣",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P02_think.json"
+        },
+        {
+          "id": "09_surprise_惊讶",
+          "index": 9,
+          "label": "惊讶",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P02_think/layers/09_surprise_惊讶",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P02_think_surprise.json"
+        },
+        {
+          "id": "10_sad_难过",
+          "index": 10,
+          "label": "难过",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P02_think/layers/10_sad_难过",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P02_think.json"
+        },
+        {
+          "id": "11_worried_担忧",
+          "index": 11,
+          "label": "担忧",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P02_think/layers/11_worried_担忧",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P02_think.json"
+        },
+        {
+          "id": "12_confused_困惑",
+          "index": 12,
+          "label": "困惑",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P02_think/layers/12_confused_困惑",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P02_think.json"
+        },
+        {
+          "id": "13_smug_得意",
+          "index": 13,
+          "label": "得意",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P02_think/layers/13_smug_得意",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P02_think.json"
+        },
+        {
+          "id": "14_blink_half_半闭眼",
+          "index": 14,
+          "label": "半闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "native_1024x1536/雪音/P02_think/layers/14_blink_half_半闭眼",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P02_think_blink.json"
+        },
+        {
+          "id": "15_blink_closed_闭眼",
+          "index": 15,
+          "label": "闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "native_1024x1536/雪音/P02_think/layers/15_blink_closed_闭眼",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P02_think_blink.json"
+        }
+      ]
+    },
+    "yukine/native_1024x1536/P03_tender": {
+      "character_name": "雪音",
+      "body": "native_1024x1536/雪音/bodies/P03_tender.png",
+      "canvas": [
+        1024,
+        1536
+      ],
+      "body_upscaled": false,
+      "origin": [
+        360,
+        120
+      ],
+      "expressions": [
+        {
+          "id": "01_soft_轻声开口",
+          "index": 1,
+          "label": "轻声开口",
+          "components": [
+            "mouth"
+          ],
+          "layers": "native_1024x1536/雪音/P03_tender/layers/01_soft_轻声开口",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P03_tender.json"
+        },
+        {
+          "id": "02_talk_自然说话",
+          "index": 2,
+          "label": "自然说话",
+          "components": [
+            "mouth"
+          ],
+          "layers": "native_1024x1536/雪音/P03_tender/layers/02_talk_自然说话",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P03_tender.json"
+        },
+        {
+          "id": "03_happy_开心回应",
+          "index": 3,
+          "label": "开心回应",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P03_tender/layers/03_happy_开心回应",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P03_tender.json"
+        },
+        {
+          "id": "04_hesitate_犹豫停顿",
+          "index": 4,
+          "label": "犹豫停顿",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P03_tender/layers/04_hesitate_犹豫停顿",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P03_tender.json"
+        },
+        {
+          "id": "05_shy_害羞轻语",
+          "index": 5,
+          "label": "害羞轻语",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P03_tender/layers/05_shy_害羞轻语",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P03_tender.json"
+        },
+        {
+          "id": "06_explain_认真解释",
+          "index": 6,
+          "label": "认真解释",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P03_tender/layers/06_explain_认真解释",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P03_tender.json"
+        },
+        {
+          "id": "07_angry_生气",
+          "index": 7,
+          "label": "生气",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P03_tender/layers/07_angry_生气",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P03_tender.json"
+        },
+        {
+          "id": "08_cry_哭泣",
+          "index": 8,
+          "label": "哭泣",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P03_tender/layers/08_cry_哭泣",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P03_tender.json"
+        },
+        {
+          "id": "09_surprise_惊讶",
+          "index": 9,
+          "label": "惊讶",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P03_tender/layers/09_surprise_惊讶",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P03_tender_surprise.json"
+        },
+        {
+          "id": "10_sad_难过",
+          "index": 10,
+          "label": "难过",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P03_tender/layers/10_sad_难过",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P03_tender.json"
+        },
+        {
+          "id": "11_worried_担忧",
+          "index": 11,
+          "label": "担忧",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P03_tender/layers/11_worried_担忧",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P03_tender.json"
+        },
+        {
+          "id": "12_confused_困惑",
+          "index": 12,
+          "label": "困惑",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P03_tender/layers/12_confused_困惑",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P03_tender.json"
+        },
+        {
+          "id": "13_smug_得意",
+          "index": 13,
+          "label": "得意",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/雪音/P03_tender/layers/13_smug_得意",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P03_tender.json"
+        },
+        {
+          "id": "14_blink_half_半闭眼",
+          "index": 14,
+          "label": "半闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "native_1024x1536/雪音/P03_tender/layers/14_blink_half_半闭眼",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P03_tender_blink.json"
+        },
+        {
+          "id": "15_blink_closed_闭眼",
+          "index": 15,
+          "label": "闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "native_1024x1536/雪音/P03_tender/layers/15_blink_closed_闭眼",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/yukine_P03_tender_blink.json"
+        }
+      ]
+    },
+    "yukine/delivery_1664x2496/P01_daily": {
+      "character_name": "雪音",
+      "body": "delivery_1664x2496/雪音/bodies/P01_daily.png",
+      "canvas": [
+        1664,
+        2496
+      ],
+      "body_upscaled": true,
+      "origin": [
+        585,
+        195
+      ],
+      "expressions": [
+        {
+          "id": "01_soft_轻声开口",
+          "index": 1,
+          "label": "轻声开口",
+          "components": [
+            "mouth"
+          ],
+          "layers": "delivery_1664x2496/雪音/P01_daily/layers/01_soft_轻声开口",
+          "preview": "delivery_1664x2496/雪音/P01_daily/01_soft_轻声开口.png",
+          "config": "configs/runtime/delivery_1664x2496/yukine_P01_daily.json"
+        },
+        {
+          "id": "02_talk_自然说话",
+          "index": 2,
+          "label": "自然说话",
+          "components": [
+            "mouth"
+          ],
+          "layers": "delivery_1664x2496/雪音/P01_daily/layers/02_talk_自然说话",
+          "preview": "delivery_1664x2496/雪音/P01_daily/02_talk_自然说话.png",
+          "config": "configs/runtime/delivery_1664x2496/yukine_P01_daily.json"
+        },
+        {
+          "id": "03_happy_开心回应",
+          "index": 3,
+          "label": "开心回应",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P01_daily/layers/03_happy_开心回应",
+          "preview": "delivery_1664x2496/雪音/P01_daily/03_happy_开心回应.png",
+          "config": "configs/runtime/delivery_1664x2496/yukine_P01_daily.json"
+        },
+        {
+          "id": "04_hesitate_犹豫停顿",
+          "index": 4,
+          "label": "犹豫停顿",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P01_daily/layers/04_hesitate_犹豫停顿",
+          "preview": "delivery_1664x2496/雪音/P01_daily/04_hesitate_犹豫停顿.png",
+          "config": "configs/runtime/delivery_1664x2496/yukine_P01_daily.json"
+        },
+        {
+          "id": "05_shy_害羞轻语",
+          "index": 5,
+          "label": "害羞轻语",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P01_daily/layers/05_shy_害羞轻语",
+          "preview": "delivery_1664x2496/雪音/P01_daily/05_shy_害羞轻语.png",
+          "config": "configs/runtime/delivery_1664x2496/yukine_P01_daily.json"
+        },
+        {
+          "id": "06_explain_认真解释",
+          "index": 6,
+          "label": "认真解释",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P01_daily/layers/06_explain_认真解释",
+          "preview": "delivery_1664x2496/雪音/P01_daily/06_explain_认真解释.png",
+          "config": "configs/runtime/delivery_1664x2496/yukine_P01_daily_paired_6.json"
+        },
+        {
+          "id": "07_angry_生气",
+          "index": 7,
+          "label": "生气",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P01_daily/layers/07_angry_生气",
+          "preview": "delivery_1664x2496/雪音/P01_daily/07_angry_生气.png",
+          "config": "configs/runtime/delivery_1664x2496/yukine_P01_daily.json"
+        },
+        {
+          "id": "08_cry_哭泣",
+          "index": 8,
+          "label": "哭泣",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P01_daily/layers/08_cry_哭泣",
+          "preview": "delivery_1664x2496/雪音/P01_daily/08_cry_哭泣.png",
+          "config": "configs/runtime/delivery_1664x2496/yukine_P01_daily.json"
+        },
+        {
+          "id": "09_surprise_惊讶",
+          "index": 9,
+          "label": "惊讶",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P01_daily/layers/09_surprise_惊讶",
+          "preview": "delivery_1664x2496/雪音/P01_daily/09_surprise_惊讶.png",
+          "config": "configs/runtime/delivery_1664x2496/yukine_P01_daily_surprise.json"
+        },
+        {
+          "id": "10_sad_难过",
+          "index": 10,
+          "label": "难过",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P01_daily/layers/10_sad_难过",
+          "preview": "delivery_1664x2496/雪音/P01_daily/10_sad_难过.png",
+          "config": "configs/runtime/delivery_1664x2496/yukine_P01_daily.json"
+        },
+        {
+          "id": "11_worried_担忧",
+          "index": 11,
+          "label": "担忧",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P01_daily/layers/11_worried_担忧",
+          "preview": "delivery_1664x2496/雪音/P01_daily/11_worried_担忧.png",
+          "config": "configs/runtime/delivery_1664x2496/yukine_P01_daily.json"
+        },
+        {
+          "id": "12_confused_困惑",
+          "index": 12,
+          "label": "困惑",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P01_daily/layers/12_confused_困惑",
+          "preview": "delivery_1664x2496/雪音/P01_daily/12_confused_困惑.png",
+          "config": "configs/runtime/delivery_1664x2496/yukine_P01_daily.json"
+        },
+        {
+          "id": "13_smug_得意",
+          "index": 13,
+          "label": "得意",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P01_daily/layers/13_smug_得意",
+          "preview": "delivery_1664x2496/雪音/P01_daily/13_smug_得意.png",
+          "config": "configs/runtime/delivery_1664x2496/yukine_P01_daily.json"
+        },
+        {
+          "id": "14_blink_half_半闭眼",
+          "index": 14,
+          "label": "半闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "delivery_1664x2496/雪音/P01_daily/layers/14_blink_half_半闭眼",
+          "preview": "delivery_1664x2496/雪音/P01_daily/14_blink_half_半闭眼.png",
+          "config": "configs/runtime/delivery_1664x2496/yukine_P01_daily_blink.json"
+        },
+        {
+          "id": "15_blink_closed_闭眼",
+          "index": 15,
+          "label": "闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "delivery_1664x2496/雪音/P01_daily/layers/15_blink_closed_闭眼",
+          "preview": "delivery_1664x2496/雪音/P01_daily/15_blink_closed_闭眼.png",
+          "config": "configs/runtime/delivery_1664x2496/yukine_P01_daily_blink.json"
+        }
+      ]
+    },
+    "yukine/delivery_1664x2496/P02_think": {
+      "character_name": "雪音",
+      "body": "delivery_1664x2496/雪音/bodies/P02_think.png",
+      "canvas": [
+        1664,
+        2496
+      ],
+      "body_upscaled": true,
+      "origin": [
+        585,
+        195
+      ],
+      "expressions": [
+        {
+          "id": "01_soft_轻声开口",
+          "index": 1,
+          "label": "轻声开口",
+          "components": [
+            "mouth"
+          ],
+          "layers": "delivery_1664x2496/雪音/P02_think/layers/01_soft_轻声开口",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P02_think.json"
+        },
+        {
+          "id": "02_talk_自然说话",
+          "index": 2,
+          "label": "自然说话",
+          "components": [
+            "mouth"
+          ],
+          "layers": "delivery_1664x2496/雪音/P02_think/layers/02_talk_自然说话",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P02_think.json"
+        },
+        {
+          "id": "03_happy_开心回应",
+          "index": 3,
+          "label": "开心回应",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P02_think/layers/03_happy_开心回应",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P02_think_paired_3.json"
+        },
+        {
+          "id": "04_hesitate_犹豫停顿",
+          "index": 4,
+          "label": "犹豫停顿",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P02_think/layers/04_hesitate_犹豫停顿",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P02_think_paired_4.json"
+        },
+        {
+          "id": "05_shy_害羞轻语",
+          "index": 5,
+          "label": "害羞轻语",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P02_think/layers/05_shy_害羞轻语",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P02_think.json"
+        },
+        {
+          "id": "06_explain_认真解释",
+          "index": 6,
+          "label": "认真解释",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P02_think/layers/06_explain_认真解释",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P02_think.json"
+        },
+        {
+          "id": "07_angry_生气",
+          "index": 7,
+          "label": "生气",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P02_think/layers/07_angry_生气",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P02_think.json"
+        },
+        {
+          "id": "08_cry_哭泣",
+          "index": 8,
+          "label": "哭泣",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P02_think/layers/08_cry_哭泣",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P02_think.json"
+        },
+        {
+          "id": "09_surprise_惊讶",
+          "index": 9,
+          "label": "惊讶",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P02_think/layers/09_surprise_惊讶",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P02_think_surprise.json"
+        },
+        {
+          "id": "10_sad_难过",
+          "index": 10,
+          "label": "难过",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P02_think/layers/10_sad_难过",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P02_think.json"
+        },
+        {
+          "id": "11_worried_担忧",
+          "index": 11,
+          "label": "担忧",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P02_think/layers/11_worried_担忧",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P02_think.json"
+        },
+        {
+          "id": "12_confused_困惑",
+          "index": 12,
+          "label": "困惑",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P02_think/layers/12_confused_困惑",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P02_think.json"
+        },
+        {
+          "id": "13_smug_得意",
+          "index": 13,
+          "label": "得意",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P02_think/layers/13_smug_得意",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P02_think.json"
+        },
+        {
+          "id": "14_blink_half_半闭眼",
+          "index": 14,
+          "label": "半闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "delivery_1664x2496/雪音/P02_think/layers/14_blink_half_半闭眼",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P02_think_blink.json"
+        },
+        {
+          "id": "15_blink_closed_闭眼",
+          "index": 15,
+          "label": "闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "delivery_1664x2496/雪音/P02_think/layers/15_blink_closed_闭眼",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P02_think_blink.json"
+        }
+      ]
+    },
+    "yukine/delivery_1664x2496/P03_tender": {
+      "character_name": "雪音",
+      "body": "delivery_1664x2496/雪音/bodies/P03_tender.png",
+      "canvas": [
+        1664,
+        2496
+      ],
+      "body_upscaled": true,
+      "origin": [
+        585,
+        195
+      ],
+      "expressions": [
+        {
+          "id": "01_soft_轻声开口",
+          "index": 1,
+          "label": "轻声开口",
+          "components": [
+            "mouth"
+          ],
+          "layers": "delivery_1664x2496/雪音/P03_tender/layers/01_soft_轻声开口",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P03_tender.json"
+        },
+        {
+          "id": "02_talk_自然说话",
+          "index": 2,
+          "label": "自然说话",
+          "components": [
+            "mouth"
+          ],
+          "layers": "delivery_1664x2496/雪音/P03_tender/layers/02_talk_自然说话",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P03_tender.json"
+        },
+        {
+          "id": "03_happy_开心回应",
+          "index": 3,
+          "label": "开心回应",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P03_tender/layers/03_happy_开心回应",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P03_tender_paired_3.json"
+        },
+        {
+          "id": "04_hesitate_犹豫停顿",
+          "index": 4,
+          "label": "犹豫停顿",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P03_tender/layers/04_hesitate_犹豫停顿",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P03_tender_paired_4.json"
+        },
+        {
+          "id": "05_shy_害羞轻语",
+          "index": 5,
+          "label": "害羞轻语",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P03_tender/layers/05_shy_害羞轻语",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P03_tender.json"
+        },
+        {
+          "id": "06_explain_认真解释",
+          "index": 6,
+          "label": "认真解释",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P03_tender/layers/06_explain_认真解释",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P03_tender_paired_6.json"
+        },
+        {
+          "id": "07_angry_生气",
+          "index": 7,
+          "label": "生气",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P03_tender/layers/07_angry_生气",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P03_tender.json"
+        },
+        {
+          "id": "08_cry_哭泣",
+          "index": 8,
+          "label": "哭泣",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P03_tender/layers/08_cry_哭泣",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P03_tender.json"
+        },
+        {
+          "id": "09_surprise_惊讶",
+          "index": 9,
+          "label": "惊讶",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P03_tender/layers/09_surprise_惊讶",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P03_tender_surprise.json"
+        },
+        {
+          "id": "10_sad_难过",
+          "index": 10,
+          "label": "难过",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P03_tender/layers/10_sad_难过",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P03_tender.json"
+        },
+        {
+          "id": "11_worried_担忧",
+          "index": 11,
+          "label": "担忧",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P03_tender/layers/11_worried_担忧",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P03_tender.json"
+        },
+        {
+          "id": "12_confused_困惑",
+          "index": 12,
+          "label": "困惑",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P03_tender/layers/12_confused_困惑",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P03_tender.json"
+        },
+        {
+          "id": "13_smug_得意",
+          "index": 13,
+          "label": "得意",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/雪音/P03_tender/layers/13_smug_得意",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P03_tender.json"
+        },
+        {
+          "id": "14_blink_half_半闭眼",
+          "index": 14,
+          "label": "半闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "delivery_1664x2496/雪音/P03_tender/layers/14_blink_half_半闭眼",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P03_tender_blink.json"
+        },
+        {
+          "id": "15_blink_closed_闭眼",
+          "index": 15,
+          "label": "闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "delivery_1664x2496/雪音/P03_tender/layers/15_blink_closed_闭眼",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/yukine_P03_tender_blink.json"
+        }
+      ]
+    },
+    "wakaba/native_1024x1536/P01_daily": {
+      "character_name": "若叶",
+      "body": "native_1024x1536/若叶/bodies/P01_daily.png",
+      "canvas": [
+        1024,
+        1536
+      ],
+      "body_upscaled": false,
+      "origin": [
+        360,
+        120
+      ],
+      "expressions": [
+        {
+          "id": "01_soft_轻声开口",
+          "index": 1,
+          "label": "轻声开口",
+          "components": [
+            "mouth"
+          ],
+          "layers": "native_1024x1536/若叶/P01_daily/layers/01_soft_轻声开口",
+          "preview": "native_1024x1536/若叶/P01_daily/01_soft_轻声开口.png",
+          "config": "configs/runtime/native_1024x1536/wakaba_P01_daily.json"
+        },
+        {
+          "id": "02_talk_自然说话",
+          "index": 2,
+          "label": "自然说话",
+          "components": [
+            "mouth"
+          ],
+          "layers": "native_1024x1536/若叶/P01_daily/layers/02_talk_自然说话",
+          "preview": "native_1024x1536/若叶/P01_daily/02_talk_自然说话.png",
+          "config": "configs/runtime/native_1024x1536/wakaba_P01_daily.json"
+        },
+        {
+          "id": "03_happy_开心回应",
+          "index": 3,
+          "label": "开心回应",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P01_daily/layers/03_happy_开心回应",
+          "preview": "native_1024x1536/若叶/P01_daily/03_happy_开心回应.png",
+          "config": "configs/runtime/native_1024x1536/wakaba_P01_daily.json"
+        },
+        {
+          "id": "04_hesitate_犹豫停顿",
+          "index": 4,
+          "label": "犹豫停顿",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P01_daily/layers/04_hesitate_犹豫停顿",
+          "preview": "native_1024x1536/若叶/P01_daily/04_hesitate_犹豫停顿.png",
+          "config": "configs/runtime/native_1024x1536/wakaba_P01_daily.json"
+        },
+        {
+          "id": "05_shy_害羞轻语",
+          "index": 5,
+          "label": "害羞轻语",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P01_daily/layers/05_shy_害羞轻语",
+          "preview": "native_1024x1536/若叶/P01_daily/05_shy_害羞轻语.png",
+          "config": "configs/runtime/native_1024x1536/wakaba_P01_daily.json"
+        },
+        {
+          "id": "06_explain_认真解释",
+          "index": 6,
+          "label": "认真解释",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P01_daily/layers/06_explain_认真解释",
+          "preview": "native_1024x1536/若叶/P01_daily/06_explain_认真解释.png",
+          "config": "configs/runtime/native_1024x1536/wakaba_P01_daily.json"
+        },
+        {
+          "id": "07_angry_生气",
+          "index": 7,
+          "label": "生气",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P01_daily/layers/07_angry_生气",
+          "preview": "native_1024x1536/若叶/P01_daily/07_angry_生气.png",
+          "config": "configs/runtime/native_1024x1536/wakaba_P01_daily.json"
+        },
+        {
+          "id": "08_cry_哭泣",
+          "index": 8,
+          "label": "哭泣",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P01_daily/layers/08_cry_哭泣",
+          "preview": "native_1024x1536/若叶/P01_daily/08_cry_哭泣.png",
+          "config": "configs/runtime/native_1024x1536/wakaba_P01_daily.json"
+        },
+        {
+          "id": "09_surprise_惊讶",
+          "index": 9,
+          "label": "惊讶",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P01_daily/layers/09_surprise_惊讶",
+          "preview": "native_1024x1536/若叶/P01_daily/09_surprise_惊讶.png",
+          "config": "configs/runtime/native_1024x1536/wakaba_P01_daily_surprise.json"
+        },
+        {
+          "id": "10_sad_难过",
+          "index": 10,
+          "label": "难过",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P01_daily/layers/10_sad_难过",
+          "preview": "native_1024x1536/若叶/P01_daily/10_sad_难过.png",
+          "config": "configs/runtime/native_1024x1536/wakaba_P01_daily.json"
+        },
+        {
+          "id": "11_worried_担忧",
+          "index": 11,
+          "label": "担忧",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P01_daily/layers/11_worried_担忧",
+          "preview": "native_1024x1536/若叶/P01_daily/11_worried_担忧.png",
+          "config": "configs/runtime/native_1024x1536/wakaba_P01_daily.json"
+        },
+        {
+          "id": "12_confused_困惑",
+          "index": 12,
+          "label": "困惑",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P01_daily/layers/12_confused_困惑",
+          "preview": "native_1024x1536/若叶/P01_daily/12_confused_困惑.png",
+          "config": "configs/runtime/native_1024x1536/wakaba_P01_daily.json"
+        },
+        {
+          "id": "13_smug_得意",
+          "index": 13,
+          "label": "得意",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P01_daily/layers/13_smug_得意",
+          "preview": "native_1024x1536/若叶/P01_daily/13_smug_得意.png",
+          "config": "configs/runtime/native_1024x1536/wakaba_P01_daily.json"
+        },
+        {
+          "id": "14_blink_half_半闭眼",
+          "index": 14,
+          "label": "半闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "native_1024x1536/若叶/P01_daily/layers/14_blink_half_半闭眼",
+          "preview": "native_1024x1536/若叶/P01_daily/14_blink_half_半闭眼.png",
+          "config": "configs/runtime/native_1024x1536/wakaba_P01_daily_blink.json"
+        },
+        {
+          "id": "15_blink_closed_闭眼",
+          "index": 15,
+          "label": "闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "native_1024x1536/若叶/P01_daily/layers/15_blink_closed_闭眼",
+          "preview": "native_1024x1536/若叶/P01_daily/15_blink_closed_闭眼.png",
+          "config": "configs/runtime/native_1024x1536/wakaba_P01_daily_blink.json"
+        }
+      ]
+    },
+    "wakaba/native_1024x1536/P02_wave": {
+      "character_name": "若叶",
+      "body": "native_1024x1536/若叶/bodies/P02_wave.png",
+      "canvas": [
+        1024,
+        1536
+      ],
+      "body_upscaled": false,
+      "origin": [
+        360,
+        120
+      ],
+      "expressions": [
+        {
+          "id": "01_soft_轻声开口",
+          "index": 1,
+          "label": "轻声开口",
+          "components": [
+            "mouth"
+          ],
+          "layers": "native_1024x1536/若叶/P02_wave/layers/01_soft_轻声开口",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P02_wave.json"
+        },
+        {
+          "id": "02_talk_自然说话",
+          "index": 2,
+          "label": "自然说话",
+          "components": [
+            "mouth"
+          ],
+          "layers": "native_1024x1536/若叶/P02_wave/layers/02_talk_自然说话",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P02_wave.json"
+        },
+        {
+          "id": "03_happy_开心回应",
+          "index": 3,
+          "label": "开心回应",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P02_wave/layers/03_happy_开心回应",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P02_wave.json"
+        },
+        {
+          "id": "04_hesitate_犹豫停顿",
+          "index": 4,
+          "label": "犹豫停顿",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P02_wave/layers/04_hesitate_犹豫停顿",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P02_wave.json"
+        },
+        {
+          "id": "05_shy_害羞轻语",
+          "index": 5,
+          "label": "害羞轻语",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P02_wave/layers/05_shy_害羞轻语",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P02_wave.json"
+        },
+        {
+          "id": "06_explain_认真解释",
+          "index": 6,
+          "label": "认真解释",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P02_wave/layers/06_explain_认真解释",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P02_wave.json"
+        },
+        {
+          "id": "07_angry_生气",
+          "index": 7,
+          "label": "生气",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P02_wave/layers/07_angry_生气",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P02_wave.json"
+        },
+        {
+          "id": "08_cry_哭泣",
+          "index": 8,
+          "label": "哭泣",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P02_wave/layers/08_cry_哭泣",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P02_wave.json"
+        },
+        {
+          "id": "09_surprise_惊讶",
+          "index": 9,
+          "label": "惊讶",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P02_wave/layers/09_surprise_惊讶",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P02_wave_surprise.json"
+        },
+        {
+          "id": "10_sad_难过",
+          "index": 10,
+          "label": "难过",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P02_wave/layers/10_sad_难过",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P02_wave.json"
+        },
+        {
+          "id": "11_worried_担忧",
+          "index": 11,
+          "label": "担忧",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P02_wave/layers/11_worried_担忧",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P02_wave.json"
+        },
+        {
+          "id": "12_confused_困惑",
+          "index": 12,
+          "label": "困惑",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P02_wave/layers/12_confused_困惑",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P02_wave.json"
+        },
+        {
+          "id": "13_smug_得意",
+          "index": 13,
+          "label": "得意",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P02_wave/layers/13_smug_得意",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P02_wave.json"
+        },
+        {
+          "id": "14_blink_half_半闭眼",
+          "index": 14,
+          "label": "半闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "native_1024x1536/若叶/P02_wave/layers/14_blink_half_半闭眼",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P02_wave_blink.json"
+        },
+        {
+          "id": "15_blink_closed_闭眼",
+          "index": 15,
+          "label": "闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "native_1024x1536/若叶/P02_wave/layers/15_blink_closed_闭眼",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P02_wave_blink.json"
+        }
+      ]
+    },
+    "wakaba/native_1024x1536/P03_hip": {
+      "character_name": "若叶",
+      "body": "native_1024x1536/若叶/bodies/P03_hip.png",
+      "canvas": [
+        1024,
+        1536
+      ],
+      "body_upscaled": false,
+      "origin": [
+        360,
+        120
+      ],
+      "expressions": [
+        {
+          "id": "01_soft_轻声开口",
+          "index": 1,
+          "label": "轻声开口",
+          "components": [
+            "mouth"
+          ],
+          "layers": "native_1024x1536/若叶/P03_hip/layers/01_soft_轻声开口",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P03_hip.json"
+        },
+        {
+          "id": "02_talk_自然说话",
+          "index": 2,
+          "label": "自然说话",
+          "components": [
+            "mouth"
+          ],
+          "layers": "native_1024x1536/若叶/P03_hip/layers/02_talk_自然说话",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P03_hip.json"
+        },
+        {
+          "id": "03_happy_开心回应",
+          "index": 3,
+          "label": "开心回应",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P03_hip/layers/03_happy_开心回应",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P03_hip.json"
+        },
+        {
+          "id": "04_hesitate_犹豫停顿",
+          "index": 4,
+          "label": "犹豫停顿",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P03_hip/layers/04_hesitate_犹豫停顿",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P03_hip.json"
+        },
+        {
+          "id": "05_shy_害羞轻语",
+          "index": 5,
+          "label": "害羞轻语",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P03_hip/layers/05_shy_害羞轻语",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P03_hip.json"
+        },
+        {
+          "id": "06_explain_认真解释",
+          "index": 6,
+          "label": "认真解释",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P03_hip/layers/06_explain_认真解释",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P03_hip.json"
+        },
+        {
+          "id": "07_angry_生气",
+          "index": 7,
+          "label": "生气",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P03_hip/layers/07_angry_生气",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P03_hip.json"
+        },
+        {
+          "id": "08_cry_哭泣",
+          "index": 8,
+          "label": "哭泣",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P03_hip/layers/08_cry_哭泣",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P03_hip.json"
+        },
+        {
+          "id": "09_surprise_惊讶",
+          "index": 9,
+          "label": "惊讶",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P03_hip/layers/09_surprise_惊讶",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P03_hip_surprise.json"
+        },
+        {
+          "id": "10_sad_难过",
+          "index": 10,
+          "label": "难过",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P03_hip/layers/10_sad_难过",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P03_hip.json"
+        },
+        {
+          "id": "11_worried_担忧",
+          "index": 11,
+          "label": "担忧",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P03_hip/layers/11_worried_担忧",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P03_hip.json"
+        },
+        {
+          "id": "12_confused_困惑",
+          "index": 12,
+          "label": "困惑",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P03_hip/layers/12_confused_困惑",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P03_hip.json"
+        },
+        {
+          "id": "13_smug_得意",
+          "index": 13,
+          "label": "得意",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/若叶/P03_hip/layers/13_smug_得意",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P03_hip.json"
+        },
+        {
+          "id": "14_blink_half_半闭眼",
+          "index": 14,
+          "label": "半闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "native_1024x1536/若叶/P03_hip/layers/14_blink_half_半闭眼",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P03_hip_blink.json"
+        },
+        {
+          "id": "15_blink_closed_闭眼",
+          "index": 15,
+          "label": "闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "native_1024x1536/若叶/P03_hip/layers/15_blink_closed_闭眼",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/wakaba_P03_hip_blink.json"
+        }
+      ]
+    },
+    "wakaba/delivery_1664x2496/P01_daily": {
+      "character_name": "若叶",
+      "body": "delivery_1664x2496/若叶/bodies/P01_daily.png",
+      "canvas": [
+        1664,
+        2496
+      ],
+      "body_upscaled": true,
+      "origin": [
+        585,
+        195
+      ],
+      "expressions": [
+        {
+          "id": "01_soft_轻声开口",
+          "index": 1,
+          "label": "轻声开口",
+          "components": [
+            "mouth"
+          ],
+          "layers": "delivery_1664x2496/若叶/P01_daily/layers/01_soft_轻声开口",
+          "preview": "delivery_1664x2496/若叶/P01_daily/01_soft_轻声开口.png",
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P01_daily.json"
+        },
+        {
+          "id": "02_talk_自然说话",
+          "index": 2,
+          "label": "自然说话",
+          "components": [
+            "mouth"
+          ],
+          "layers": "delivery_1664x2496/若叶/P01_daily/layers/02_talk_自然说话",
+          "preview": "delivery_1664x2496/若叶/P01_daily/02_talk_自然说话.png",
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P01_daily.json"
+        },
+        {
+          "id": "03_happy_开心回应",
+          "index": 3,
+          "label": "开心回应",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P01_daily/layers/03_happy_开心回应",
+          "preview": "delivery_1664x2496/若叶/P01_daily/03_happy_开心回应.png",
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P01_daily.json"
+        },
+        {
+          "id": "04_hesitate_犹豫停顿",
+          "index": 4,
+          "label": "犹豫停顿",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P01_daily/layers/04_hesitate_犹豫停顿",
+          "preview": "delivery_1664x2496/若叶/P01_daily/04_hesitate_犹豫停顿.png",
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P01_daily.json"
+        },
+        {
+          "id": "05_shy_害羞轻语",
+          "index": 5,
+          "label": "害羞轻语",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P01_daily/layers/05_shy_害羞轻语",
+          "preview": "delivery_1664x2496/若叶/P01_daily/05_shy_害羞轻语.png",
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P01_daily.json"
+        },
+        {
+          "id": "06_explain_认真解释",
+          "index": 6,
+          "label": "认真解释",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P01_daily/layers/06_explain_认真解释",
+          "preview": "delivery_1664x2496/若叶/P01_daily/06_explain_认真解释.png",
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P01_daily.json"
+        },
+        {
+          "id": "07_angry_生气",
+          "index": 7,
+          "label": "生气",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P01_daily/layers/07_angry_生气",
+          "preview": "delivery_1664x2496/若叶/P01_daily/07_angry_生气.png",
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P01_daily.json"
+        },
+        {
+          "id": "08_cry_哭泣",
+          "index": 8,
+          "label": "哭泣",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P01_daily/layers/08_cry_哭泣",
+          "preview": "delivery_1664x2496/若叶/P01_daily/08_cry_哭泣.png",
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P01_daily.json"
+        },
+        {
+          "id": "09_surprise_惊讶",
+          "index": 9,
+          "label": "惊讶",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P01_daily/layers/09_surprise_惊讶",
+          "preview": "delivery_1664x2496/若叶/P01_daily/09_surprise_惊讶.png",
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P01_daily_surprise.json"
+        },
+        {
+          "id": "10_sad_难过",
+          "index": 10,
+          "label": "难过",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P01_daily/layers/10_sad_难过",
+          "preview": "delivery_1664x2496/若叶/P01_daily/10_sad_难过.png",
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P01_daily.json"
+        },
+        {
+          "id": "11_worried_担忧",
+          "index": 11,
+          "label": "担忧",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P01_daily/layers/11_worried_担忧",
+          "preview": "delivery_1664x2496/若叶/P01_daily/11_worried_担忧.png",
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P01_daily.json"
+        },
+        {
+          "id": "12_confused_困惑",
+          "index": 12,
+          "label": "困惑",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P01_daily/layers/12_confused_困惑",
+          "preview": "delivery_1664x2496/若叶/P01_daily/12_confused_困惑.png",
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P01_daily.json"
+        },
+        {
+          "id": "13_smug_得意",
+          "index": 13,
+          "label": "得意",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P01_daily/layers/13_smug_得意",
+          "preview": "delivery_1664x2496/若叶/P01_daily/13_smug_得意.png",
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P01_daily.json"
+        },
+        {
+          "id": "14_blink_half_半闭眼",
+          "index": 14,
+          "label": "半闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "delivery_1664x2496/若叶/P01_daily/layers/14_blink_half_半闭眼",
+          "preview": "delivery_1664x2496/若叶/P01_daily/14_blink_half_半闭眼.png",
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P01_daily_blink.json"
+        },
+        {
+          "id": "15_blink_closed_闭眼",
+          "index": 15,
+          "label": "闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "delivery_1664x2496/若叶/P01_daily/layers/15_blink_closed_闭眼",
+          "preview": "delivery_1664x2496/若叶/P01_daily/15_blink_closed_闭眼.png",
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P01_daily_blink.json"
+        }
+      ]
+    },
+    "wakaba/delivery_1664x2496/P02_wave": {
+      "character_name": "若叶",
+      "body": "delivery_1664x2496/若叶/bodies/P02_wave.png",
+      "canvas": [
+        1664,
+        2496
+      ],
+      "body_upscaled": true,
+      "origin": [
+        585,
+        195
+      ],
+      "expressions": [
+        {
+          "id": "01_soft_轻声开口",
+          "index": 1,
+          "label": "轻声开口",
+          "components": [
+            "mouth"
+          ],
+          "layers": "delivery_1664x2496/若叶/P02_wave/layers/01_soft_轻声开口",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P02_wave.json"
+        },
+        {
+          "id": "02_talk_自然说话",
+          "index": 2,
+          "label": "自然说话",
+          "components": [
+            "mouth"
+          ],
+          "layers": "delivery_1664x2496/若叶/P02_wave/layers/02_talk_自然说话",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P02_wave.json"
+        },
+        {
+          "id": "03_happy_开心回应",
+          "index": 3,
+          "label": "开心回应",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P02_wave/layers/03_happy_开心回应",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P02_wave.json"
+        },
+        {
+          "id": "04_hesitate_犹豫停顿",
+          "index": 4,
+          "label": "犹豫停顿",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P02_wave/layers/04_hesitate_犹豫停顿",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P02_wave.json"
+        },
+        {
+          "id": "05_shy_害羞轻语",
+          "index": 5,
+          "label": "害羞轻语",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P02_wave/layers/05_shy_害羞轻语",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P02_wave.json"
+        },
+        {
+          "id": "06_explain_认真解释",
+          "index": 6,
+          "label": "认真解释",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P02_wave/layers/06_explain_认真解释",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P02_wave.json"
+        },
+        {
+          "id": "07_angry_生气",
+          "index": 7,
+          "label": "生气",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P02_wave/layers/07_angry_生气",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P02_wave.json"
+        },
+        {
+          "id": "08_cry_哭泣",
+          "index": 8,
+          "label": "哭泣",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P02_wave/layers/08_cry_哭泣",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P02_wave.json"
+        },
+        {
+          "id": "09_surprise_惊讶",
+          "index": 9,
+          "label": "惊讶",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P02_wave/layers/09_surprise_惊讶",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P02_wave_surprise.json"
+        },
+        {
+          "id": "10_sad_难过",
+          "index": 10,
+          "label": "难过",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P02_wave/layers/10_sad_难过",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P02_wave.json"
+        },
+        {
+          "id": "11_worried_担忧",
+          "index": 11,
+          "label": "担忧",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P02_wave/layers/11_worried_担忧",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P02_wave.json"
+        },
+        {
+          "id": "12_confused_困惑",
+          "index": 12,
+          "label": "困惑",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P02_wave/layers/12_confused_困惑",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P02_wave.json"
+        },
+        {
+          "id": "13_smug_得意",
+          "index": 13,
+          "label": "得意",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P02_wave/layers/13_smug_得意",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P02_wave.json"
+        },
+        {
+          "id": "14_blink_half_半闭眼",
+          "index": 14,
+          "label": "半闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "delivery_1664x2496/若叶/P02_wave/layers/14_blink_half_半闭眼",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P02_wave_blink.json"
+        },
+        {
+          "id": "15_blink_closed_闭眼",
+          "index": 15,
+          "label": "闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "delivery_1664x2496/若叶/P02_wave/layers/15_blink_closed_闭眼",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P02_wave_blink.json"
+        }
+      ]
+    },
+    "wakaba/delivery_1664x2496/P03_hip": {
+      "character_name": "若叶",
+      "body": "delivery_1664x2496/若叶/bodies/P03_hip.png",
+      "canvas": [
+        1664,
+        2496
+      ],
+      "body_upscaled": true,
+      "origin": [
+        585,
+        195
+      ],
+      "expressions": [
+        {
+          "id": "01_soft_轻声开口",
+          "index": 1,
+          "label": "轻声开口",
+          "components": [
+            "mouth"
+          ],
+          "layers": "delivery_1664x2496/若叶/P03_hip/layers/01_soft_轻声开口",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P03_hip.json"
+        },
+        {
+          "id": "02_talk_自然说话",
+          "index": 2,
+          "label": "自然说话",
+          "components": [
+            "mouth"
+          ],
+          "layers": "delivery_1664x2496/若叶/P03_hip/layers/02_talk_自然说话",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P03_hip.json"
+        },
+        {
+          "id": "03_happy_开心回应",
+          "index": 3,
+          "label": "开心回应",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P03_hip/layers/03_happy_开心回应",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P03_hip.json"
+        },
+        {
+          "id": "04_hesitate_犹豫停顿",
+          "index": 4,
+          "label": "犹豫停顿",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P03_hip/layers/04_hesitate_犹豫停顿",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P03_hip.json"
+        },
+        {
+          "id": "05_shy_害羞轻语",
+          "index": 5,
+          "label": "害羞轻语",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P03_hip/layers/05_shy_害羞轻语",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P03_hip.json"
+        },
+        {
+          "id": "06_explain_认真解释",
+          "index": 6,
+          "label": "认真解释",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P03_hip/layers/06_explain_认真解释",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P03_hip.json"
+        },
+        {
+          "id": "07_angry_生气",
+          "index": 7,
+          "label": "生气",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P03_hip/layers/07_angry_生气",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P03_hip.json"
+        },
+        {
+          "id": "08_cry_哭泣",
+          "index": 8,
+          "label": "哭泣",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P03_hip/layers/08_cry_哭泣",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P03_hip.json"
+        },
+        {
+          "id": "09_surprise_惊讶",
+          "index": 9,
+          "label": "惊讶",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P03_hip/layers/09_surprise_惊讶",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P03_hip_surprise.json"
+        },
+        {
+          "id": "10_sad_难过",
+          "index": 10,
+          "label": "难过",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P03_hip/layers/10_sad_难过",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P03_hip.json"
+        },
+        {
+          "id": "11_worried_担忧",
+          "index": 11,
+          "label": "担忧",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P03_hip/layers/11_worried_担忧",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P03_hip.json"
+        },
+        {
+          "id": "12_confused_困惑",
+          "index": 12,
+          "label": "困惑",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P03_hip/layers/12_confused_困惑",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P03_hip.json"
+        },
+        {
+          "id": "13_smug_得意",
+          "index": 13,
+          "label": "得意",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/若叶/P03_hip/layers/13_smug_得意",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P03_hip.json"
+        },
+        {
+          "id": "14_blink_half_半闭眼",
+          "index": 14,
+          "label": "半闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "delivery_1664x2496/若叶/P03_hip/layers/14_blink_half_半闭眼",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P03_hip_blink.json"
+        },
+        {
+          "id": "15_blink_closed_闭眼",
+          "index": 15,
+          "label": "闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "delivery_1664x2496/若叶/P03_hip/layers/15_blink_closed_闭眼",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/wakaba_P03_hip_blink.json"
+        }
+      ]
+    },
+    "shion/native_1024x1536/P01_daily": {
+      "character_name": "紫苑",
+      "body": "native_1024x1536/紫苑/bodies/P01_daily.png",
+      "canvas": [
+        1024,
+        1536
+      ],
+      "body_upscaled": false,
+      "origin": [
+        360,
+        120
+      ],
+      "expressions": [
+        {
+          "id": "01_soft_轻声开口",
+          "index": 1,
+          "label": "轻声开口",
+          "components": [
+            "mouth"
+          ],
+          "layers": "native_1024x1536/紫苑/P01_daily/layers/01_soft_轻声开口",
+          "preview": "native_1024x1536/紫苑/P01_daily/01_soft_轻声开口.png",
+          "config": "configs/runtime/native_1024x1536/shion_P01_daily.json"
+        },
+        {
+          "id": "02_talk_自然说话",
+          "index": 2,
+          "label": "自然说话",
+          "components": [
+            "mouth"
+          ],
+          "layers": "native_1024x1536/紫苑/P01_daily/layers/02_talk_自然说话",
+          "preview": "native_1024x1536/紫苑/P01_daily/02_talk_自然说话.png",
+          "config": "configs/runtime/native_1024x1536/shion_P01_daily.json"
+        },
+        {
+          "id": "03_happy_开心回应",
+          "index": 3,
+          "label": "开心回应",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P01_daily/layers/03_happy_开心回应",
+          "preview": "native_1024x1536/紫苑/P01_daily/03_happy_开心回应.png",
+          "config": "configs/runtime/native_1024x1536/shion_P01_daily.json"
+        },
+        {
+          "id": "04_hesitate_犹豫停顿",
+          "index": 4,
+          "label": "犹豫停顿",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P01_daily/layers/04_hesitate_犹豫停顿",
+          "preview": "native_1024x1536/紫苑/P01_daily/04_hesitate_犹豫停顿.png",
+          "config": "configs/runtime/native_1024x1536/shion_P01_daily.json"
+        },
+        {
+          "id": "05_shy_害羞轻语",
+          "index": 5,
+          "label": "害羞轻语",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P01_daily/layers/05_shy_害羞轻语",
+          "preview": "native_1024x1536/紫苑/P01_daily/05_shy_害羞轻语.png",
+          "config": "configs/runtime/native_1024x1536/shion_P01_daily.json"
+        },
+        {
+          "id": "06_explain_认真解释",
+          "index": 6,
+          "label": "认真解释",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P01_daily/layers/06_explain_认真解释",
+          "preview": "native_1024x1536/紫苑/P01_daily/06_explain_认真解释.png",
+          "config": "configs/runtime/native_1024x1536/shion_P01_daily.json"
+        },
+        {
+          "id": "07_angry_生气",
+          "index": 7,
+          "label": "生气",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P01_daily/layers/07_angry_生气",
+          "preview": "native_1024x1536/紫苑/P01_daily/07_angry_生气.png",
+          "config": "configs/runtime/native_1024x1536/shion_P01_daily.json"
+        },
+        {
+          "id": "08_cry_哭泣",
+          "index": 8,
+          "label": "哭泣",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P01_daily/layers/08_cry_哭泣",
+          "preview": "native_1024x1536/紫苑/P01_daily/08_cry_哭泣.png",
+          "config": "configs/runtime/native_1024x1536/shion_P01_daily.json"
+        },
+        {
+          "id": "09_surprise_惊讶",
+          "index": 9,
+          "label": "惊讶",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P01_daily/layers/09_surprise_惊讶",
+          "preview": "native_1024x1536/紫苑/P01_daily/09_surprise_惊讶.png",
+          "config": "configs/runtime/native_1024x1536/shion_P01_daily_surprise.json"
+        },
+        {
+          "id": "10_sad_难过",
+          "index": 10,
+          "label": "难过",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P01_daily/layers/10_sad_难过",
+          "preview": "native_1024x1536/紫苑/P01_daily/10_sad_难过.png",
+          "config": "configs/runtime/native_1024x1536/shion_P01_daily.json"
+        },
+        {
+          "id": "11_worried_担忧",
+          "index": 11,
+          "label": "担忧",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P01_daily/layers/11_worried_担忧",
+          "preview": "native_1024x1536/紫苑/P01_daily/11_worried_担忧.png",
+          "config": "configs/runtime/native_1024x1536/shion_P01_daily.json"
+        },
+        {
+          "id": "12_confused_困惑",
+          "index": 12,
+          "label": "困惑",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P01_daily/layers/12_confused_困惑",
+          "preview": "native_1024x1536/紫苑/P01_daily/12_confused_困惑.png",
+          "config": "configs/runtime/native_1024x1536/shion_P01_daily.json"
+        },
+        {
+          "id": "13_smug_得意",
+          "index": 13,
+          "label": "得意",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P01_daily/layers/13_smug_得意",
+          "preview": "native_1024x1536/紫苑/P01_daily/13_smug_得意.png",
+          "config": "configs/runtime/native_1024x1536/shion_P01_daily.json"
+        },
+        {
+          "id": "14_blink_half_半闭眼",
+          "index": 14,
+          "label": "半闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "native_1024x1536/紫苑/P01_daily/layers/14_blink_half_半闭眼",
+          "preview": "native_1024x1536/紫苑/P01_daily/14_blink_half_半闭眼.png",
+          "config": "configs/runtime/native_1024x1536/shion_P01_daily_blink.json"
+        },
+        {
+          "id": "15_blink_closed_闭眼",
+          "index": 15,
+          "label": "闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "native_1024x1536/紫苑/P01_daily/layers/15_blink_closed_闭眼",
+          "preview": "native_1024x1536/紫苑/P01_daily/15_blink_closed_闭眼.png",
+          "config": "configs/runtime/native_1024x1536/shion_P01_daily_blink.json"
+        }
+      ]
+    },
+    "shion/native_1024x1536/P02_arms": {
+      "character_name": "紫苑",
+      "body": "native_1024x1536/紫苑/bodies/P02_arms.png",
+      "canvas": [
+        1024,
+        1536
+      ],
+      "body_upscaled": false,
+      "origin": [
+        360,
+        120
+      ],
+      "expressions": [
+        {
+          "id": "01_soft_轻声开口",
+          "index": 1,
+          "label": "轻声开口",
+          "components": [
+            "mouth"
+          ],
+          "layers": "native_1024x1536/紫苑/P02_arms/layers/01_soft_轻声开口",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P02_arms.json"
+        },
+        {
+          "id": "02_talk_自然说话",
+          "index": 2,
+          "label": "自然说话",
+          "components": [
+            "mouth"
+          ],
+          "layers": "native_1024x1536/紫苑/P02_arms/layers/02_talk_自然说话",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P02_arms.json"
+        },
+        {
+          "id": "03_happy_开心回应",
+          "index": 3,
+          "label": "开心回应",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P02_arms/layers/03_happy_开心回应",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P02_arms.json"
+        },
+        {
+          "id": "04_hesitate_犹豫停顿",
+          "index": 4,
+          "label": "犹豫停顿",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P02_arms/layers/04_hesitate_犹豫停顿",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P02_arms.json"
+        },
+        {
+          "id": "05_shy_害羞轻语",
+          "index": 5,
+          "label": "害羞轻语",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P02_arms/layers/05_shy_害羞轻语",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P02_arms.json"
+        },
+        {
+          "id": "06_explain_认真解释",
+          "index": 6,
+          "label": "认真解释",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P02_arms/layers/06_explain_认真解释",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P02_arms.json"
+        },
+        {
+          "id": "07_angry_生气",
+          "index": 7,
+          "label": "生气",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P02_arms/layers/07_angry_生气",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P02_arms.json"
+        },
+        {
+          "id": "08_cry_哭泣",
+          "index": 8,
+          "label": "哭泣",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P02_arms/layers/08_cry_哭泣",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P02_arms.json"
+        },
+        {
+          "id": "09_surprise_惊讶",
+          "index": 9,
+          "label": "惊讶",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P02_arms/layers/09_surprise_惊讶",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P02_arms_surprise.json"
+        },
+        {
+          "id": "10_sad_难过",
+          "index": 10,
+          "label": "难过",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P02_arms/layers/10_sad_难过",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P02_arms.json"
+        },
+        {
+          "id": "11_worried_担忧",
+          "index": 11,
+          "label": "担忧",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P02_arms/layers/11_worried_担忧",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P02_arms.json"
+        },
+        {
+          "id": "12_confused_困惑",
+          "index": 12,
+          "label": "困惑",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P02_arms/layers/12_confused_困惑",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P02_arms.json"
+        },
+        {
+          "id": "13_smug_得意",
+          "index": 13,
+          "label": "得意",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P02_arms/layers/13_smug_得意",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P02_arms.json"
+        },
+        {
+          "id": "14_blink_half_半闭眼",
+          "index": 14,
+          "label": "半闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "native_1024x1536/紫苑/P02_arms/layers/14_blink_half_半闭眼",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P02_arms_blink.json"
+        },
+        {
+          "id": "15_blink_closed_闭眼",
+          "index": 15,
+          "label": "闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "native_1024x1536/紫苑/P02_arms/layers/15_blink_closed_闭眼",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P02_arms_blink.json"
+        }
+      ]
+    },
+    "shion/native_1024x1536/P03_think": {
+      "character_name": "紫苑",
+      "body": "native_1024x1536/紫苑/bodies/P03_think.png",
+      "canvas": [
+        1024,
+        1536
+      ],
+      "body_upscaled": false,
+      "origin": [
+        360,
+        120
+      ],
+      "expressions": [
+        {
+          "id": "01_soft_轻声开口",
+          "index": 1,
+          "label": "轻声开口",
+          "components": [
+            "mouth"
+          ],
+          "layers": "native_1024x1536/紫苑/P03_think/layers/01_soft_轻声开口",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P03_think.json"
+        },
+        {
+          "id": "02_talk_自然说话",
+          "index": 2,
+          "label": "自然说话",
+          "components": [
+            "mouth"
+          ],
+          "layers": "native_1024x1536/紫苑/P03_think/layers/02_talk_自然说话",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P03_think.json"
+        },
+        {
+          "id": "03_happy_开心回应",
+          "index": 3,
+          "label": "开心回应",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P03_think/layers/03_happy_开心回应",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P03_think_paired_3.json"
+        },
+        {
+          "id": "04_hesitate_犹豫停顿",
+          "index": 4,
+          "label": "犹豫停顿",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P03_think/layers/04_hesitate_犹豫停顿",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P03_think.json"
+        },
+        {
+          "id": "05_shy_害羞轻语",
+          "index": 5,
+          "label": "害羞轻语",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P03_think/layers/05_shy_害羞轻语",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P03_think.json"
+        },
+        {
+          "id": "06_explain_认真解释",
+          "index": 6,
+          "label": "认真解释",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P03_think/layers/06_explain_认真解释",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P03_think.json"
+        },
+        {
+          "id": "07_angry_生气",
+          "index": 7,
+          "label": "生气",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P03_think/layers/07_angry_生气",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P03_think.json"
+        },
+        {
+          "id": "08_cry_哭泣",
+          "index": 8,
+          "label": "哭泣",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P03_think/layers/08_cry_哭泣",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P03_think.json"
+        },
+        {
+          "id": "09_surprise_惊讶",
+          "index": 9,
+          "label": "惊讶",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P03_think/layers/09_surprise_惊讶",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P03_think_surprise.json"
+        },
+        {
+          "id": "10_sad_难过",
+          "index": 10,
+          "label": "难过",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P03_think/layers/10_sad_难过",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P03_think.json"
+        },
+        {
+          "id": "11_worried_担忧",
+          "index": 11,
+          "label": "担忧",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P03_think/layers/11_worried_担忧",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P03_think.json"
+        },
+        {
+          "id": "12_confused_困惑",
+          "index": 12,
+          "label": "困惑",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P03_think/layers/12_confused_困惑",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P03_think.json"
+        },
+        {
+          "id": "13_smug_得意",
+          "index": 13,
+          "label": "得意",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "native_1024x1536/紫苑/P03_think/layers/13_smug_得意",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P03_think.json"
+        },
+        {
+          "id": "14_blink_half_半闭眼",
+          "index": 14,
+          "label": "半闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "native_1024x1536/紫苑/P03_think/layers/14_blink_half_半闭眼",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P03_think_blink.json"
+        },
+        {
+          "id": "15_blink_closed_闭眼",
+          "index": 15,
+          "label": "闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "native_1024x1536/紫苑/P03_think/layers/15_blink_closed_闭眼",
+          "preview": null,
+          "config": "configs/runtime/native_1024x1536/shion_P03_think_blink.json"
+        }
+      ]
+    },
+    "shion/delivery_1664x2496/P01_daily": {
+      "character_name": "紫苑",
+      "body": "delivery_1664x2496/紫苑/bodies/P01_daily.png",
+      "canvas": [
+        1664,
+        2496
+      ],
+      "body_upscaled": true,
+      "origin": [
+        585,
+        195
+      ],
+      "expressions": [
+        {
+          "id": "01_soft_轻声开口",
+          "index": 1,
+          "label": "轻声开口",
+          "components": [
+            "mouth"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P01_daily/layers/01_soft_轻声开口",
+          "preview": "delivery_1664x2496/紫苑/P01_daily/01_soft_轻声开口.png",
+          "config": "configs/runtime/delivery_1664x2496/shion_P01_daily.json"
+        },
+        {
+          "id": "02_talk_自然说话",
+          "index": 2,
+          "label": "自然说话",
+          "components": [
+            "mouth"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P01_daily/layers/02_talk_自然说话",
+          "preview": "delivery_1664x2496/紫苑/P01_daily/02_talk_自然说话.png",
+          "config": "configs/runtime/delivery_1664x2496/shion_P01_daily.json"
+        },
+        {
+          "id": "03_happy_开心回应",
+          "index": 3,
+          "label": "开心回应",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P01_daily/layers/03_happy_开心回应",
+          "preview": "delivery_1664x2496/紫苑/P01_daily/03_happy_开心回应.png",
+          "config": "configs/runtime/delivery_1664x2496/shion_P01_daily.json"
+        },
+        {
+          "id": "04_hesitate_犹豫停顿",
+          "index": 4,
+          "label": "犹豫停顿",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P01_daily/layers/04_hesitate_犹豫停顿",
+          "preview": "delivery_1664x2496/紫苑/P01_daily/04_hesitate_犹豫停顿.png",
+          "config": "configs/runtime/delivery_1664x2496/shion_P01_daily.json"
+        },
+        {
+          "id": "05_shy_害羞轻语",
+          "index": 5,
+          "label": "害羞轻语",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P01_daily/layers/05_shy_害羞轻语",
+          "preview": "delivery_1664x2496/紫苑/P01_daily/05_shy_害羞轻语.png",
+          "config": "configs/runtime/delivery_1664x2496/shion_P01_daily.json"
+        },
+        {
+          "id": "06_explain_认真解释",
+          "index": 6,
+          "label": "认真解释",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P01_daily/layers/06_explain_认真解释",
+          "preview": "delivery_1664x2496/紫苑/P01_daily/06_explain_认真解释.png",
+          "config": "configs/runtime/delivery_1664x2496/shion_P01_daily.json"
+        },
+        {
+          "id": "07_angry_生气",
+          "index": 7,
+          "label": "生气",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P01_daily/layers/07_angry_生气",
+          "preview": "delivery_1664x2496/紫苑/P01_daily/07_angry_生气.png",
+          "config": "configs/runtime/delivery_1664x2496/shion_P01_daily.json"
+        },
+        {
+          "id": "08_cry_哭泣",
+          "index": 8,
+          "label": "哭泣",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P01_daily/layers/08_cry_哭泣",
+          "preview": "delivery_1664x2496/紫苑/P01_daily/08_cry_哭泣.png",
+          "config": "configs/runtime/delivery_1664x2496/shion_P01_daily.json"
+        },
+        {
+          "id": "09_surprise_惊讶",
+          "index": 9,
+          "label": "惊讶",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P01_daily/layers/09_surprise_惊讶",
+          "preview": "delivery_1664x2496/紫苑/P01_daily/09_surprise_惊讶.png",
+          "config": "configs/runtime/delivery_1664x2496/shion_P01_daily_surprise.json"
+        },
+        {
+          "id": "10_sad_难过",
+          "index": 10,
+          "label": "难过",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P01_daily/layers/10_sad_难过",
+          "preview": "delivery_1664x2496/紫苑/P01_daily/10_sad_难过.png",
+          "config": "configs/runtime/delivery_1664x2496/shion_P01_daily.json"
+        },
+        {
+          "id": "11_worried_担忧",
+          "index": 11,
+          "label": "担忧",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P01_daily/layers/11_worried_担忧",
+          "preview": "delivery_1664x2496/紫苑/P01_daily/11_worried_担忧.png",
+          "config": "configs/runtime/delivery_1664x2496/shion_P01_daily.json"
+        },
+        {
+          "id": "12_confused_困惑",
+          "index": 12,
+          "label": "困惑",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P01_daily/layers/12_confused_困惑",
+          "preview": "delivery_1664x2496/紫苑/P01_daily/12_confused_困惑.png",
+          "config": "configs/runtime/delivery_1664x2496/shion_P01_daily.json"
+        },
+        {
+          "id": "13_smug_得意",
+          "index": 13,
+          "label": "得意",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P01_daily/layers/13_smug_得意",
+          "preview": "delivery_1664x2496/紫苑/P01_daily/13_smug_得意.png",
+          "config": "configs/runtime/delivery_1664x2496/shion_P01_daily.json"
+        },
+        {
+          "id": "14_blink_half_半闭眼",
+          "index": 14,
+          "label": "半闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P01_daily/layers/14_blink_half_半闭眼",
+          "preview": "delivery_1664x2496/紫苑/P01_daily/14_blink_half_半闭眼.png",
+          "config": "configs/runtime/delivery_1664x2496/shion_P01_daily_blink.json"
+        },
+        {
+          "id": "15_blink_closed_闭眼",
+          "index": 15,
+          "label": "闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P01_daily/layers/15_blink_closed_闭眼",
+          "preview": "delivery_1664x2496/紫苑/P01_daily/15_blink_closed_闭眼.png",
+          "config": "configs/runtime/delivery_1664x2496/shion_P01_daily_blink.json"
+        }
+      ]
+    },
+    "shion/delivery_1664x2496/P02_arms": {
+      "character_name": "紫苑",
+      "body": "delivery_1664x2496/紫苑/bodies/P02_arms.png",
+      "canvas": [
+        1664,
+        2496
+      ],
+      "body_upscaled": true,
+      "origin": [
+        585,
+        195
+      ],
+      "expressions": [
+        {
+          "id": "01_soft_轻声开口",
+          "index": 1,
+          "label": "轻声开口",
+          "components": [
+            "mouth"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P02_arms/layers/01_soft_轻声开口",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P02_arms.json"
+        },
+        {
+          "id": "02_talk_自然说话",
+          "index": 2,
+          "label": "自然说话",
+          "components": [
+            "mouth"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P02_arms/layers/02_talk_自然说话",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P02_arms.json"
+        },
+        {
+          "id": "03_happy_开心回应",
+          "index": 3,
+          "label": "开心回应",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P02_arms/layers/03_happy_开心回应",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P02_arms.json"
+        },
+        {
+          "id": "04_hesitate_犹豫停顿",
+          "index": 4,
+          "label": "犹豫停顿",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P02_arms/layers/04_hesitate_犹豫停顿",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P02_arms.json"
+        },
+        {
+          "id": "05_shy_害羞轻语",
+          "index": 5,
+          "label": "害羞轻语",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P02_arms/layers/05_shy_害羞轻语",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P02_arms.json"
+        },
+        {
+          "id": "06_explain_认真解释",
+          "index": 6,
+          "label": "认真解释",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P02_arms/layers/06_explain_认真解释",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P02_arms_paired_6.json"
+        },
+        {
+          "id": "07_angry_生气",
+          "index": 7,
+          "label": "生气",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P02_arms/layers/07_angry_生气",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P02_arms.json"
+        },
+        {
+          "id": "08_cry_哭泣",
+          "index": 8,
+          "label": "哭泣",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P02_arms/layers/08_cry_哭泣",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P02_arms.json"
+        },
+        {
+          "id": "09_surprise_惊讶",
+          "index": 9,
+          "label": "惊讶",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P02_arms/layers/09_surprise_惊讶",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P02_arms_surprise.json"
+        },
+        {
+          "id": "10_sad_难过",
+          "index": 10,
+          "label": "难过",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P02_arms/layers/10_sad_难过",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P02_arms.json"
+        },
+        {
+          "id": "11_worried_担忧",
+          "index": 11,
+          "label": "担忧",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P02_arms/layers/11_worried_担忧",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P02_arms.json"
+        },
+        {
+          "id": "12_confused_困惑",
+          "index": 12,
+          "label": "困惑",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P02_arms/layers/12_confused_困惑",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P02_arms.json"
+        },
+        {
+          "id": "13_smug_得意",
+          "index": 13,
+          "label": "得意",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P02_arms/layers/13_smug_得意",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P02_arms.json"
+        },
+        {
+          "id": "14_blink_half_半闭眼",
+          "index": 14,
+          "label": "半闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P02_arms/layers/14_blink_half_半闭眼",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P02_arms_blink.json"
+        },
+        {
+          "id": "15_blink_closed_闭眼",
+          "index": 15,
+          "label": "闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P02_arms/layers/15_blink_closed_闭眼",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P02_arms_blink.json"
+        }
+      ]
+    },
+    "shion/delivery_1664x2496/P03_think": {
+      "character_name": "紫苑",
+      "body": "delivery_1664x2496/紫苑/bodies/P03_think.png",
+      "canvas": [
+        1664,
+        2496
+      ],
+      "body_upscaled": true,
+      "origin": [
+        585,
+        195
+      ],
+      "expressions": [
+        {
+          "id": "01_soft_轻声开口",
+          "index": 1,
+          "label": "轻声开口",
+          "components": [
+            "mouth"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P03_think/layers/01_soft_轻声开口",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P03_think.json"
+        },
+        {
+          "id": "02_talk_自然说话",
+          "index": 2,
+          "label": "自然说话",
+          "components": [
+            "mouth"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P03_think/layers/02_talk_自然说话",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P03_think.json"
+        },
+        {
+          "id": "03_happy_开心回应",
+          "index": 3,
+          "label": "开心回应",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P03_think/layers/03_happy_开心回应",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P03_think.json"
+        },
+        {
+          "id": "04_hesitate_犹豫停顿",
+          "index": 4,
+          "label": "犹豫停顿",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P03_think/layers/04_hesitate_犹豫停顿",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P03_think.json"
+        },
+        {
+          "id": "05_shy_害羞轻语",
+          "index": 5,
+          "label": "害羞轻语",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P03_think/layers/05_shy_害羞轻语",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P03_think.json"
+        },
+        {
+          "id": "06_explain_认真解释",
+          "index": 6,
+          "label": "认真解释",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P03_think/layers/06_explain_认真解释",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P03_think.json"
+        },
+        {
+          "id": "07_angry_生气",
+          "index": 7,
+          "label": "生气",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P03_think/layers/07_angry_生气",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P03_think.json"
+        },
+        {
+          "id": "08_cry_哭泣",
+          "index": 8,
+          "label": "哭泣",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P03_think/layers/08_cry_哭泣",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P03_think.json"
+        },
+        {
+          "id": "09_surprise_惊讶",
+          "index": 9,
+          "label": "惊讶",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P03_think/layers/09_surprise_惊讶",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P03_think_surprise.json"
+        },
+        {
+          "id": "10_sad_难过",
+          "index": 10,
+          "label": "难过",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P03_think/layers/10_sad_难过",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P03_think.json"
+        },
+        {
+          "id": "11_worried_担忧",
+          "index": 11,
+          "label": "担忧",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P03_think/layers/11_worried_担忧",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P03_think.json"
+        },
+        {
+          "id": "12_confused_困惑",
+          "index": 12,
+          "label": "困惑",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P03_think/layers/12_confused_困惑",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P03_think.json"
+        },
+        {
+          "id": "13_smug_得意",
+          "index": 13,
+          "label": "得意",
+          "components": [
+            "eyes",
+            "mouth",
+            "cheeks"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P03_think/layers/13_smug_得意",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P03_think.json"
+        },
+        {
+          "id": "14_blink_half_半闭眼",
+          "index": 14,
+          "label": "半闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P03_think/layers/14_blink_half_半闭眼",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P03_think_blink.json"
+        },
+        {
+          "id": "15_blink_closed_闭眼",
+          "index": 15,
+          "label": "闭眼",
+          "components": [
+            "eyes"
+          ],
+          "layers": "delivery_1664x2496/紫苑/P03_think/layers/15_blink_closed_闭眼",
+          "preview": null,
+          "config": "configs/runtime/delivery_1664x2496/shion_P03_think_blink.json"
+        }
+      ]
+    }
+  },
+  "source_images": [
+    {
+      "file": "sources/face_candidates/shion/01_soft_轻声开口.png",
+      "resolution": [
+        320,
+        320
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/shion/02_talk_自然说话.png",
+      "resolution": [
+        320,
+        320
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/shion/03_happy_开心回应.png",
+      "resolution": [
+        320,
+        320
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/shion/04_hesitate_犹豫停顿.png",
+      "resolution": [
+        320,
+        320
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/shion/05_shy_害羞轻语.png",
+      "resolution": [
+        320,
+        320
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/shion/06_explain_认真解释.png",
+      "resolution": [
+        320,
+        320
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/shion/07_angry_生气.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/shion/08_cry_哭泣.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/shion/09_surprise_惊讶.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/shion/10_sad_难过.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/shion/11_worried_担忧.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/shion/12_confused_困惑.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/shion/13_smug_得意.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/shion/14_blink_half_半闭眼.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/shion/15_blink_closed_闭眼.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/wakaba/01_soft_轻声开口.png",
+      "resolution": [
+        320,
+        320
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/wakaba/02_talk_自然说话.png",
+      "resolution": [
+        320,
+        320
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/wakaba/03_happy_开心回应.png",
+      "resolution": [
+        320,
+        320
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/wakaba/04_hesitate_犹豫停顿.png",
+      "resolution": [
+        320,
+        320
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/wakaba/05_shy_害羞轻语.png",
+      "resolution": [
+        320,
+        320
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/wakaba/06_explain_认真解释.png",
+      "resolution": [
+        320,
+        320
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/wakaba/07_angry_生气.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/wakaba/08_cry_哭泣.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/wakaba/09_surprise_惊讶.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/wakaba/10_sad_难过.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/wakaba/11_worried_担忧.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/wakaba/12_confused_困惑.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/wakaba/13_smug_得意.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/wakaba/14_blink_half_半闭眼.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/wakaba/15_blink_closed_闭眼.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/yukine/01_soft_轻声开口.png",
+      "resolution": [
+        320,
+        320
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/yukine/02_talk_自然说话.png",
+      "resolution": [
+        320,
+        320
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/yukine/03_happy_开心回应.png",
+      "resolution": [
+        320,
+        320
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/yukine/04_hesitate_犹豫停顿.png",
+      "resolution": [
+        320,
+        320
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/yukine/05_shy_害羞轻语.png",
+      "resolution": [
+        320,
+        320
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/yukine/06_explain_认真解释.png",
+      "resolution": [
+        320,
+        320
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/yukine/07_angry_生气.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/yukine/08_cry_哭泣.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/yukine/09_surprise_惊讶.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/yukine/10_sad_难过.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/yukine/11_worried_担忧.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/yukine/12_confused_困惑.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/yukine/13_smug_得意.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/yukine/14_blink_half_半闭眼.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_candidates/yukine/15_blink_closed_闭眼.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_references/shion.png",
+      "resolution": [
+        320,
+        320
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_references/wakaba.png",
+      "resolution": [
+        320,
+        320
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/face_references/yukine.png",
+      "resolution": [
+        320,
+        320
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/紫苑_uniform_builtin.png",
+      "resolution": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/若叶_uniform_builtin.png",
+      "resolution": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/雪音_angry_face.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/雪音_face_reference.png",
+      "resolution": [
+        320,
+        320
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "sources/雪音_uniform_builtin.png",
+      "resolution": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "poses/紫苑/P01_daily_builtin.png",
+      "resolution": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "poses/紫苑/P02_arms_builtin.png",
+      "resolution": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "poses/紫苑/P03_think_builtin.png",
+      "resolution": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "poses/若叶/P01_daily_builtin.png",
+      "resolution": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "poses/若叶/P02_wave_builtin.png",
+      "resolution": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "poses/若叶/P03_hip_builtin.png",
+      "resolution": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "poses/雪音/P01_daily_builtin.png",
+      "resolution": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "poses/雪音/P02_think_builtin.png",
+      "resolution": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "poses/雪音/P03_tender_builtin.png",
+      "resolution": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "reference_sheets/紫苑_三视图.png",
+      "resolution": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "reference_sheets/若叶_三视图.png",
+      "resolution": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "reference_sheets/雪音_三视图.png",
+      "resolution": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    }
+  ]
+}

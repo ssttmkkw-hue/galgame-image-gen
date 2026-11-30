@@ -1,0 +1,47 @@
+{
+  "name": "06_explain_认真解释",
+  "base": "native_1024x1536/若叶/bodies/P03_hip.png",
+  "donor": "sources/face_candidates/wakaba/06_explain_认真解释.png",
+  "output": null,
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0182163715362549,
+        0.021116377785801888,
+        -1.6685879230499268
+      ],
+      [
+        -0.021116377785801888,
+        1.0182163715362549,
+        6.287869453430176
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "e69dae039d9373e236ebc45f5e699ed55410c7406c172d80a4b4c3a35b4a7358",
+  "outside_output_sha256": "e69dae039d9373e236ebc45f5e699ed55410c7406c172d80a4b4c3a35b4a7358",
+  "editable_pixels": 14446,
+  "changed_pixels": 14433
+}

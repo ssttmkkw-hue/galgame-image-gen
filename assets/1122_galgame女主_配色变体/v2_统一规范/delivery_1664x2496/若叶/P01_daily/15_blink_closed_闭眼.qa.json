@@ -1,0 +1,45 @@
+{
+  "name": "15_blink_closed_闭眼",
+  "base": "delivery_1664x2496/若叶/bodies/P01_daily.png",
+  "donor": "sources/face_candidates/wakaba/15_blink_closed_闭眼.png",
+  "output": "delivery_1664x2496/若叶/P01_daily/15_blink_closed_闭眼.png",
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.000016212463379,
+        0.0008001955575309694,
+        -0.42878836393356323
+      ],
+      [
+        -0.0008001955575309694,
+        1.000016212463379,
+        0.10959664732217789
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "189a8821aa6d671d250a8c5665f83c0913180bc76c480ea4c1e296e463e6ec14",
+  "outside_output_sha256": "189a8821aa6d671d250a8c5665f83c0913180bc76c480ea4c1e296e463e6ec14",
+  "editable_pixels": 25324,
+  "changed_pixels": 25315
+}

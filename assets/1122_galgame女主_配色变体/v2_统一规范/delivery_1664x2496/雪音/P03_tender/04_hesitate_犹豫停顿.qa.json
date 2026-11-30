@@ -1,0 +1,48 @@
+{
+  "name": "04_hesitate_犹豫停顿",
+  "base": "delivery_1664x2496/雪音/bodies/P03_tender.png",
+  "donor": "sources/face_candidates/yukine/04_hesitate_犹豫停顿.png",
+  "output": null,
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0186843872070312,
+        -0.023771120235323906,
+        12.298654556274414
+      ],
+      [
+        0.023771120235323906,
+        1.0186843872070312,
+        4.781817436218262
+      ]
+    ],
+    "method": "paired-resolution transform"
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "1690f8eda14b7aca90d6fd455d3fd3de22f9437ae579a6d85bec0d1348aaa25d",
+  "outside_output_sha256": "1690f8eda14b7aca90d6fd455d3fd3de22f9437ae579a6d85bec0d1348aaa25d",
+  "editable_pixels": 37916,
+  "changed_pixels": 37911
+}

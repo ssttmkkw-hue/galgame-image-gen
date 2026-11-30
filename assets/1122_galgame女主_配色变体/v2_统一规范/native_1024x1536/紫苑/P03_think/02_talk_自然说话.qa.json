@@ -1,0 +1,45 @@
+{
+  "name": "02_talk_自然说话",
+  "base": "native_1024x1536/紫苑/bodies/P03_think.png",
+  "donor": "sources/face_candidates/shion/02_talk_自然说话.png",
+  "output": null,
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "mouth"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.002540111541748,
+        0.0009137601591646671,
+        2.4660167694091797
+      ],
+      [
+        -0.0009137601591646671,
+        1.002540111541748,
+        5.3334126472473145
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "c7958a7da4734326c9a1595b90c0c78a5882db3135a7f6460275941c7115a3ad",
+  "outside_output_sha256": "c7958a7da4734326c9a1595b90c0c78a5882db3135a7f6460275941c7115a3ad",
+  "editable_pixels": 1232,
+  "changed_pixels": 1223
+}

@@ -1,0 +1,47 @@
+{
+  "name": "12_confused_困惑",
+  "base": "delivery_1664x2496/雪音/bodies/P03_tender.png",
+  "donor": "sources/face_candidates/yukine/12_confused_困惑.png",
+  "output": null,
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0007442235946655,
+        -0.00260324589908123,
+        0.6908652186393738
+      ],
+      [
+        0.00260324589908123,
+        1.0007442235946655,
+        -1.1852819919586182
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "1690f8eda14b7aca90d6fd455d3fd3de22f9437ae579a6d85bec0d1348aaa25d",
+  "outside_output_sha256": "1690f8eda14b7aca90d6fd455d3fd3de22f9437ae579a6d85bec0d1348aaa25d",
+  "editable_pixels": 37916,
+  "changed_pixels": 37902
+}

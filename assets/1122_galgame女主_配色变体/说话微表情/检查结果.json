@@ -1,0 +1,236 @@
+{
+  "count": 21,
+  "files": [
+    {
+      "file": "紫苑/00_closed_自然闭口.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        254
+      ],
+      "bytes": 1599063
+    },
+    {
+      "file": "紫苑/01_soft_轻声开口.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        254
+      ],
+      "bytes": 1552146
+    },
+    {
+      "file": "紫苑/02_talk_自然说话.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        254
+      ],
+      "bytes": 1563241
+    },
+    {
+      "file": "紫苑/03_happy_开心回应.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        254
+      ],
+      "bytes": 1532335
+    },
+    {
+      "file": "紫苑/04_hesitate_犹豫停顿.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        254
+      ],
+      "bytes": 1525385
+    },
+    {
+      "file": "紫苑/05_shy_害羞轻语.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        254
+      ],
+      "bytes": 1548397
+    },
+    {
+      "file": "紫苑/06_explain_认真解释.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        254
+      ],
+      "bytes": 1547626
+    },
+    {
+      "file": "若叶/00_closed_自然闭口.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        254
+      ],
+      "bytes": 1656916
+    },
+    {
+      "file": "若叶/01_soft_轻声开口.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        254
+      ],
+      "bytes": 1595015
+    },
+    {
+      "file": "若叶/02_talk_自然说话.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        254
+      ],
+      "bytes": 1622250
+    },
+    {
+      "file": "若叶/03_happy_开心回应.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        254
+      ],
+      "bytes": 1583468
+    },
+    {
+      "file": "若叶/04_hesitate_犹豫停顿.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        254
+      ],
+      "bytes": 1596179
+    },
+    {
+      "file": "若叶/05_shy_害羞轻语.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        254
+      ],
+      "bytes": 1714378
+    },
+    {
+      "file": "若叶/06_explain_认真解释.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        254
+      ],
+      "bytes": 1617463
+    },
+    {
+      "file": "雪音/00_closed_自然闭口.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        254
+      ],
+      "bytes": 1778644
+    },
+    {
+      "file": "雪音/01_soft_轻声开口.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        254
+      ],
+      "bytes": 1766354
+    },
+    {
+      "file": "雪音/02_talk_自然说话.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        254
+      ],
+      "bytes": 1774052
+    },
+    {
+      "file": "雪音/03_happy_开心回应.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        254
+      ],
+      "bytes": 1771789
+    },
+    {
+      "file": "雪音/04_hesitate_犹豫停顿.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        254
+      ],
+      "bytes": 1788817
+    },
+    {
+      "file": "雪音/05_shy_害羞轻语.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        254
+      ],
+      "bytes": 1755682
+    },
+    {
+      "file": "雪音/06_explain_认真解释.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        254
+      ],
+      "bytes": 1760621
+    }
+  ]
+}

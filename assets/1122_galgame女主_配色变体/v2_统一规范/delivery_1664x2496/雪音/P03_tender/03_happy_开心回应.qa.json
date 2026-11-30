@@ -1,0 +1,48 @@
+{
+  "name": "03_happy_开心回应",
+  "base": "delivery_1664x2496/雪音/bodies/P03_tender.png",
+  "donor": "sources/face_candidates/yukine/03_happy_开心回应.png",
+  "output": null,
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0007203817367554,
+        -0.004939523991197348,
+        16.934791564941406
+      ],
+      [
+        0.004939523991197348,
+        1.0007203817367554,
+        18.77935791015625
+      ]
+    ],
+    "method": "paired-resolution transform"
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "1690f8eda14b7aca90d6fd455d3fd3de22f9437ae579a6d85bec0d1348aaa25d",
+  "outside_output_sha256": "1690f8eda14b7aca90d6fd455d3fd3de22f9437ae579a6d85bec0d1348aaa25d",
+  "editable_pixels": 37916,
+  "changed_pixels": 37909
+}

@@ -1,0 +1,48 @@
+{
+  "name": "06_explain_认真解释",
+  "base": "delivery_1664x2496/雪音/bodies/P01_daily.png",
+  "donor": "sources/face_candidates/yukine/06_explain_认真解释.png",
+  "output": "delivery_1664x2496/雪音/P01_daily/06_explain_认真解释.png",
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0535366535186768,
+        0.05715259164571762,
+        -7.832469463348389
+      ],
+      [
+        -0.05715259164571762,
+        1.0535366535186768,
+        28.8065185546875
+      ]
+    ],
+    "method": "paired-resolution transform"
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "c7614b7c3898fe54ba845e85de9d011be4b0dfa275a2c251fe0e527a91e59081",
+  "outside_output_sha256": "c7614b7c3898fe54ba845e85de9d011be4b0dfa275a2c251fe0e527a91e59081",
+  "editable_pixels": 37916,
+  "changed_pixels": 37912
+}

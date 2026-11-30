@@ -1,0 +1,24 @@
+{
+  "characters": 3,
+  "poses_per_character": 3,
+  "expressions_per_pose_including_neutral": 16,
+  "resolution_sets": 2,
+  "checked_expression_composites": 270,
+  "combined_layer_checks": 6,
+  "wrong_character_mix_rejected": true,
+  "outside_mask_changed_pixels_max": 0,
+  "alpha_changed_pixels_max": 0,
+  "protected_occlusion_changed_pixels_max": 0,
+  "native_body_canvas": [
+    1024,
+    1536
+  ],
+  "delivery_canvas": [
+    1664,
+    2496
+  ],
+  "delivery_body_upscaled": true,
+  "registration_applied": 270,
+  "catalog": "asset_catalog.json",
+  "detailed_qa": "QA_report.json"
+}

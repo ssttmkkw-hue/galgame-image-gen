@@ -1,0 +1,47 @@
+{
+  "name": "04_hesitate_犹豫停顿",
+  "base": "delivery_1664x2496/若叶/bodies/P01_daily.png",
+  "donor": "sources/face_candidates/wakaba/04_hesitate_犹豫停顿.png",
+  "output": "delivery_1664x2496/若叶/P01_daily/04_hesitate_犹豫停顿.png",
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        0.9986064434051514,
+        0.001532014342956245,
+        5.202751159667969
+      ],
+      [
+        -0.001532014342956245,
+        0.9986064434051514,
+        7.961888790130615
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "65b53f41b637a5f90b0a14c112f5d9a84526162564f8d958a5d148803f14961b",
+  "outside_output_sha256": "65b53f41b637a5f90b0a14c112f5d9a84526162564f8d958a5d148803f14961b",
+  "editable_pixels": 37916,
+  "changed_pixels": 37722
+}

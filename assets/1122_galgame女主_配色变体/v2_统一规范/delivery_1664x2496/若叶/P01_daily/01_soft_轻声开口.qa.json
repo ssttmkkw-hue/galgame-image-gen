@@ -1,0 +1,45 @@
+{
+  "name": "01_soft_轻声开口",
+  "base": "delivery_1664x2496/若叶/bodies/P01_daily.png",
+  "donor": "sources/face_candidates/wakaba/01_soft_轻声开口.png",
+  "output": "delivery_1664x2496/若叶/P01_daily/01_soft_轻声开口.png",
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "mouth"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0009249448776245,
+        -0.003339454997330904,
+        5.053603649139404
+      ],
+      [
+        0.003339454997330904,
+        1.0009249448776245,
+        6.562441349029541
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "86b3f74450cb32100b30a9d27c40bc1f11d1a347967b1f1bfd3853290866ed48",
+  "outside_output_sha256": "86b3f74450cb32100b30a9d27c40bc1f11d1a347967b1f1bfd3853290866ed48",
+  "editable_pixels": 3270,
+  "changed_pixels": 3175
+}

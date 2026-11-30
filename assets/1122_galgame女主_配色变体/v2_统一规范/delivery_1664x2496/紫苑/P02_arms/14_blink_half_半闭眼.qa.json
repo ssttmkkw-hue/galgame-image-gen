@@ -1,0 +1,45 @@
+{
+  "name": "14_blink_half_半闭眼",
+  "base": "delivery_1664x2496/紫苑/bodies/P02_arms.png",
+  "donor": "sources/face_candidates/shion/14_blink_half_半闭眼.png",
+  "output": null,
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0192886590957642,
+        0.0065601784735918045,
+        -12.220819473266602
+      ],
+      [
+        -0.0065601784735918045,
+        1.0192886590957642,
+        -5.721193313598633
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "5f6f2a6dfacc884092695ea3d0f872737e5c81e9bc4f17c569c98280293a1782",
+  "outside_output_sha256": "5f6f2a6dfacc884092695ea3d0f872737e5c81e9bc4f17c569c98280293a1782",
+  "editable_pixels": 25324,
+  "changed_pixels": 25323
+}

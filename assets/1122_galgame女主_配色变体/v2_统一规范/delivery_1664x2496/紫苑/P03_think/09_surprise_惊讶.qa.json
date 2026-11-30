@@ -1,0 +1,47 @@
+{
+  "name": "09_surprise_惊讶",
+  "base": "delivery_1664x2496/紫苑/bodies/P03_think.png",
+  "donor": "sources/face_candidates/shion/09_surprise_惊讶.png",
+  "output": null,
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        0.9994898438453674,
+        -0.0007494008168578148,
+        -0.22582753002643585
+      ],
+      [
+        0.0007494008168578148,
+        0.9994898438453674,
+        -0.23397426307201385
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "e814c355cc29f9f52886d76fe3bed5b3ef7941d225843743d7f716bf8c8f64b5",
+  "outside_output_sha256": "e814c355cc29f9f52886d76fe3bed5b3ef7941d225843743d7f716bf8c8f64b5",
+  "editable_pixels": 53911,
+  "changed_pixels": 53862
+}

@@ -1,0 +1,45 @@
+{
+  "name": "01_soft_轻声开口",
+  "base": "delivery_1664x2496/紫苑/bodies/P03_think.png",
+  "donor": "sources/face_candidates/shion/01_soft_轻声开口.png",
+  "output": null,
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "mouth"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        0.9992100596427917,
+        -0.006218526046723127,
+        5.8046770095825195
+      ],
+      [
+        0.006218526046723127,
+        0.9992100596427917,
+        7.810305595397949
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "4d4fc80875db2f5dad347a68844445158314ebc2113771bb2573454fa77b4902",
+  "outside_output_sha256": "4d4fc80875db2f5dad347a68844445158314ebc2113771bb2573454fa77b4902",
+  "editable_pixels": 3200,
+  "changed_pixels": 3200
+}

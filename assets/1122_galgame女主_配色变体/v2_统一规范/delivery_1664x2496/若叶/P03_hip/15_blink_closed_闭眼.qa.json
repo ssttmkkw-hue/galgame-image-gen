@@ -1,0 +1,45 @@
+{
+  "name": "15_blink_closed_闭眼",
+  "base": "delivery_1664x2496/若叶/bodies/P03_hip.png",
+  "donor": "sources/face_candidates/wakaba/15_blink_closed_闭眼.png",
+  "output": null,
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        0.9996992349624634,
+        0.009537833742797375,
+        -1.5983940362930298
+      ],
+      [
+        -0.009537833742797375,
+        0.9996992349624634,
+        1.9385626316070557
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "a36846ba080bc2851eddb552a29f1cedf56b5dc451ac77d68ec64596b01abaef",
+  "outside_output_sha256": "a36846ba080bc2851eddb552a29f1cedf56b5dc451ac77d68ec64596b01abaef",
+  "editable_pixels": 25324,
+  "changed_pixels": 25322
+}

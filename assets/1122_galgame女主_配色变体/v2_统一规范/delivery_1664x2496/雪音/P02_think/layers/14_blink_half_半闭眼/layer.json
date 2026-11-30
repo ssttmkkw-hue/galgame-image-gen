@@ -1,0 +1,25 @@
+{
+  "canvas": [
+    1664,
+    2496
+  ],
+  "origin": [
+    585,
+    195
+  ],
+  "size": [
+    520,
+    520
+  ],
+  "components": [
+    "eyes"
+  ],
+  "alpha_policy": "Blend patch RGB with its mask; preserve the master body alpha exactly.",
+  "base_rgba_sha256": "cb2dd649e38bd65f9d42874925b887bf29d0238ea15529db13a172e8da2f83fc",
+  "character": "yukine",
+  "character_name": "雪音",
+  "pose": "P02_think",
+  "resolution_set": "delivery_1664x2496",
+  "body_relative_path": "delivery_1664x2496/雪音/bodies/P02_think.png",
+  "body_upscaled": true
+}

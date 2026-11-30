@@ -1,0 +1,47 @@
+{
+  "name": "09_surprise_惊讶",
+  "base": "delivery_1664x2496/雪音/bodies/P01_daily.png",
+  "donor": "sources/face_candidates/yukine/09_surprise_惊讶.png",
+  "output": "delivery_1664x2496/雪音/P01_daily/09_surprise_惊讶.png",
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.000117540359497,
+        0.000641383056063205,
+        -0.39235740900039673
+      ],
+      [
+        -0.000641383056063205,
+        1.000117540359497,
+        -0.13124249875545502
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "ae78c6ef982efd71995e603b99f197fa4a82c72b6bcd4351847c2433e809c929",
+  "outside_output_sha256": "ae78c6ef982efd71995e603b99f197fa4a82c72b6bcd4351847c2433e809c929",
+  "editable_pixels": 53981,
+  "changed_pixels": 53966
+}

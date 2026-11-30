@@ -1,0 +1,47 @@
+{
+  "name": "09_surprise_惊讶",
+  "base": "delivery_1664x2496/雪音/bodies/P02_think.png",
+  "donor": "sources/face_candidates/yukine/09_surprise_惊讶.png",
+  "output": null,
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.002107858657837,
+        0.0008091358467936516,
+        -1.3940684795379639
+      ],
+      [
+        -0.0008091358467936516,
+        1.002107858657837,
+        -0.24181602895259857
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "15d210b77e9a78562c58f6b6920acca49bc3c5e33407b61e4399aafe78ee786c",
+  "outside_output_sha256": "15d210b77e9a78562c58f6b6920acca49bc3c5e33407b61e4399aafe78ee786c",
+  "editable_pixels": 53981,
+  "changed_pixels": 53963
+}

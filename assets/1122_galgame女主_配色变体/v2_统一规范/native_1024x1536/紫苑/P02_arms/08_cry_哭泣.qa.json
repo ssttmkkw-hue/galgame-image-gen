@@ -1,0 +1,47 @@
+{
+  "name": "08_cry_哭泣",
+  "base": "native_1024x1536/紫苑/bodies/P02_arms.png",
+  "donor": "sources/face_candidates/shion/08_cry_哭泣.png",
+  "output": null,
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.005971908569336,
+        -0.006437770090997219,
+        -1.442848563194275
+      ],
+      [
+        0.006437770090997219,
+        1.005971908569336,
+        -2.3354623317718506
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "7b3a36a5d9513bf8610bea147d7edd2131767717e472e0cf89175ef2061c9335",
+  "outside_output_sha256": "7b3a36a5d9513bf8610bea147d7edd2131767717e472e0cf89175ef2061c9335",
+  "editable_pixels": 14446,
+  "changed_pixels": 14436
+}

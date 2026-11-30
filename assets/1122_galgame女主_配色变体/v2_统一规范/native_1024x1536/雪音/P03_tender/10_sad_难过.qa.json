@@ -1,0 +1,47 @@
+{
+  "name": "10_sad_难过",
+  "base": "native_1024x1536/雪音/bodies/P03_tender.png",
+  "donor": "sources/face_candidates/yukine/10_sad_难过.png",
+  "output": null,
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0020042657852173,
+        -0.0008577563567087054,
+        -0.06697797030210495
+      ],
+      [
+        0.0008577563567087054,
+        1.0020042657852173,
+        -0.6629820466041565
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "e3e00c615eae814d6666a75a77a96cca8aade2b0215f7e1140047d02c0f03bf5",
+  "outside_output_sha256": "e3e00c615eae814d6666a75a77a96cca8aade2b0215f7e1140047d02c0f03bf5",
+  "editable_pixels": 14446,
+  "changed_pixels": 14446
+}

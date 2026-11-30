@@ -1,0 +1,47 @@
+{
+  "name": "09_surprise_惊讶",
+  "base": "delivery_1664x2496/若叶/bodies/P03_hip.png",
+  "donor": "sources/face_candidates/wakaba/09_surprise_惊讶.png",
+  "output": null,
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        0.9972691535949707,
+        -0.00012329670425970107,
+        2.2210752964019775
+      ],
+      [
+        0.00012329670425970107,
+        0.9972691535949707,
+        -0.951509416103363
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "f71d002abd198b8b90fd4330fd1660230a2a212dc9cd7ee34b994fa15fcef21a",
+  "outside_output_sha256": "f71d002abd198b8b90fd4330fd1660230a2a212dc9cd7ee34b994fa15fcef21a",
+  "editable_pixels": 53981,
+  "changed_pixels": 53968
+}

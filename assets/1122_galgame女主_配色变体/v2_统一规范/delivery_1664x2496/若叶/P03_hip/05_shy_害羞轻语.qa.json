@@ -1,0 +1,47 @@
+{
+  "name": "05_shy_害羞轻语",
+  "base": "delivery_1664x2496/若叶/bodies/P03_hip.png",
+  "donor": "sources/face_candidates/wakaba/05_shy_害羞轻语.png",
+  "output": null,
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0122511386871338,
+        0.001766435569152236,
+        1.3386563062667847
+      ],
+      [
+        -0.001766435569152236,
+        1.0122511386871338,
+        2.185851812362671
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "92236a86bedf438741dbc1fb39cacb91060b9c7e12c2fcff3b8a8d46d5d19eb8",
+  "outside_output_sha256": "92236a86bedf438741dbc1fb39cacb91060b9c7e12c2fcff3b8a8d46d5d19eb8",
+  "editable_pixels": 37916,
+  "changed_pixels": 37785
+}

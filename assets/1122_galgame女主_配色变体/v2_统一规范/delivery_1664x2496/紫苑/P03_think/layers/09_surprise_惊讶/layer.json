@@ -1,0 +1,27 @@
+{
+  "canvas": [
+    1664,
+    2496
+  ],
+  "origin": [
+    585,
+    195
+  ],
+  "size": [
+    520,
+    520
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "alpha_policy": "Blend patch RGB with its mask; preserve the master body alpha exactly.",
+  "base_rgba_sha256": "dffbd3d15e1c3cfd92ded1e151e9c27bb440c30b953c48ea9bcb52ed9f4fef39",
+  "character": "shion",
+  "character_name": "紫苑",
+  "pose": "P03_think",
+  "resolution_set": "delivery_1664x2496",
+  "body_relative_path": "delivery_1664x2496/紫苑/bodies/P03_think.png",
+  "body_upscaled": true
+}

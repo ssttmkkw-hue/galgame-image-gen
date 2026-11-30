@@ -1,0 +1,45 @@
+{
+  "name": "15_blink_closed_闭眼",
+  "base": "native_1024x1536/紫苑/bodies/P01_daily.png",
+  "donor": "sources/face_candidates/shion/15_blink_closed_闭眼.png",
+  "output": "native_1024x1536/紫苑/P01_daily/15_blink_closed_闭眼.png",
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "eyes"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        0.9994604587554932,
+        0.0006844585295766592,
+        -0.17348726093769073
+      ],
+      [
+        -0.0006844585295766592,
+        0.9994604587554932,
+        0.14760562777519226
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "b18cbc0c0b2a00ff27954324def1d6d8a985f021676b266d7335846f9d4d6f81",
+  "outside_output_sha256": "b18cbc0c0b2a00ff27954324def1d6d8a985f021676b266d7335846f9d4d6f81",
+  "editable_pixels": 9646,
+  "changed_pixels": 9639
+}

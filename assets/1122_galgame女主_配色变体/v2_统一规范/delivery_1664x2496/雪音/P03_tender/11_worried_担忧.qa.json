@@ -1,0 +1,47 @@
+{
+  "name": "11_worried_担忧",
+  "base": "delivery_1664x2496/雪音/bodies/P03_tender.png",
+  "donor": "sources/face_candidates/yukine/11_worried_担忧.png",
+  "output": null,
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.001726746559143,
+        -0.0015963182086125016,
+        0.4073900282382965
+      ],
+      [
+        0.0015963182086125016,
+        1.001726746559143,
+        -1.1405446529388428
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "1690f8eda14b7aca90d6fd455d3fd3de22f9437ae579a6d85bec0d1348aaa25d",
+  "outside_output_sha256": "1690f8eda14b7aca90d6fd455d3fd3de22f9437ae579a6d85bec0d1348aaa25d",
+  "editable_pixels": 37916,
+  "changed_pixels": 37900
+}

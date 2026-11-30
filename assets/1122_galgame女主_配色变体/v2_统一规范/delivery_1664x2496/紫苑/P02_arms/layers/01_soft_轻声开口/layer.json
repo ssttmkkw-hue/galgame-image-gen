@@ -1,0 +1,25 @@
+{
+  "canvas": [
+    1664,
+    2496
+  ],
+  "origin": [
+    585,
+    195
+  ],
+  "size": [
+    520,
+    520
+  ],
+  "components": [
+    "mouth"
+  ],
+  "alpha_policy": "Blend patch RGB with its mask; preserve the master body alpha exactly.",
+  "base_rgba_sha256": "ebd8d7f66771661911e4fe7bbea8d76691a8def91aceec7577a773d58c5e0bd6",
+  "character": "shion",
+  "character_name": "紫苑",
+  "pose": "P02_arms",
+  "resolution_set": "delivery_1664x2496",
+  "body_relative_path": "delivery_1664x2496/紫苑/bodies/P02_arms.png",
+  "body_upscaled": true
+}

@@ -1,0 +1,47 @@
+{
+  "name": "05_shy_害羞轻语",
+  "base": "native_1024x1536/雪音/bodies/P03_tender.png",
+  "donor": "sources/face_candidates/yukine/05_shy_害羞轻语.png",
+  "output": null,
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0076018571853638,
+        -0.010810373350977898,
+        7.594241619110107
+      ],
+      [
+        0.010810373350977898,
+        1.0076018571853638,
+        4.374271392822266
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "e3e00c615eae814d6666a75a77a96cca8aade2b0215f7e1140047d02c0f03bf5",
+  "outside_output_sha256": "e3e00c615eae814d6666a75a77a96cca8aade2b0215f7e1140047d02c0f03bf5",
+  "editable_pixels": 14446,
+  "changed_pixels": 14443
+}

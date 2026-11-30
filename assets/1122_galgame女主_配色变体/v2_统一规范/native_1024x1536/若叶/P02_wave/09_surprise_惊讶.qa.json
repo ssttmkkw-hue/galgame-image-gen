@@ -1,0 +1,47 @@
+{
+  "name": "09_surprise_惊讶",
+  "base": "native_1024x1536/若叶/bodies/P02_wave.png",
+  "donor": "sources/face_candidates/wakaba/09_surprise_惊讶.png",
+  "output": null,
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        0.9995712637901306,
+        -0.00017294214922003448,
+        0.354891836643219
+      ],
+      [
+        0.00017294214922003448,
+        0.9995712637901306,
+        0.21283800899982452
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "d50067e133d63446ff383c5d2963c0d74071ccf960f2bc954376015a4745e2c7",
+  "outside_output_sha256": "d50067e133d63446ff383c5d2963c0d74071ccf960f2bc954376015a4745e2c7",
+  "editable_pixels": 20595,
+  "changed_pixels": 20595
+}

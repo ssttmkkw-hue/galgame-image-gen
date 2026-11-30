@@ -1,0 +1,47 @@
+{
+  "name": "03_happy_开心回应",
+  "base": "delivery_1664x2496/紫苑/bodies/P02_arms.png",
+  "donor": "sources/face_candidates/shion/03_happy_开心回应.png",
+  "output": null,
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0035513639450073,
+        0.0015104117337614298,
+        5.047797679901123
+      ],
+      [
+        -0.0015104117337614298,
+        1.0035513639450073,
+        10.94851016998291
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "341f4f0989588e741512b59b4b253d0832b39c86e280ced778a4eb0cf80b06f4",
+  "outside_output_sha256": "341f4f0989588e741512b59b4b253d0832b39c86e280ced778a4eb0cf80b06f4",
+  "editable_pixels": 37916,
+  "changed_pixels": 37786
+}

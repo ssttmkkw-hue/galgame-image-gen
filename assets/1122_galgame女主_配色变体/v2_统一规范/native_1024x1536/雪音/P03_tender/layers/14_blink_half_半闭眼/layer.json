@@ -1,0 +1,25 @@
+{
+  "canvas": [
+    1024,
+    1536
+  ],
+  "origin": [
+    360,
+    120
+  ],
+  "size": [
+    320,
+    320
+  ],
+  "components": [
+    "eyes"
+  ],
+  "alpha_policy": "Blend patch RGB with its mask; preserve the master body alpha exactly.",
+  "base_rgba_sha256": "d051e401b7c1f6b27cde5c5aea7daae07c456a3b0324a5394c0a8284605ffafb",
+  "character": "yukine",
+  "character_name": "雪音",
+  "pose": "P03_tender",
+  "resolution_set": "native_1024x1536",
+  "body_relative_path": "native_1024x1536/雪音/bodies/P03_tender.png",
+  "body_upscaled": false
+}

@@ -1,0 +1,47 @@
+{
+  "name": "07_angry_生气",
+  "base": "delivery_1664x2496/若叶/bodies/P01_daily.png",
+  "donor": "sources/face_candidates/wakaba/07_angry_生气.png",
+  "output": "delivery_1664x2496/若叶/P01_daily/07_angry_生气.png",
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0000405311584473,
+        0.0011571641080081463,
+        -0.5737831592559814
+      ],
+      [
+        -0.0011571641080081463,
+        1.0000405311584473,
+        -0.0491504967212677
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "65b53f41b637a5f90b0a14c112f5d9a84526162564f8d958a5d148803f14961b",
+  "outside_output_sha256": "65b53f41b637a5f90b0a14c112f5d9a84526162564f8d958a5d148803f14961b",
+  "editable_pixels": 37916,
+  "changed_pixels": 37906
+}

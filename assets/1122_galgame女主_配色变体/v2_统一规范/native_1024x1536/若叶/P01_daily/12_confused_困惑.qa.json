@@ -1,0 +1,47 @@
+{
+  "name": "12_confused_困惑",
+  "base": "native_1024x1536/若叶/bodies/P01_daily.png",
+  "donor": "sources/face_candidates/wakaba/12_confused_困惑.png",
+  "output": "native_1024x1536/若叶/P01_daily/12_confused_困惑.png",
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0015259981155396,
+        0.00023684299958404154,
+        -0.5230326056480408
+      ],
+      [
+        -0.00023684299958404154,
+        1.0015259981155396,
+        -0.5213052034378052
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "bdc58297972e9101856146e4d27f039bde3c5456a43d07420813919de16de267",
+  "outside_output_sha256": "bdc58297972e9101856146e4d27f039bde3c5456a43d07420813919de16de267",
+  "editable_pixels": 14446,
+  "changed_pixels": 14440
+}

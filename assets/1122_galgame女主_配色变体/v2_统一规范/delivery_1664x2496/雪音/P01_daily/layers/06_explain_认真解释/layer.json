@@ -1,0 +1,27 @@
+{
+  "canvas": [
+    1664,
+    2496
+  ],
+  "origin": [
+    585,
+    195
+  ],
+  "size": [
+    520,
+    520
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "alpha_policy": "Blend patch RGB with its mask; preserve the master body alpha exactly.",
+  "base_rgba_sha256": "4e7fad2cd09c69f9cd22b8b4f1a75c10e7507d7df5c3eb9e5a61d7ba25562692",
+  "character": "yukine",
+  "character_name": "雪音",
+  "pose": "P01_daily",
+  "resolution_set": "delivery_1664x2496",
+  "body_relative_path": "delivery_1664x2496/雪音/bodies/P01_daily.png",
+  "body_upscaled": true
+}

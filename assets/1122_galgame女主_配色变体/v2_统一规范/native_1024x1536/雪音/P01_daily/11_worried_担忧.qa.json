@@ -1,0 +1,47 @@
+{
+  "name": "11_worried_担忧",
+  "base": "native_1024x1536/雪音/bodies/P01_daily.png",
+  "donor": "sources/face_candidates/yukine/11_worried_担忧.png",
+  "output": "native_1024x1536/雪音/P01_daily/11_worried_担忧.png",
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        0.9993571639060974,
+        0.00011008146975655109,
+        0.06942803412675858
+      ],
+      [
+        -0.00011008146975655109,
+        0.9993571639060974,
+        0.022866209968924522
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "43ad39543a0ce83867ea1b94fbc57bf7fcf8c65f9c8a0c563d38d1ede82a2140",
+  "outside_output_sha256": "43ad39543a0ce83867ea1b94fbc57bf7fcf8c65f9c8a0c563d38d1ede82a2140",
+  "editable_pixels": 14446,
+  "changed_pixels": 14442
+}

@@ -1,0 +1,47 @@
+{
+  "name": "10_sad_难过",
+  "base": "delivery_1664x2496/若叶/bodies/P02_wave.png",
+  "donor": "sources/face_candidates/wakaba/10_sad_难过.png",
+  "output": null,
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        0.9983211159706116,
+        0.0011946754530072212,
+        0.43136775493621826
+      ],
+      [
+        -0.0011946754530072212,
+        0.9983211159706116,
+        1.4411810636520386
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "9f26f48335c2bbafd513105bf55dc94b53f7ee154010030327e1ed7a3580989b",
+  "outside_output_sha256": "9f26f48335c2bbafd513105bf55dc94b53f7ee154010030327e1ed7a3580989b",
+  "editable_pixels": 37916,
+  "changed_pixels": 37916
+}

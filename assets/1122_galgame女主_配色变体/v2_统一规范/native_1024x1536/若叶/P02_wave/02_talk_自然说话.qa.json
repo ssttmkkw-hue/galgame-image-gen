@@ -1,0 +1,45 @@
+{
+  "name": "02_talk_自然说话",
+  "base": "native_1024x1536/若叶/bodies/P02_wave.png",
+  "donor": "sources/face_candidates/wakaba/02_talk_自然说话.png",
+  "output": null,
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "mouth"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0044218301773071,
+        -0.00013263564324006438,
+        2.192821502685547
+      ],
+      [
+        0.00013263564324006438,
+        1.0044218301773071,
+        4.7568488121032715
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "5e72e1ad28d0d6bb1dec2c8380fe4f9d5626b034d6b2291c40d1641cceaa346b",
+  "outside_output_sha256": "5e72e1ad28d0d6bb1dec2c8380fe4f9d5626b034d6b2291c40d1641cceaa346b",
+  "editable_pixels": 1264,
+  "changed_pixels": 1264
+}

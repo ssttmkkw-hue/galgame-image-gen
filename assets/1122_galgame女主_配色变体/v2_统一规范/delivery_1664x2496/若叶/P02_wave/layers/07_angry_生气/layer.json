@@ -1,0 +1,27 @@
+{
+  "canvas": [
+    1664,
+    2496
+  ],
+  "origin": [
+    585,
+    195
+  ],
+  "size": [
+    520,
+    520
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "alpha_policy": "Blend patch RGB with its mask; preserve the master body alpha exactly.",
+  "base_rgba_sha256": "baf5ad5301b51b32c90c4fbcce5e634c035ee7bbf135effdc34e34483499b90e",
+  "character": "wakaba",
+  "character_name": "若叶",
+  "pose": "P02_wave",
+  "resolution_set": "delivery_1664x2496",
+  "body_relative_path": "delivery_1664x2496/若叶/bodies/P02_wave.png",
+  "body_upscaled": true
+}

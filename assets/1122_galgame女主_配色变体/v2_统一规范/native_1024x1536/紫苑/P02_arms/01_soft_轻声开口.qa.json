@@ -1,0 +1,45 @@
+{
+  "name": "01_soft_轻声开口",
+  "base": "native_1024x1536/紫苑/bodies/P02_arms.png",
+  "donor": "sources/face_candidates/shion/01_soft_轻声开口.png",
+  "output": null,
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "mouth"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        0.9964390993118286,
+        -0.008043328300118446,
+        4.311052322387695
+      ],
+      [
+        0.008043328300118446,
+        0.9964390993118286,
+        4.48712682723999
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "0edafe61e442aa6ac98553b52a6904634f88f16f9a22638fbd698bffbeec161e",
+  "outside_output_sha256": "0edafe61e442aa6ac98553b52a6904634f88f16f9a22638fbd698bffbeec161e",
+  "editable_pixels": 1264,
+  "changed_pixels": 1264
+}

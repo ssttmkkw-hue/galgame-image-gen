@@ -1,0 +1,45 @@
+{
+  "name": "15_blink_closed_闭眼",
+  "base": "native_1024x1536/雪音/bodies/P03_tender.png",
+  "donor": "sources/face_candidates/yukine/15_blink_closed_闭眼.png",
+  "output": null,
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "eyes"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.000494122505188,
+        -0.0016014666762202978,
+        0.40383368730545044
+      ],
+      [
+        0.0016014666762202978,
+        1.000494122505188,
+        -0.16704700887203217
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "793ef933d119415897102f5e31154bb5f8306d3c80b5b27b53a882e3ca64cafa",
+  "outside_output_sha256": "793ef933d119415897102f5e31154bb5f8306d3c80b5b27b53a882e3ca64cafa",
+  "editable_pixels": 9646,
+  "changed_pixels": 9645
+}

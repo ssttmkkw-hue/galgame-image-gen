@@ -1,0 +1,47 @@
+{
+  "name": "10_sad_难过",
+  "base": "delivery_1664x2496/紫苑/bodies/P02_arms.png",
+  "donor": "sources/face_candidates/shion/10_sad_难过.png",
+  "output": null,
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0261104106903076,
+        0.004430969711393118,
+        -13.761421203613281
+      ],
+      [
+        -0.004430969711393118,
+        1.0261104106903076,
+        -9.425256729125977
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "341f4f0989588e741512b59b4b253d0832b39c86e280ced778a4eb0cf80b06f4",
+  "outside_output_sha256": "341f4f0989588e741512b59b4b253d0832b39c86e280ced778a4eb0cf80b06f4",
+  "editable_pixels": 37916,
+  "changed_pixels": 37910
+}

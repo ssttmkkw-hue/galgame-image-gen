@@ -1,0 +1,45 @@
+{
+  "name": "15_blink_closed_闭眼",
+  "base": "delivery_1664x2496/若叶/bodies/P02_wave.png",
+  "donor": "sources/face_candidates/wakaba/15_blink_closed_闭眼.png",
+  "output": null,
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        0.9997677206993103,
+        0.0014131630305200815,
+        0.1155775710940361
+      ],
+      [
+        -0.0014131630305200815,
+        0.9997677206993103,
+        0.8470751643180847
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "239bbbfc26e526cbf9533c6fd550fbecf65257dfc6c003a433f9600af691064b",
+  "outside_output_sha256": "239bbbfc26e526cbf9533c6fd550fbecf65257dfc6c003a433f9600af691064b",
+  "editable_pixels": 25324,
+  "changed_pixels": 25323
+}

@@ -1,0 +1,47 @@
+{
+  "name": "06_explain_认真解释",
+  "base": "delivery_1664x2496/若叶/bodies/P01_daily.png",
+  "donor": "sources/face_candidates/wakaba/06_explain_认真解释.png",
+  "output": "delivery_1664x2496/若叶/P01_daily/06_explain_认真解释.png",
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.014034390449524,
+        0.023691482841968536,
+        -3.116182804107666
+      ],
+      [
+        -0.023691482841968536,
+        1.014034390449524,
+        12.778783798217773
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "65b53f41b637a5f90b0a14c112f5d9a84526162564f8d958a5d148803f14961b",
+  "outside_output_sha256": "65b53f41b637a5f90b0a14c112f5d9a84526162564f8d958a5d148803f14961b",
+  "editable_pixels": 37916,
+  "changed_pixels": 37780
+}

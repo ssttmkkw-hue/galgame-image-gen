@@ -1,0 +1,45 @@
+{
+  "name": "14_blink_half_半闭眼",
+  "base": "native_1024x1536/雪音/bodies/P02_think.png",
+  "donor": "sources/face_candidates/yukine/14_blink_half_半闭眼.png",
+  "output": null,
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "eyes"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.002780556678772,
+        -0.00046892333193682134,
+        -0.6137934923171997
+      ],
+      [
+        0.00046892333193682134,
+        1.002780556678772,
+        -0.6000228524208069
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "834952ac9ef67311227b63d4c98dcde25cf7f735763d75b3cca79a19dd35d6bb",
+  "outside_output_sha256": "834952ac9ef67311227b63d4c98dcde25cf7f735763d75b3cca79a19dd35d6bb",
+  "editable_pixels": 9646,
+  "changed_pixels": 9645
+}

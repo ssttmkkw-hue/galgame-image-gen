@@ -1,0 +1,47 @@
+{
+  "name": "13_smug_得意",
+  "base": "native_1024x1536/若叶/bodies/P01_daily.png",
+  "donor": "sources/face_candidates/wakaba/13_smug_得意.png",
+  "output": "native_1024x1536/若叶/P01_daily/13_smug_得意.png",
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0000139474868774,
+        0.0009144718060269952,
+        -0.3490402102470398
+      ],
+      [
+        -0.0009144718060269952,
+        1.0000139474868774,
+        0.02913164719939232
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "bdc58297972e9101856146e4d27f039bde3c5456a43d07420813919de16de267",
+  "outside_output_sha256": "bdc58297972e9101856146e4d27f039bde3c5456a43d07420813919de16de267",
+  "editable_pixels": 14446,
+  "changed_pixels": 14441
+}

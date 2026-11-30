@@ -1,0 +1,366 @@
+{
+  "mode": "built-in image_gen",
+  "resolution_choice": "user explicitly chose native preservation plus upscaled delivery",
+  "records": [
+    {
+      "character": "yukine",
+      "kind": "migrated_face_crop",
+      "source": "../说话微表情/雪音/01_soft_轻声开口.png",
+      "crop_box": [
+        376,
+        132,
+        696,
+        452
+      ],
+      "target": "sources/face_candidates/yukine/01_soft_轻声开口.png"
+    },
+    {
+      "character": "yukine",
+      "kind": "migrated_face_crop",
+      "source": "../说话微表情/雪音/02_talk_自然说话.png",
+      "crop_box": [
+        376,
+        132,
+        696,
+        452
+      ],
+      "target": "sources/face_candidates/yukine/02_talk_自然说话.png"
+    },
+    {
+      "character": "yukine",
+      "kind": "migrated_face_crop",
+      "source": "../说话微表情/雪音/03_happy_开心回应.png",
+      "crop_box": [
+        376,
+        132,
+        696,
+        452
+      ],
+      "target": "sources/face_candidates/yukine/03_happy_开心回应.png"
+    },
+    {
+      "character": "yukine",
+      "kind": "migrated_face_crop",
+      "source": "../说话微表情/雪音/04_hesitate_犹豫停顿.png",
+      "crop_box": [
+        376,
+        132,
+        696,
+        452
+      ],
+      "target": "sources/face_candidates/yukine/04_hesitate_犹豫停顿.png"
+    },
+    {
+      "character": "yukine",
+      "kind": "migrated_face_crop",
+      "source": "../说话微表情/雪音/05_shy_害羞轻语.png",
+      "crop_box": [
+        376,
+        132,
+        696,
+        452
+      ],
+      "target": "sources/face_candidates/yukine/05_shy_害羞轻语.png"
+    },
+    {
+      "character": "yukine",
+      "kind": "migrated_face_crop",
+      "source": "../说话微表情/雪音/06_explain_认真解释.png",
+      "crop_box": [
+        376,
+        132,
+        696,
+        452
+      ],
+      "target": "sources/face_candidates/yukine/06_explain_认真解释.png"
+    },
+    {
+      "character": "yukine",
+      "kind": "body",
+      "source": "poses/雪音/P01_daily_builtin.png",
+      "source_resolution": [
+        1024,
+        1536
+      ],
+      "target": "delivery_1664x2496/雪音/bodies/P01_daily.png",
+      "delivery_resolution": [
+        1664,
+        2496
+      ],
+      "upscaled": true,
+      "resize": "Lanczos"
+    },
+    {
+      "character": "yukine",
+      "kind": "body",
+      "source": "poses/雪音/P02_think_builtin.png",
+      "source_resolution": [
+        1024,
+        1536
+      ],
+      "target": "delivery_1664x2496/雪音/bodies/P02_think.png",
+      "delivery_resolution": [
+        1664,
+        2496
+      ],
+      "upscaled": true,
+      "resize": "Lanczos"
+    },
+    {
+      "character": "yukine",
+      "kind": "body",
+      "source": "poses/雪音/P03_tender_builtin.png",
+      "source_resolution": [
+        1024,
+        1536
+      ],
+      "target": "delivery_1664x2496/雪音/bodies/P03_tender.png",
+      "delivery_resolution": [
+        1664,
+        2496
+      ],
+      "upscaled": true,
+      "resize": "Lanczos"
+    },
+    {
+      "character": "wakaba",
+      "kind": "migrated_face_crop",
+      "source": "../说话微表情/若叶/01_soft_轻声开口.png",
+      "crop_box": [
+        362,
+        125,
+        682,
+        445
+      ],
+      "target": "sources/face_candidates/wakaba/01_soft_轻声开口.png"
+    },
+    {
+      "character": "wakaba",
+      "kind": "migrated_face_crop",
+      "source": "../说话微表情/若叶/02_talk_自然说话.png",
+      "crop_box": [
+        362,
+        125,
+        682,
+        445
+      ],
+      "target": "sources/face_candidates/wakaba/02_talk_自然说话.png"
+    },
+    {
+      "character": "wakaba",
+      "kind": "migrated_face_crop",
+      "source": "../说话微表情/若叶/03_happy_开心回应.png",
+      "crop_box": [
+        362,
+        125,
+        682,
+        445
+      ],
+      "target": "sources/face_candidates/wakaba/03_happy_开心回应.png"
+    },
+    {
+      "character": "wakaba",
+      "kind": "migrated_face_crop",
+      "source": "../说话微表情/若叶/04_hesitate_犹豫停顿.png",
+      "crop_box": [
+        362,
+        125,
+        682,
+        445
+      ],
+      "target": "sources/face_candidates/wakaba/04_hesitate_犹豫停顿.png"
+    },
+    {
+      "character": "wakaba",
+      "kind": "migrated_face_crop",
+      "source": "../说话微表情/若叶/05_shy_害羞轻语.png",
+      "crop_box": [
+        362,
+        125,
+        682,
+        445
+      ],
+      "target": "sources/face_candidates/wakaba/05_shy_害羞轻语.png"
+    },
+    {
+      "character": "wakaba",
+      "kind": "migrated_face_crop",
+      "source": "../说话微表情/若叶/06_explain_认真解释.png",
+      "crop_box": [
+        362,
+        125,
+        682,
+        445
+      ],
+      "target": "sources/face_candidates/wakaba/06_explain_认真解释.png"
+    },
+    {
+      "character": "wakaba",
+      "kind": "body",
+      "source": "poses/若叶/P01_daily_builtin.png",
+      "source_resolution": [
+        1024,
+        1536
+      ],
+      "target": "delivery_1664x2496/若叶/bodies/P01_daily.png",
+      "delivery_resolution": [
+        1664,
+        2496
+      ],
+      "upscaled": true,
+      "resize": "Lanczos"
+    },
+    {
+      "character": "wakaba",
+      "kind": "body",
+      "source": "poses/若叶/P02_wave_builtin.png",
+      "source_resolution": [
+        1024,
+        1536
+      ],
+      "target": "delivery_1664x2496/若叶/bodies/P02_wave.png",
+      "delivery_resolution": [
+        1664,
+        2496
+      ],
+      "upscaled": true,
+      "resize": "Lanczos"
+    },
+    {
+      "character": "wakaba",
+      "kind": "body",
+      "source": "poses/若叶/P03_hip_builtin.png",
+      "source_resolution": [
+        1024,
+        1536
+      ],
+      "target": "delivery_1664x2496/若叶/bodies/P03_hip.png",
+      "delivery_resolution": [
+        1664,
+        2496
+      ],
+      "upscaled": true,
+      "resize": "Lanczos"
+    },
+    {
+      "character": "shion",
+      "kind": "migrated_face_crop",
+      "source": "../说话微表情/紫苑/01_soft_轻声开口.png",
+      "crop_box": [
+        363,
+        125,
+        683,
+        445
+      ],
+      "target": "sources/face_candidates/shion/01_soft_轻声开口.png"
+    },
+    {
+      "character": "shion",
+      "kind": "migrated_face_crop",
+      "source": "../说话微表情/紫苑/02_talk_自然说话.png",
+      "crop_box": [
+        363,
+        125,
+        683,
+        445
+      ],
+      "target": "sources/face_candidates/shion/02_talk_自然说话.png"
+    },
+    {
+      "character": "shion",
+      "kind": "migrated_face_crop",
+      "source": "../说话微表情/紫苑/03_happy_开心回应.png",
+      "crop_box": [
+        363,
+        125,
+        683,
+        445
+      ],
+      "target": "sources/face_candidates/shion/03_happy_开心回应.png"
+    },
+    {
+      "character": "shion",
+      "kind": "migrated_face_crop",
+      "source": "../说话微表情/紫苑/04_hesitate_犹豫停顿.png",
+      "crop_box": [
+        363,
+        125,
+        683,
+        445
+      ],
+      "target": "sources/face_candidates/shion/04_hesitate_犹豫停顿.png"
+    },
+    {
+      "character": "shion",
+      "kind": "migrated_face_crop",
+      "source": "../说话微表情/紫苑/05_shy_害羞轻语.png",
+      "crop_box": [
+        363,
+        125,
+        683,
+        445
+      ],
+      "target": "sources/face_candidates/shion/05_shy_害羞轻语.png"
+    },
+    {
+      "character": "shion",
+      "kind": "migrated_face_crop",
+      "source": "../说话微表情/紫苑/06_explain_认真解释.png",
+      "crop_box": [
+        363,
+        125,
+        683,
+        445
+      ],
+      "target": "sources/face_candidates/shion/06_explain_认真解释.png"
+    },
+    {
+      "character": "shion",
+      "kind": "body",
+      "source": "poses/紫苑/P01_daily_builtin.png",
+      "source_resolution": [
+        1024,
+        1536
+      ],
+      "target": "delivery_1664x2496/紫苑/bodies/P01_daily.png",
+      "delivery_resolution": [
+        1664,
+        2496
+      ],
+      "upscaled": true,
+      "resize": "Lanczos"
+    },
+    {
+      "character": "shion",
+      "kind": "body",
+      "source": "poses/紫苑/P02_arms_builtin.png",
+      "source_resolution": [
+        1024,
+        1536
+      ],
+      "target": "delivery_1664x2496/紫苑/bodies/P02_arms.png",
+      "delivery_resolution": [
+        1664,
+        2496
+      ],
+      "upscaled": true,
+      "resize": "Lanczos"
+    },
+    {
+      "character": "shion",
+      "kind": "body",
+      "source": "poses/紫苑/P03_think_builtin.png",
+      "source_resolution": [
+        1024,
+        1536
+      ],
+      "target": "delivery_1664x2496/紫苑/bodies/P03_think.png",
+      "delivery_resolution": [
+        1664,
+        2496
+      ],
+      "upscaled": true,
+      "resize": "Lanczos"
+    }
+  ]
+}

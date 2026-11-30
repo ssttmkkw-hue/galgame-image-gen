@@ -1,0 +1,47 @@
+{
+  "name": "13_smug_得意",
+  "base": "delivery_1664x2496/雪音/bodies/P02_think.png",
+  "donor": "sources/face_candidates/yukine/13_smug_得意.png",
+  "output": null,
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0010194778442383,
+        6.605220551136881e-05,
+        -0.36552557349205017
+      ],
+      [
+        -6.605220551136881e-05,
+        1.0010194778442383,
+        -0.1946876496076584
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "848a05a5a389d9105c6f53eda17854a7a6113fee0c5c65de838f6df04f531ff2",
+  "outside_output_sha256": "848a05a5a389d9105c6f53eda17854a7a6113fee0c5c65de838f6df04f531ff2",
+  "editable_pixels": 37916,
+  "changed_pixels": 37903
+}

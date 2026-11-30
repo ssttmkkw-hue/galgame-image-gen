@@ -1,0 +1,45 @@
+{
+  "name": "01_soft_轻声开口",
+  "base": "native_1024x1536/雪音/bodies/P02_think.png",
+  "donor": "sources/face_candidates/yukine/01_soft_轻声开口.png",
+  "output": null,
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "mouth"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0178483724594116,
+        -0.0030902100261300802,
+        5.983639240264893
+      ],
+      [
+        0.0030902100261300802,
+        1.0178483724594116,
+        9.287752151489258
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "bb4ee6dbe049dacdac6b7914f13053273629192b58eb05de13e1c3af4ed926bf",
+  "outside_output_sha256": "bb4ee6dbe049dacdac6b7914f13053273629192b58eb05de13e1c3af4ed926bf",
+  "editable_pixels": 1264,
+  "changed_pixels": 1264
+}

@@ -1,0 +1,45 @@
+{
+  "name": "02_talk_自然说话",
+  "base": "native_1024x1536/紫苑/bodies/P02_arms.png",
+  "donor": "sources/face_candidates/shion/02_talk_自然说话.png",
+  "output": null,
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "mouth"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0014222860336304,
+        -0.004695496987551451,
+        3.4423630237579346
+      ],
+      [
+        0.004695496987551451,
+        1.0014222860336304,
+        4.573382377624512
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "0edafe61e442aa6ac98553b52a6904634f88f16f9a22638fbd698bffbeec161e",
+  "outside_output_sha256": "0edafe61e442aa6ac98553b52a6904634f88f16f9a22638fbd698bffbeec161e",
+  "editable_pixels": 1264,
+  "changed_pixels": 1247
+}

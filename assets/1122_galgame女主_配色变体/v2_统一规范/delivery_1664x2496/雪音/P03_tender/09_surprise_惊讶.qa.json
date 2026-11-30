@@ -1,0 +1,47 @@
+{
+  "name": "09_surprise_惊讶",
+  "base": "delivery_1664x2496/雪音/bodies/P03_tender.png",
+  "donor": "sources/face_candidates/yukine/09_surprise_惊讶.png",
+  "output": null,
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0013595819473267,
+        -0.001648563425987959,
+        0.31599295139312744
+      ],
+      [
+        0.001648563425987959,
+        1.0013595819473267,
+        -0.8638478517532349
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "7765a9f2bd910be436f3d9e624b431935e3bd1b53d661d7b31b5186abc2c9c66",
+  "outside_output_sha256": "7765a9f2bd910be436f3d9e624b431935e3bd1b53d661d7b31b5186abc2c9c66",
+  "editable_pixels": 53981,
+  "changed_pixels": 53973
+}

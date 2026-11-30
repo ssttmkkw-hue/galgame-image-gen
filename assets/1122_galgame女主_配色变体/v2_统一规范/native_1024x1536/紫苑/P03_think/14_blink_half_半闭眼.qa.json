@@ -1,0 +1,45 @@
+{
+  "name": "14_blink_half_半闭眼",
+  "base": "native_1024x1536/紫苑/bodies/P03_think.png",
+  "donor": "sources/face_candidates/shion/14_blink_half_半闭眼.png",
+  "output": null,
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "eyes"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0019662380218506,
+        -0.0008366659749299288,
+        -0.7692102789878845
+      ],
+      [
+        0.0008366659749299288,
+        1.0019662380218506,
+        -0.8143801689147949
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "a8759cd7d64941d3b9cc7e112b90fc9c63d573a45c60ed93276eaa3e6a8cd8d7",
+  "outside_output_sha256": "a8759cd7d64941d3b9cc7e112b90fc9c63d573a45c60ed93276eaa3e6a8cd8d7",
+  "editable_pixels": 9646,
+  "changed_pixels": 9645
+}

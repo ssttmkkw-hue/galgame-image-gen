@@ -1,0 +1,45 @@
+{
+  "name": "02_talk_自然说话",
+  "base": "delivery_1664x2496/雪音/bodies/P03_tender.png",
+  "donor": "sources/face_candidates/yukine/02_talk_自然说话.png",
+  "output": null,
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "mouth"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0109871625900269,
+        -0.011470870114862919,
+        12.306682586669922
+      ],
+      [
+        0.011470870114862919,
+        1.0109871625900269,
+        13.140254020690918
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "37099e21ea5c5baaa8f0e921044a8a7250a95732e82f63f2e74add4bd3d5814f",
+  "outside_output_sha256": "37099e21ea5c5baaa8f0e921044a8a7250a95732e82f63f2e74add4bd3d5814f",
+  "editable_pixels": 3270,
+  "changed_pixels": 3270
+}

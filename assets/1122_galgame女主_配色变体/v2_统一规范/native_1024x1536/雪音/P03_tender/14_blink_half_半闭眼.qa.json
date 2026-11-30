@@ -1,0 +1,45 @@
+{
+  "name": "14_blink_half_半闭眼",
+  "base": "native_1024x1536/雪音/bodies/P03_tender.png",
+  "donor": "sources/face_candidates/yukine/14_blink_half_半闭眼.png",
+  "output": null,
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "eyes"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0009788274765015,
+        -0.00038055857294239104,
+        0.3576973080635071
+      ],
+      [
+        0.00038055857294239104,
+        1.0009788274765015,
+        -0.4113393723964691
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "793ef933d119415897102f5e31154bb5f8306d3c80b5b27b53a882e3ca64cafa",
+  "outside_output_sha256": "793ef933d119415897102f5e31154bb5f8306d3c80b5b27b53a882e3ca64cafa",
+  "editable_pixels": 9646,
+  "changed_pixels": 9645
+}

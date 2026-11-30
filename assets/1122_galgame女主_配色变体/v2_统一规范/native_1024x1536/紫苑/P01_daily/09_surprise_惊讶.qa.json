@@ -1,0 +1,47 @@
+{
+  "name": "09_surprise_惊讶",
+  "base": "native_1024x1536/紫苑/bodies/P01_daily.png",
+  "donor": "sources/face_candidates/shion/09_surprise_惊讶.png",
+  "output": "native_1024x1536/紫苑/P01_daily/09_surprise_惊讶.png",
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        0.9992353320121765,
+        0.00042293284786865115,
+        -0.08674351871013641
+      ],
+      [
+        -0.00042293284786865115,
+        0.9992353320121765,
+        0.28209856152534485
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "ada3c2ad1dac20d7f6351803ec340bcd898befcaee7a797976babff636a0220d",
+  "outside_output_sha256": "ada3c2ad1dac20d7f6351803ec340bcd898befcaee7a797976babff636a0220d",
+  "editable_pixels": 20595,
+  "changed_pixels": 20566
+}

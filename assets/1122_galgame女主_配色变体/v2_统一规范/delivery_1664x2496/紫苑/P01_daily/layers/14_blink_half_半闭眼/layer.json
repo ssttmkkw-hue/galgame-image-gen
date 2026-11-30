@@ -1,0 +1,25 @@
+{
+  "canvas": [
+    1664,
+    2496
+  ],
+  "origin": [
+    585,
+    195
+  ],
+  "size": [
+    520,
+    520
+  ],
+  "components": [
+    "eyes"
+  ],
+  "alpha_policy": "Blend patch RGB with its mask; preserve the master body alpha exactly.",
+  "base_rgba_sha256": "afa2f709ad823ee37ed2795ae48eabae15977c783aeebaab9fe968b6b1e82e2e",
+  "character": "shion",
+  "character_name": "紫苑",
+  "pose": "P01_daily",
+  "resolution_set": "delivery_1664x2496",
+  "body_relative_path": "delivery_1664x2496/紫苑/bodies/P01_daily.png",
+  "body_upscaled": true
+}

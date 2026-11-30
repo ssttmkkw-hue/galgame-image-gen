@@ -1,0 +1,29 @@
+{
+  "base": "native_1024x1536/若叶/bodies/P01_daily.png",
+  "layers": [
+    {
+      "path": "native_1024x1536/若叶/P01_daily/layers/14_blink_half_半闭眼/eyes.png",
+      "origin": [
+        360,
+        120
+      ],
+      "component": "eyes"
+    },
+    {
+      "path": "native_1024x1536/若叶/P01_daily/layers/02_talk_自然说话/mouth.png",
+      "origin": [
+        360,
+        120
+      ],
+      "component": "mouth"
+    }
+  ],
+  "canvas": [
+    1024,
+    1536
+  ],
+  "output": "native_1024x1536/若叶/P01_daily/mix/blink_half_talk.png",
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "base_rgba_sha256": "720478af307074aa11403a48449e06c0394623c51107c8c64ffa04657321a46d"
+}

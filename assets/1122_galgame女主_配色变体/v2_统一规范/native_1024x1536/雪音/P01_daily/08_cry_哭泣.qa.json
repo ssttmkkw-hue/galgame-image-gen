@@ -1,0 +1,47 @@
+{
+  "name": "08_cry_哭泣",
+  "base": "native_1024x1536/雪音/bodies/P01_daily.png",
+  "donor": "sources/face_candidates/yukine/08_cry_哭泣.png",
+  "output": "native_1024x1536/雪音/P01_daily/08_cry_哭泣.png",
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.000036597251892,
+        0.0004242783470544964,
+        -0.24888382852077484
+      ],
+      [
+        -0.0004242783470544964,
+        1.000036597251892,
+        -0.16967108845710754
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "43ad39543a0ce83867ea1b94fbc57bf7fcf8c65f9c8a0c563d38d1ede82a2140",
+  "outside_output_sha256": "43ad39543a0ce83867ea1b94fbc57bf7fcf8c65f9c8a0c563d38d1ede82a2140",
+  "editable_pixels": 14446,
+  "changed_pixels": 14438
+}

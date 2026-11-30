@@ -1,0 +1,47 @@
+{
+  "name": "03_happy_开心回应",
+  "base": "delivery_1664x2496/紫苑/bodies/P01_daily.png",
+  "donor": "sources/face_candidates/shion/03_happy_开心回应.png",
+  "output": "delivery_1664x2496/紫苑/P01_daily/03_happy_开心回应.png",
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        0.9909574389457703,
+        -0.005608610343188047,
+        9.279943466186523
+      ],
+      [
+        0.005608610343188047,
+        0.9909574389457703,
+        9.728327751159668
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "3fbbf528ecb5a5cb872b7eef44dc4dc5c8d81b3e8f3595e9bbd0cb339730c4e7",
+  "outside_output_sha256": "3fbbf528ecb5a5cb872b7eef44dc4dc5c8d81b3e8f3595e9bbd0cb339730c4e7",
+  "editable_pixels": 37916,
+  "changed_pixels": 37600
+}

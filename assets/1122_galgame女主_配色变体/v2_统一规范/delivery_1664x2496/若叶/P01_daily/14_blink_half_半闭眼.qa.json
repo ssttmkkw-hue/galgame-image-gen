@@ -1,0 +1,45 @@
+{
+  "name": "14_blink_half_半闭眼",
+  "base": "delivery_1664x2496/若叶/bodies/P01_daily.png",
+  "donor": "sources/face_candidates/wakaba/14_blink_half_半闭眼.png",
+  "output": "delivery_1664x2496/若叶/P01_daily/14_blink_half_半闭眼.png",
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0001139640808105,
+        0.00014611976803280413,
+        -0.3456103205680847
+      ],
+      [
+        -0.00014611976803280413,
+        1.0001139640808105,
+        -0.33426594734191895
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "189a8821aa6d671d250a8c5665f83c0913180bc76c480ea4c1e296e463e6ec14",
+  "outside_output_sha256": "189a8821aa6d671d250a8c5665f83c0913180bc76c480ea4c1e296e463e6ec14",
+  "editable_pixels": 25324,
+  "changed_pixels": 25318
+}

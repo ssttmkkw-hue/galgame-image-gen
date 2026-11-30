@@ -1,0 +1,47 @@
+{
+  "name": "06_explain_认真解释",
+  "base": "native_1024x1536/若叶/bodies/P02_wave.png",
+  "donor": "sources/face_candidates/wakaba/06_explain_认真解释.png",
+  "output": null,
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0180267095565796,
+        0.02013811096549034,
+        -2.1898505687713623
+      ],
+      [
+        -0.02013811096549034,
+        1.0180267095565796,
+        6.653077602386475
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "2d26b9e00b737030ed43ceb20e512b6eaf8167c03054861de1d2660c92c4c347",
+  "outside_output_sha256": "2d26b9e00b737030ed43ceb20e512b6eaf8167c03054861de1d2660c92c4c347",
+  "editable_pixels": 14446,
+  "changed_pixels": 14442
+}

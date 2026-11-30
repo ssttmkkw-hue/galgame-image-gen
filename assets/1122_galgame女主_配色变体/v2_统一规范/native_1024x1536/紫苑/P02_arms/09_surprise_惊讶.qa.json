@@ -1,0 +1,47 @@
+{
+  "name": "09_surprise_惊讶",
+  "base": "native_1024x1536/紫苑/bodies/P02_arms.png",
+  "donor": "sources/face_candidates/shion/09_surprise_惊讶.png",
+  "output": null,
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0094196796417236,
+        -0.0032365259248763323,
+        -2.906857967376709
+      ],
+      [
+        0.0032365259248763323,
+        1.0094196796417236,
+        -2.246173858642578
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "f5059bdedb3c6dc13d2a5ac1b56504c9b18b994775db73a65cb6ce768b67c17e",
+  "outside_output_sha256": "f5059bdedb3c6dc13d2a5ac1b56504c9b18b994775db73a65cb6ce768b67c17e",
+  "editable_pixels": 20595,
+  "changed_pixels": 20576
+}

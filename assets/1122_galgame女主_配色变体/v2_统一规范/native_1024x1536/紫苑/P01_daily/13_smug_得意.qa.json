@@ -1,0 +1,47 @@
+{
+  "name": "13_smug_得意",
+  "base": "native_1024x1536/紫苑/bodies/P01_daily.png",
+  "donor": "sources/face_candidates/shion/13_smug_得意.png",
+  "output": "native_1024x1536/紫苑/P01_daily/13_smug_得意.png",
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0005676746368408,
+        5.786544988950482e-06,
+        -0.2293781191110611
+      ],
+      [
+        -5.786544988950482e-06,
+        1.0005676746368408,
+        -0.2519805431365967
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "cdf32f49813fc5f3f852e168e38b2f045dd54c8142abf7ae5c63447b8abb2644",
+  "outside_output_sha256": "cdf32f49813fc5f3f852e168e38b2f045dd54c8142abf7ae5c63447b8abb2644",
+  "editable_pixels": 14446,
+  "changed_pixels": 14439
+}

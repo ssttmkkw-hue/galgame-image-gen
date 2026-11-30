@@ -1,0 +1,25 @@
+{
+  "canvas": [
+    1664,
+    2496
+  ],
+  "origin": [
+    585,
+    195
+  ],
+  "size": [
+    520,
+    520
+  ],
+  "components": [
+    "eyes"
+  ],
+  "alpha_policy": "Blend patch RGB with its mask; preserve the master body alpha exactly.",
+  "base_rgba_sha256": "e75b3f6f14801e6484724b0c250084f5603633702554af9ea2f6b277d776b77e",
+  "character": "wakaba",
+  "character_name": "若叶",
+  "pose": "P01_daily",
+  "resolution_set": "delivery_1664x2496",
+  "body_relative_path": "delivery_1664x2496/若叶/bodies/P01_daily.png",
+  "body_upscaled": true
+}

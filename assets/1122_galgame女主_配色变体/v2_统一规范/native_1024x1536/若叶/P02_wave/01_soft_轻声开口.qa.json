@@ -1,0 +1,45 @@
+{
+  "name": "01_soft_轻声开口",
+  "base": "native_1024x1536/若叶/bodies/P02_wave.png",
+  "donor": "sources/face_candidates/wakaba/01_soft_轻声开口.png",
+  "output": null,
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "mouth"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0042479038238525,
+        -0.002088111126795411,
+        2.3953418731689453
+      ],
+      [
+        0.002088111126795411,
+        1.0042479038238525,
+        4.377345561981201
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "5e72e1ad28d0d6bb1dec2c8380fe4f9d5626b034d6b2291c40d1641cceaa346b",
+  "outside_output_sha256": "5e72e1ad28d0d6bb1dec2c8380fe4f9d5626b034d6b2291c40d1641cceaa346b",
+  "editable_pixels": 1264,
+  "changed_pixels": 1264
+}

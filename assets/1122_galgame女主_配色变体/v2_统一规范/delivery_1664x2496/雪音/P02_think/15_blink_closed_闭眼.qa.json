@@ -1,0 +1,45 @@
+{
+  "name": "15_blink_closed_闭眼",
+  "base": "delivery_1664x2496/雪音/bodies/P02_think.png",
+  "donor": "sources/face_candidates/yukine/15_blink_closed_闭眼.png",
+  "output": null,
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0033092498779297,
+        0.0006312034092843533,
+        -1.3896186351776123
+      ],
+      [
+        -0.0006312034092843533,
+        1.0033092498779297,
+        -0.5350326299667358
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "0586cdc3bea7ee77c28f52f6da665ad582c7d00b7767f30a6f4545dca950df05",
+  "outside_output_sha256": "0586cdc3bea7ee77c28f52f6da665ad582c7d00b7767f30a6f4545dca950df05",
+  "editable_pixels": 25324,
+  "changed_pixels": 25320
+}

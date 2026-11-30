@@ -1,0 +1,47 @@
+{
+  "name": "03_happy_开心回应",
+  "base": "delivery_1664x2496/紫苑/bodies/P03_think.png",
+  "donor": "sources/face_candidates/shion/03_happy_开心回应.png",
+  "output": null,
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0048836469650269,
+        -0.0005800743820145726,
+        3.422175407409668
+      ],
+      [
+        0.0005800743820145726,
+        1.0048836469650269,
+        9.646909713745117
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "0653516d4bd6f5af3ffa2db7eebbb5fba0ea48076dbdeac2168de880e42b6305",
+  "outside_output_sha256": "0653516d4bd6f5af3ffa2db7eebbb5fba0ea48076dbdeac2168de880e42b6305",
+  "editable_pixels": 37846,
+  "changed_pixels": 37749
+}

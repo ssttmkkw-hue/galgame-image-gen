@@ -1,0 +1,25 @@
+{
+  "canvas": [
+    1024,
+    1536
+  ],
+  "origin": [
+    360,
+    120
+  ],
+  "size": [
+    320,
+    320
+  ],
+  "components": [
+    "mouth"
+  ],
+  "alpha_policy": "Blend patch RGB with its mask; preserve the master body alpha exactly.",
+  "base_rgba_sha256": "453adeb248733cc02b24f430ad085a72f1d6b938b529b5cd661c695272f6f750",
+  "character": "wakaba",
+  "character_name": "若叶",
+  "pose": "P03_hip",
+  "resolution_set": "native_1024x1536",
+  "body_relative_path": "native_1024x1536/若叶/bodies/P03_hip.png",
+  "body_upscaled": false
+}

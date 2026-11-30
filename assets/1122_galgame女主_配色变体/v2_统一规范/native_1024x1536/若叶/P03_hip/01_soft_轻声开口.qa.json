@@ -1,0 +1,45 @@
+{
+  "name": "01_soft_轻声开口",
+  "base": "native_1024x1536/若叶/bodies/P03_hip.png",
+  "donor": "sources/face_candidates/wakaba/01_soft_轻声开口.png",
+  "output": null,
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "mouth"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0063021183013916,
+        -0.0015550737734884024,
+        2.151394844055176
+      ],
+      [
+        0.0015550737734884024,
+        1.0063021183013916,
+        3.6171698570251465
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "d981c76394876f5c96eb75ca7a3372c7d515d48988187a55e67576943da577d7",
+  "outside_output_sha256": "d981c76394876f5c96eb75ca7a3372c7d515d48988187a55e67576943da577d7",
+  "editable_pixels": 1264,
+  "changed_pixels": 1264
+}

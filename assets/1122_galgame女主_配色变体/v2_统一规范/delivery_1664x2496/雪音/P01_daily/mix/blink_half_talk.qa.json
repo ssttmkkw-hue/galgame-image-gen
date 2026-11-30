@@ -1,0 +1,29 @@
+{
+  "base": "delivery_1664x2496/雪音/bodies/P01_daily.png",
+  "layers": [
+    {
+      "path": "delivery_1664x2496/雪音/P01_daily/layers/14_blink_half_半闭眼/eyes.png",
+      "origin": [
+        585,
+        195
+      ],
+      "component": "eyes"
+    },
+    {
+      "path": "delivery_1664x2496/雪音/P01_daily/layers/02_talk_自然说话/mouth.png",
+      "origin": [
+        585,
+        195
+      ],
+      "component": "mouth"
+    }
+  ],
+  "canvas": [
+    1664,
+    2496
+  ],
+  "output": "delivery_1664x2496/雪音/P01_daily/mix/blink_half_talk.png",
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "base_rgba_sha256": "4e7fad2cd09c69f9cd22b8b4f1a75c10e7507d7df5c3eb9e5a61d7ba25562692"
+}

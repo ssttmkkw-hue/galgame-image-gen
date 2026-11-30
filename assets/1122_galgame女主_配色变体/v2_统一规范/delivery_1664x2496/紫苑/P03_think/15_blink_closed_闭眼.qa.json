@@ -1,0 +1,45 @@
+{
+  "name": "15_blink_closed_闭眼",
+  "base": "delivery_1664x2496/紫苑/bodies/P03_think.png",
+  "donor": "sources/face_candidates/shion/15_blink_closed_闭眼.png",
+  "output": null,
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        0.9987707734107971,
+        -0.0008360738283954561,
+        0.24489004909992218
+      ],
+      [
+        0.0008360738283954561,
+        0.9987707734107971,
+        -0.39807984232902527
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "99bdd6812591294008318620675714b36b3cc21dbbbcdf0b0275bc06c9c3d086",
+  "outside_output_sha256": "99bdd6812591294008318620675714b36b3cc21dbbbcdf0b0275bc06c9c3d086",
+  "editable_pixels": 25324,
+  "changed_pixels": 25311
+}

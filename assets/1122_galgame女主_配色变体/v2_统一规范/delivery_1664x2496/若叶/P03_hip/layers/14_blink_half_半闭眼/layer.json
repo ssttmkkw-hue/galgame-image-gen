@@ -1,0 +1,25 @@
+{
+  "canvas": [
+    1664,
+    2496
+  ],
+  "origin": [
+    585,
+    195
+  ],
+  "size": [
+    520,
+    520
+  ],
+  "components": [
+    "eyes"
+  ],
+  "alpha_policy": "Blend patch RGB with its mask; preserve the master body alpha exactly.",
+  "base_rgba_sha256": "b9bd8863b4929c52c382dbde0c69f16dd7256fb089d92b510b0c2ab1c730ca47",
+  "character": "wakaba",
+  "character_name": "若叶",
+  "pose": "P03_hip",
+  "resolution_set": "delivery_1664x2496",
+  "body_relative_path": "delivery_1664x2496/若叶/bodies/P03_hip.png",
+  "body_upscaled": true
+}

@@ -1,0 +1,45 @@
+{
+  "name": "15_blink_closed_闭眼",
+  "base": "native_1024x1536/紫苑/bodies/P02_arms.png",
+  "donor": "sources/face_candidates/shion/15_blink_closed_闭眼.png",
+  "output": null,
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "eyes"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0069853067398071,
+        -0.004881571047008038,
+        -1.8486340045928955
+      ],
+      [
+        0.004881571047008038,
+        1.0069853067398071,
+        -2.311175584793091
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "23665797d88215b246fda34f38b1b0e1c835f47a31081642c23f9104d19271dd",
+  "outside_output_sha256": "23665797d88215b246fda34f38b1b0e1c835f47a31081642c23f9104d19271dd",
+  "editable_pixels": 9646,
+  "changed_pixels": 9644
+}

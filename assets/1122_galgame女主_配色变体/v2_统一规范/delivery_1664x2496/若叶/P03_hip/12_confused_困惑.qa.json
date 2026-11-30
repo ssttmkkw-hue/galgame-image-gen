@@ -1,0 +1,47 @@
+{
+  "name": "12_confused_困惑",
+  "base": "delivery_1664x2496/若叶/bodies/P03_hip.png",
+  "donor": "sources/face_candidates/wakaba/12_confused_困惑.png",
+  "output": null,
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        0.9958856701850891,
+        0.003971714526414871,
+        2.572557210922241
+      ],
+      [
+        -0.003971714526414871,
+        0.9958856701850891,
+        1.3084890842437744
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "92236a86bedf438741dbc1fb39cacb91060b9c7e12c2fcff3b8a8d46d5d19eb8",
+  "outside_output_sha256": "92236a86bedf438741dbc1fb39cacb91060b9c7e12c2fcff3b8a8d46d5d19eb8",
+  "editable_pixels": 37916,
+  "changed_pixels": 37910
+}

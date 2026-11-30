@@ -1,0 +1,47 @@
+{
+  "name": "12_confused_困惑",
+  "base": "native_1024x1536/雪音/bodies/P02_think.png",
+  "donor": "sources/face_candidates/yukine/12_confused_困惑.png",
+  "output": null,
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0015919208526611,
+        -0.000768354453612119,
+        -0.42031049728393555
+      ],
+      [
+        0.000768354453612119,
+        1.0015919208526611,
+        -0.5199122428894043
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "2eefea0ad1f1bc0a671323f09d2d2c955f7c3d9b1c4cafd21039a4878d49e26c",
+  "outside_output_sha256": "2eefea0ad1f1bc0a671323f09d2d2c955f7c3d9b1c4cafd21039a4878d49e26c",
+  "editable_pixels": 14446,
+  "changed_pixels": 14442
+}

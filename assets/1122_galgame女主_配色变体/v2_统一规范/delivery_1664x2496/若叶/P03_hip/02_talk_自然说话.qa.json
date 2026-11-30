@@ -1,0 +1,45 @@
+{
+  "name": "02_talk_自然说话",
+  "base": "delivery_1664x2496/若叶/bodies/P03_hip.png",
+  "donor": "sources/face_candidates/wakaba/02_talk_自然说话.png",
+  "output": null,
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "mouth"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0072240829467773,
+        -0.00283883698284626,
+        2.6778743267059326
+      ],
+      [
+        0.00283883698284626,
+        1.0072240829467773,
+        5.436276912689209
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "c07d739ba5a33dd2464be219b3b3e5162646e85b604e54b75526c42846c9dd36",
+  "outside_output_sha256": "c07d739ba5a33dd2464be219b3b3e5162646e85b604e54b75526c42846c9dd36",
+  "editable_pixels": 3270,
+  "changed_pixels": 3268
+}

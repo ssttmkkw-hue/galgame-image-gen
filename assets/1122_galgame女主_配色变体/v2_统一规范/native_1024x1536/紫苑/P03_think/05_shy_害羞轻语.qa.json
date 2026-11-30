@@ -1,0 +1,47 @@
+{
+  "name": "05_shy_害羞轻语",
+  "base": "native_1024x1536/紫苑/bodies/P03_think.png",
+  "donor": "sources/face_candidates/shion/05_shy_害羞轻语.png",
+  "output": null,
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        0.9719839692115784,
+        -0.014263449236750603,
+        8.257317543029785
+      ],
+      [
+        0.014263449236750603,
+        0.9719839692115784,
+        -3.422954559326172
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "c73644e5739eddc3814da8a665d0d286d9c343cccd83a1482fd9c5e5dd182109",
+  "outside_output_sha256": "c73644e5739eddc3814da8a665d0d286d9c343cccd83a1482fd9c5e5dd182109",
+  "editable_pixels": 14414,
+  "changed_pixels": 14390
+}

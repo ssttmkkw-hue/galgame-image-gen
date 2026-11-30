@@ -1,0 +1,47 @@
+{
+  "name": "06_explain_认真解释",
+  "base": "native_1024x1536/雪音/bodies/P03_tender.png",
+  "donor": "sources/face_candidates/yukine/06_explain_认真解释.png",
+  "output": null,
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0324832201004028,
+        0.0348019041121006,
+        -1.882563829421997
+      ],
+      [
+        -0.0348019041121006,
+        1.0324832201004028,
+        13.19198226928711
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "e3e00c615eae814d6666a75a77a96cca8aade2b0215f7e1140047d02c0f03bf5",
+  "outside_output_sha256": "e3e00c615eae814d6666a75a77a96cca8aade2b0215f7e1140047d02c0f03bf5",
+  "editable_pixels": 14446,
+  "changed_pixels": 14441
+}

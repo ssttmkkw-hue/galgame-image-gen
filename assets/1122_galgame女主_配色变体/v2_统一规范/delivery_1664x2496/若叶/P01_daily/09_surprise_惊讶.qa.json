@@ -1,0 +1,47 @@
+{
+  "name": "09_surprise_惊讶",
+  "base": "delivery_1664x2496/若叶/bodies/P01_daily.png",
+  "donor": "sources/face_candidates/wakaba/09_surprise_惊讶.png",
+  "output": "delivery_1664x2496/若叶/P01_daily/09_surprise_惊讶.png",
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes",
+    "mouth",
+    "cheeks"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        0.999609649181366,
+        0.0008446358260698617,
+        -0.3954009711742401
+      ],
+      [
+        -0.0008446358260698617,
+        0.999609649181366,
+        0.2585729658603668
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "0f17456e9754296350538dce3a687095167766e6ba8bff178f80307be38aae9f",
+  "outside_output_sha256": "0f17456e9754296350538dce3a687095167766e6ba8bff178f80307be38aae9f",
+  "editable_pixels": 53981,
+  "changed_pixels": 53971
+}

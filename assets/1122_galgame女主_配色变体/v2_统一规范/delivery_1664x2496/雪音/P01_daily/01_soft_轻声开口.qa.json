@@ -1,0 +1,45 @@
+{
+  "name": "01_soft_轻声开口",
+  "base": "delivery_1664x2496/雪音/bodies/P01_daily.png",
+  "donor": "sources/face_candidates/yukine/01_soft_轻声开口.png",
+  "output": "delivery_1664x2496/雪音/P01_daily/01_soft_轻声开口.png",
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "mouth"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0113085508346558,
+        -0.009005126543343067,
+        12.283047676086426
+      ],
+      [
+        0.009005126543343067,
+        1.0113085508346558,
+        14.254900932312012
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "c0cf38a026c3f7b1294b7f14c940e3785da60cba7a328a639f667e4136125bbc",
+  "outside_output_sha256": "c0cf38a026c3f7b1294b7f14c940e3785da60cba7a328a639f667e4136125bbc",
+  "editable_pixels": 3270,
+  "changed_pixels": 3270
+}

@@ -1,0 +1,45 @@
+{
+  "name": "14_blink_half_半闭眼",
+  "base": "delivery_1664x2496/雪音/bodies/P01_daily.png",
+  "donor": "sources/face_candidates/yukine/14_blink_half_半闭眼.png",
+  "output": "delivery_1664x2496/雪音/P01_daily/14_blink_half_半闭眼.png",
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "eyes"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        0.999428391456604,
+        -0.0004601500986609608,
+        0.19704292714595795
+      ],
+      [
+        0.0004601500986609608,
+        0.999428391456604,
+        -0.31897634267807007
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "3b753a18ceca5287888ab0f621a1ec48ff4c761a77c4ea45ceadcbad126445ff",
+  "outside_output_sha256": "3b753a18ceca5287888ab0f621a1ec48ff4c761a77c4ea45ceadcbad126445ff",
+  "editable_pixels": 25324,
+  "changed_pixels": 25304
+}

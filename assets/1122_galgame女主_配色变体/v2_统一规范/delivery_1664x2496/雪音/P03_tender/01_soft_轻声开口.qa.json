@@ -1,0 +1,45 @@
+{
+  "name": "01_soft_轻声开口",
+  "base": "delivery_1664x2496/雪音/bodies/P03_tender.png",
+  "donor": "sources/face_candidates/yukine/01_soft_轻声开口.png",
+  "output": null,
+  "canvas": [
+    1664,
+    2496
+  ],
+  "crop_box": [
+    585,
+    195,
+    1105,
+    715
+  ],
+  "layer_origin": [
+    585,
+    195
+  ],
+  "components": [
+    "mouth"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0082372426986694,
+        -0.0072928969748318195,
+        11.659459114074707
+      ],
+      [
+        0.0072928969748318195,
+        1.0082372426986694,
+        16.061079025268555
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "37099e21ea5c5baaa8f0e921044a8a7250a95732e82f63f2e74add4bd3d5814f",
+  "outside_output_sha256": "37099e21ea5c5baaa8f0e921044a8a7250a95732e82f63f2e74add4bd3d5814f",
+  "editable_pixels": 3270,
+  "changed_pixels": 3270
+}

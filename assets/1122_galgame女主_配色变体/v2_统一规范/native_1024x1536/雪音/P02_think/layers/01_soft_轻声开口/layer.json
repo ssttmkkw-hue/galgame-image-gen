@@ -1,0 +1,25 @@
+{
+  "canvas": [
+    1024,
+    1536
+  ],
+  "origin": [
+    360,
+    120
+  ],
+  "size": [
+    320,
+    320
+  ],
+  "components": [
+    "mouth"
+  ],
+  "alpha_policy": "Blend patch RGB with its mask; preserve the master body alpha exactly.",
+  "base_rgba_sha256": "bf9c8b4c9a6cee22726c3876c3bf90c32e2dc5895e5545de3c9227c8e321b400",
+  "character": "yukine",
+  "character_name": "雪音",
+  "pose": "P02_think",
+  "resolution_set": "native_1024x1536",
+  "body_relative_path": "native_1024x1536/雪音/bodies/P02_think.png",
+  "body_upscaled": false
+}

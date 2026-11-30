@@ -1,0 +1,45 @@
+{
+  "name": "15_blink_closed_闭眼",
+  "base": "native_1024x1536/雪音/bodies/P01_daily.png",
+  "donor": "sources/face_candidates/yukine/15_blink_closed_闭眼.png",
+  "output": "native_1024x1536/雪音/P01_daily/15_blink_closed_闭眼.png",
+  "canvas": [
+    1024,
+    1536
+  ],
+  "crop_box": [
+    360,
+    120,
+    680,
+    440
+  ],
+  "layer_origin": [
+    360,
+    120
+  ],
+  "components": [
+    "eyes"
+  ],
+  "registration": {
+    "applied": true,
+    "affine": [
+      [
+        1.0004892349243164,
+        -0.0006590670673176646,
+        0.0380617193877697
+      ],
+      [
+        0.0006590670673176646,
+        1.0004892349243164,
+        -0.3441714346408844
+      ]
+    ]
+  },
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "protected_occlusion_changed_pixels": 0,
+  "outside_reference_sha256": "24993465379f46f3e56ca9d9f9f8771a02012a8ae410f33e984c5ac25045f1f8",
+  "outside_output_sha256": "24993465379f46f3e56ca9d9f9f8771a02012a8ae410f33e984c5ac25045f1f8",
+  "editable_pixels": 9646,
+  "changed_pixels": 9638
+}

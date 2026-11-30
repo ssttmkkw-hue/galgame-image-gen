@@ -1,0 +1,286 @@
+{
+  "common": "Use case: identity-preserve.\nImage 1 is the EXACT FIXED square face reference crop to edit, including the partial hair and uniform. Output one single square crop with IDENTICAL framing, position, scale and angle. No zooming or reframing. Keep the exact heroine identity, face outline, original eye-center positions, nose, irises and eye color, hairstyle and EVERY hair strand, accessories, uniform and linework. Change ONLY eyebrows, eyelids, mouth and explicitly required cheek emotion. Head and chin never move. Preserve original colors and lighting so this can be pasted into the original image. Same delicate luminous galgame fine colored lineart and jewel-eyed cel-shading. Do NOT add text, labels, scene, symbols, panels or extra characters. Keep the existing transparency.",
+  "states": [
+    {
+      "id": "07_angry",
+      "cn": "生气",
+      "act": "Clearly ANGRY / FIRMLY OBJECTING. Eyebrows visibly angle inward and downward, attentive slightly narrowed open eyes, small firmly OPEN speaking mouth with downturned corners. An unmistakably annoyed expression, never a gentle smile or a sad face. No anger symbols."
+    },
+    {
+      "id": "08_cry",
+      "cn": "哭泣",
+      "act": "Clearly CRYING WITH TEARS. Inner brows raised in distress, both eyes remain open and visibly wet, small clear tears gather below both eyes and run a short distance down the upper cheeks. Small trembling open mouth. Sad vulnerable expression. Tears stay close beneath eyes on the cheeks, not on the hair or clothes. No huge cartoon streams."
+    },
+    {
+      "id": "09_surprise",
+      "cn": "惊讶",
+      "act": "Clearly SURPRISED. Both eyes widen with raised upper eyelids, eyebrows lifted, very small rounded O-shaped open mouth. Keep same eye centers and iris colors, no head movement. Genuine startled reaction; no angry brow, no oversized screaming mouth."
+    },
+    {
+      "id": "10_sad",
+      "cn": "难过",
+      "act": "Clearly SAD, QUIETLY HURT without tears. Inner eyebrows gently raised, upper eyelids lowered slightly, gaze downward very subtly, small CLOSED mouth with downturned corners. A visible sorrowful expression, distinct from both anger and shyness."
+    },
+    {
+      "id": "11_worried",
+      "cn": "担忧",
+      "act": "Clearly WORRIED / CONCERNED. Eyebrows pulled slightly together with lifted inner ends, eyes attentive and uncertain while still looking at viewer, lips slightly parted in a small horizontal opening. Quiet concern rather than tears or anger. No sweat symbol."
+    },
+    {
+      "id": "12_confused",
+      "cn": "困惑",
+      "act": "Clearly CONFUSED / QUESTIONING. One eyebrow raised and the other slightly lowered, tiny sideways glance with eye centers fixed, small asymmetric half-open mouth. A questioning mildly puzzled expression, not angry, sad or flirtatious. No question-mark graphics."
+    },
+    {
+      "id": "13_smug",
+      "cn": "得意",
+      "act": "Subtly SMUG / PLEASED WITH HERSELF. One eyebrow slightly raised, eyes half-relaxed but both remain open, small CLOSED-MOUTH asymmetric smile with one corner lifted. Cute restrained confidence, not a villainous grin, no teeth."
+    },
+    {
+      "id": "14_blink_half",
+      "cn": "半闭眼",
+      "act": "HALF-BLINK animation frame. Lower BOTH upper eyelids to exactly halfway across the original irises, both eye centers stay unchanged and remaining iris color stays identical. Keep original eyebrows, nose, blush and neutral CLOSED-MOUTH smile EXACTLY unchanged. No head movement, no emotional shift."
+    },
+    {
+      "id": "15_blink_closed",
+      "cn": "闭眼",
+      "act": "FULL-BLINK animation frame. BOTH eyes fully closed with delicate curved upper lash lines located on the original eye region. Keep original eyebrows, nose, blush and neutral CLOSED-MOUTH smile EXACTLY unchanged. Calm relaxed expression; not laughing or crying. No head movement."
+    }
+  ],
+  "jobs": [
+    {
+      "id": "wakaba_07_angry",
+      "char": "若叶",
+      "cid": "wakaba",
+      "state": "生气",
+      "ref": "sources/face_references/wakaba.png",
+      "target": "sources/face_candidates/wakaba/07_angry_生气.png",
+      "prompt": "Use case: identity-preserve.\nImage 1 is the EXACT FIXED square face reference crop to edit, including the partial hair and uniform. Output one single square crop with IDENTICAL framing, position, scale and angle. No zooming or reframing. Keep the exact heroine identity, face outline, original eye-center positions, nose, irises and eye color, hairstyle and EVERY hair strand, accessories, uniform and linework. Change ONLY eyebrows, eyelids, mouth and explicitly required cheek emotion. Head and chin never move. Preserve original colors and lighting so this can be pasted into the original image. Same delicate luminous galgame fine colored lineart and jewel-eyed cel-shading. Do NOT add text, labels, scene, symbols, panels or extra characters. Keep the existing transparency.\nFACIAL ACTING REQUIRED: Clearly ANGRY / FIRMLY OBJECTING. Eyebrows visibly angle inward and downward, attentive slightly narrowed open eyes, small firmly OPEN speaking mouth with downturned corners. An unmistakably annoyed expression, never a gentle smile or a sad face. No anger symbols."
+    },
+    {
+      "id": "shion_07_angry",
+      "char": "紫苑",
+      "cid": "shion",
+      "state": "生气",
+      "ref": "sources/face_references/shion.png",
+      "target": "sources/face_candidates/shion/07_angry_生气.png",
+      "prompt": "Use case: identity-preserve.\nImage 1 is the EXACT FIXED square face reference crop to edit, including the partial hair and uniform. Output one single square crop with IDENTICAL framing, position, scale and angle. No zooming or reframing. Keep the exact heroine identity, face outline, original eye-center positions, nose, irises and eye color, hairstyle and EVERY hair strand, accessories, uniform and linework. Change ONLY eyebrows, eyelids, mouth and explicitly required cheek emotion. Head and chin never move. Preserve original colors and lighting so this can be pasted into the original image. Same delicate luminous galgame fine colored lineart and jewel-eyed cel-shading. Do NOT add text, labels, scene, symbols, panels or extra characters. Keep the existing transparency.\nFACIAL ACTING REQUIRED: Clearly ANGRY / FIRMLY OBJECTING. Eyebrows visibly angle inward and downward, attentive slightly narrowed open eyes, small firmly OPEN speaking mouth with downturned corners. An unmistakably annoyed expression, never a gentle smile or a sad face. No anger symbols."
+    },
+    {
+      "id": "yukine_08_cry",
+      "char": "雪音",
+      "cid": "yukine",
+      "state": "哭泣",
+      "ref": "sources/face_references/yukine.png",
+      "target": "sources/face_candidates/yukine/08_cry_哭泣.png",
+      "prompt": "Use case: identity-preserve.\nImage 1 is the EXACT FIXED square face reference crop to edit, including the partial hair and uniform. Output one single square crop with IDENTICAL framing, position, scale and angle. No zooming or reframing. Keep the exact heroine identity, face outline, original eye-center positions, nose, irises and eye color, hairstyle and EVERY hair strand, accessories, uniform and linework. Change ONLY eyebrows, eyelids, mouth and explicitly required cheek emotion. Head and chin never move. Preserve original colors and lighting so this can be pasted into the original image. Same delicate luminous galgame fine colored lineart and jewel-eyed cel-shading. Do NOT add text, labels, scene, symbols, panels or extra characters. Keep the existing transparency.\nFACIAL ACTING REQUIRED: Clearly CRYING WITH TEARS. Inner brows raised in distress, both eyes remain open and visibly wet, small clear tears gather below both eyes and run a short distance down the upper cheeks. Small trembling open mouth. Sad vulnerable expression. Tears stay close beneath eyes on the cheeks, not on the hair or clothes. No huge cartoon streams."
+    },
+    {
+      "id": "wakaba_08_cry",
+      "char": "若叶",
+      "cid": "wakaba",
+      "state": "哭泣",
+      "ref": "sources/face_references/wakaba.png",
+      "target": "sources/face_candidates/wakaba/08_cry_哭泣.png",
+      "prompt": "Use case: identity-preserve.\nImage 1 is the EXACT FIXED square face reference crop to edit, including the partial hair and uniform. Output one single square crop with IDENTICAL framing, position, scale and angle. No zooming or reframing. Keep the exact heroine identity, face outline, original eye-center positions, nose, irises and eye color, hairstyle and EVERY hair strand, accessories, uniform and linework. Change ONLY eyebrows, eyelids, mouth and explicitly required cheek emotion. Head and chin never move. Preserve original colors and lighting so this can be pasted into the original image. Same delicate luminous galgame fine colored lineart and jewel-eyed cel-shading. Do NOT add text, labels, scene, symbols, panels or extra characters. Keep the existing transparency.\nFACIAL ACTING REQUIRED: Clearly CRYING WITH TEARS. Inner brows raised in distress, both eyes remain open and visibly wet, small clear tears gather below both eyes and run a short distance down the upper cheeks. Small trembling open mouth. Sad vulnerable expression. Tears stay close beneath eyes on the cheeks, not on the hair or clothes. No huge cartoon streams."
+    },
+    {
+      "id": "shion_08_cry",
+      "char": "紫苑",
+      "cid": "shion",
+      "state": "哭泣",
+      "ref": "sources/face_references/shion.png",
+      "target": "sources/face_candidates/shion/08_cry_哭泣.png",
+      "prompt": "Use case: identity-preserve.\nImage 1 is the EXACT FIXED square face reference crop to edit, including the partial hair and uniform. Output one single square crop with IDENTICAL framing, position, scale and angle. No zooming or reframing. Keep the exact heroine identity, face outline, original eye-center positions, nose, irises and eye color, hairstyle and EVERY hair strand, accessories, uniform and linework. Change ONLY eyebrows, eyelids, mouth and explicitly required cheek emotion. Head and chin never move. Preserve original colors and lighting so this can be pasted into the original image. Same delicate luminous galgame fine colored lineart and jewel-eyed cel-shading. Do NOT add text, labels, scene, symbols, panels or extra characters. Keep the existing transparency.\nFACIAL ACTING REQUIRED: Clearly CRYING WITH TEARS. Inner brows raised in distress, both eyes remain open and visibly wet, small clear tears gather below both eyes and run a short distance down the upper cheeks. Small trembling open mouth. Sad vulnerable expression. Tears stay close beneath eyes on the cheeks, not on the hair or clothes. No huge cartoon streams."
+    },
+    {
+      "id": "yukine_09_surprise",
+      "char": "雪音",
+      "cid": "yukine",
+      "state": "惊讶",
+      "ref": "sources/face_references/yukine.png",
+      "target": "sources/face_candidates/yukine/09_surprise_惊讶.png",
+      "prompt": "Use case: identity-preserve.\nImage 1 is the EXACT FIXED square face reference crop to edit, including the partial hair and uniform. Output one single square crop with IDENTICAL framing, position, scale and angle. No zooming or reframing. Keep the exact heroine identity, face outline, original eye-center positions, nose, irises and eye color, hairstyle and EVERY hair strand, accessories, uniform and linework. Change ONLY eyebrows, eyelids, mouth and explicitly required cheek emotion. Head and chin never move. Preserve original colors and lighting so this can be pasted into the original image. Same delicate luminous galgame fine colored lineart and jewel-eyed cel-shading. Do NOT add text, labels, scene, symbols, panels or extra characters. Keep the existing transparency.\nFACIAL ACTING REQUIRED: Clearly SURPRISED. Both eyes widen with raised upper eyelids, eyebrows lifted, very small rounded O-shaped open mouth. Keep same eye centers and iris colors, no head movement. Genuine startled reaction; no angry brow, no oversized screaming mouth."
+    },
+    {
+      "id": "wakaba_09_surprise",
+      "char": "若叶",
+      "cid": "wakaba",
+      "state": "惊讶",
+      "ref": "sources/face_references/wakaba.png",
+      "target": "sources/face_candidates/wakaba/09_surprise_惊讶.png",
+      "prompt": "Use case: identity-preserve.\nImage 1 is the EXACT FIXED square face reference crop to edit, including the partial hair and uniform. Output one single square crop with IDENTICAL framing, position, scale and angle. No zooming or reframing. Keep the exact heroine identity, face outline, original eye-center positions, nose, irises and eye color, hairstyle and EVERY hair strand, accessories, uniform and linework. Change ONLY eyebrows, eyelids, mouth and explicitly required cheek emotion. Head and chin never move. Preserve original colors and lighting so this can be pasted into the original image. Same delicate luminous galgame fine colored lineart and jewel-eyed cel-shading. Do NOT add text, labels, scene, symbols, panels or extra characters. Keep the existing transparency.\nFACIAL ACTING REQUIRED: Clearly SURPRISED. Both eyes widen with raised upper eyelids, eyebrows lifted, very small rounded O-shaped open mouth. Keep same eye centers and iris colors, no head movement. Genuine startled reaction; no angry brow, no oversized screaming mouth."
+    },
+    {
+      "id": "shion_09_surprise",
+      "char": "紫苑",
+      "cid": "shion",
+      "state": "惊讶",
+      "ref": "sources/face_references/shion.png",
+      "target": "sources/face_candidates/shion/09_surprise_惊讶.png",
+      "prompt": "Use case: identity-preserve.\nImage 1 is the EXACT FIXED square face reference crop to edit, including the partial hair and uniform. Output one single square crop with IDENTICAL framing, position, scale and angle. No zooming or reframing. Keep the exact heroine identity, face outline, original eye-center positions, nose, irises and eye color, hairstyle and EVERY hair strand, accessories, uniform and linework. Change ONLY eyebrows, eyelids, mouth and explicitly required cheek emotion. Head and chin never move. Preserve original colors and lighting so this can be pasted into the original image. Same delicate luminous galgame fine colored lineart and jewel-eyed cel-shading. Do NOT add text, labels, scene, symbols, panels or extra characters. Keep the existing transparency.\nFACIAL ACTING REQUIRED: Clearly SURPRISED. Both eyes widen with raised upper eyelids, eyebrows lifted, very small rounded O-shaped open mouth. Keep same eye centers and iris colors, no head movement. Genuine startled reaction; no angry brow, no oversized screaming mouth."
+    },
+    {
+      "id": "yukine_10_sad",
+      "char": "雪音",
+      "cid": "yukine",
+      "state": "难过",
+      "ref": "sources/face_references/yukine.png",
+      "target": "sources/face_candidates/yukine/10_sad_难过.png",
+      "prompt": "Use case: identity-preserve.\nImage 1 is the EXACT FIXED square face reference crop to edit, including the partial hair and uniform. Output one single square crop with IDENTICAL framing, position, scale and angle. No zooming or reframing. Keep the exact heroine identity, face outline, original eye-center positions, nose, irises and eye color, hairstyle and EVERY hair strand, accessories, uniform and linework. Change ONLY eyebrows, eyelids, mouth and explicitly required cheek emotion. Head and chin never move. Preserve original colors and lighting so this can be pasted into the original image. Same delicate luminous galgame fine colored lineart and jewel-eyed cel-shading. Do NOT add text, labels, scene, symbols, panels or extra characters. Keep the existing transparency.\nFACIAL ACTING REQUIRED: Clearly SAD, QUIETLY HURT without tears. Inner eyebrows gently raised, upper eyelids lowered slightly, gaze downward very subtly, small CLOSED mouth with downturned corners. A visible sorrowful expression, distinct from both anger and shyness."
+    },
+    {
+      "id": "wakaba_10_sad",
+      "char": "若叶",
+      "cid": "wakaba",
+      "state": "难过",
+      "ref": "sources/face_references/wakaba.png",
+      "target": "sources/face_candidates/wakaba/10_sad_难过.png",
+      "prompt": "Use case: identity-preserve.\nImage 1 is the EXACT FIXED square face reference crop to edit, including the partial hair and uniform. Output one single square crop with IDENTICAL framing, position, scale and angle. No zooming or reframing. Keep the exact heroine identity, face outline, original eye-center positions, nose, irises and eye color, hairstyle and EVERY hair strand, accessories, uniform and linework. Change ONLY eyebrows, eyelids, mouth and explicitly required cheek emotion. Head and chin never move. Preserve original colors and lighting so this can be pasted into the original image. Same delicate luminous galgame fine colored lineart and jewel-eyed cel-shading. Do NOT add text, labels, scene, symbols, panels or extra characters. Keep the existing transparency.\nFACIAL ACTING REQUIRED: Clearly SAD, QUIETLY HURT without tears. Inner eyebrows gently raised, upper eyelids lowered slightly, gaze downward very subtly, small CLOSED mouth with downturned corners. A visible sorrowful expression, distinct from both anger and shyness."
+    },
+    {
+      "id": "shion_10_sad",
+      "char": "紫苑",
+      "cid": "shion",
+      "state": "难过",
+      "ref": "sources/face_references/shion.png",
+      "target": "sources/face_candidates/shion/10_sad_难过.png",
+      "prompt": "Use case: identity-preserve.\nImage 1 is the EXACT FIXED square face reference crop to edit, including the partial hair and uniform. Output one single square crop with IDENTICAL framing, position, scale and angle. No zooming or reframing. Keep the exact heroine identity, face outline, original eye-center positions, nose, irises and eye color, hairstyle and EVERY hair strand, accessories, uniform and linework. Change ONLY eyebrows, eyelids, mouth and explicitly required cheek emotion. Head and chin never move. Preserve original colors and lighting so this can be pasted into the original image. Same delicate luminous galgame fine colored lineart and jewel-eyed cel-shading. Do NOT add text, labels, scene, symbols, panels or extra characters. Keep the existing transparency.\nFACIAL ACTING REQUIRED: Clearly SAD, QUIETLY HURT without tears. Inner eyebrows gently raised, upper eyelids lowered slightly, gaze downward very subtly, small CLOSED mouth with downturned corners. A visible sorrowful expression, distinct from both anger and shyness."
+    },
+    {
+      "id": "yukine_11_worried",
+      "char": "雪音",
+      "cid": "yukine",
+      "state": "担忧",
+      "ref": "sources/face_references/yukine.png",
+      "target": "sources/face_candidates/yukine/11_worried_担忧.png",
+      "prompt": "Use case: identity-preserve.\nImage 1 is the EXACT FIXED square face reference crop to edit, including the partial hair and uniform. Output one single square crop with IDENTICAL framing, position, scale and angle. No zooming or reframing. Keep the exact heroine identity, face outline, original eye-center positions, nose, irises and eye color, hairstyle and EVERY hair strand, accessories, uniform and linework. Change ONLY eyebrows, eyelids, mouth and explicitly required cheek emotion. Head and chin never move. Preserve original colors and lighting so this can be pasted into the original image. Same delicate luminous galgame fine colored lineart and jewel-eyed cel-shading. Do NOT add text, labels, scene, symbols, panels or extra characters. Keep the existing transparency.\nFACIAL ACTING REQUIRED: Clearly WORRIED / CONCERNED. Eyebrows pulled slightly together with lifted inner ends, eyes attentive and uncertain while still looking at viewer, lips slightly parted in a small horizontal opening. Quiet concern rather than tears or anger. No sweat symbol."
+    },
+    {
+      "id": "wakaba_11_worried",
+      "char": "若叶",
+      "cid": "wakaba",
+      "state": "担忧",
+      "ref": "sources/face_references/wakaba.png",
+      "target": "sources/face_candidates/wakaba/11_worried_担忧.png",
+      "prompt": "Use case: identity-preserve.\nImage 1 is the EXACT FIXED square face reference crop to edit, including the partial hair and uniform. Output one single square crop with IDENTICAL framing, position, scale and angle. No zooming or reframing. Keep the exact heroine identity, face outline, original eye-center positions, nose, irises and eye color, hairstyle and EVERY hair strand, accessories, uniform and linework. Change ONLY eyebrows, eyelids, mouth and explicitly required cheek emotion. Head and chin never move. Preserve original colors and lighting so this can be pasted into the original image. Same delicate luminous galgame fine colored lineart and jewel-eyed cel-shading. Do NOT add text, labels, scene, symbols, panels or extra characters. Keep the existing transparency.\nFACIAL ACTING REQUIRED: Clearly WORRIED / CONCERNED. Eyebrows pulled slightly together with lifted inner ends, eyes attentive and uncertain while still looking at viewer, lips slightly parted in a small horizontal opening. Quiet concern rather than tears or anger. No sweat symbol."
+    },
+    {
+      "id": "shion_11_worried",
+      "char": "紫苑",
+      "cid": "shion",
+      "state": "担忧",
+      "ref": "sources/face_references/shion.png",
+      "target": "sources/face_candidates/shion/11_worried_担忧.png",
+      "prompt": "Use case: identity-preserve.\nImage 1 is the EXACT FIXED square face reference crop to edit, including the partial hair and uniform. Output one single square crop with IDENTICAL framing, position, scale and angle. No zooming or reframing. Keep the exact heroine identity, face outline, original eye-center positions, nose, irises and eye color, hairstyle and EVERY hair strand, accessories, uniform and linework. Change ONLY eyebrows, eyelids, mouth and explicitly required cheek emotion. Head and chin never move. Preserve original colors and lighting so this can be pasted into the original image. Same delicate luminous galgame fine colored lineart and jewel-eyed cel-shading. Do NOT add text, labels, scene, symbols, panels or extra characters. Keep the existing transparency.\nFACIAL ACTING REQUIRED: Clearly WORRIED / CONCERNED. Eyebrows pulled slightly together with lifted inner ends, eyes attentive and uncertain while still looking at viewer, lips slightly parted in a small horizontal opening. Quiet concern rather than tears or anger. No sweat symbol."
+    },
+    {
+      "id": "yukine_12_confused",
+      "char": "雪音",
+      "cid": "yukine",
+      "state": "困惑",
+      "ref": "sources/face_references/yukine.png",
+      "target": "sources/face_candidates/yukine/12_confused_困惑.png",
+      "prompt": "Use case: identity-preserve.\nImage 1 is the EXACT FIXED square face reference crop to edit, including the partial hair and uniform. Output one single square crop with IDENTICAL framing, position, scale and angle. No zooming or reframing. Keep the exact heroine identity, face outline, original eye-center positions, nose, irises and eye color, hairstyle and EVERY hair strand, accessories, uniform and linework. Change ONLY eyebrows, eyelids, mouth and explicitly required cheek emotion. Head and chin never move. Preserve original colors and lighting so this can be pasted into the original image. Same delicate luminous galgame fine colored lineart and jewel-eyed cel-shading. Do NOT add text, labels, scene, symbols, panels or extra characters. Keep the existing transparency.\nFACIAL ACTING REQUIRED: Clearly CONFUSED / QUESTIONING. One eyebrow raised and the other slightly lowered, tiny sideways glance with eye centers fixed, small asymmetric half-open mouth. A questioning mildly puzzled expression, not angry, sad or flirtatious. No question-mark graphics."
+    },
+    {
+      "id": "wakaba_12_confused",
+      "char": "若叶",
+      "cid": "wakaba",
+      "state": "困惑",
+      "ref": "sources/face_references/wakaba.png",
+      "target": "sources/face_candidates/wakaba/12_confused_困惑.png",
+      "prompt": "Use case: identity-preserve.\nImage 1 is the EXACT FIXED square face reference crop to edit, including the partial hair and uniform. Output one single square crop with IDENTICAL framing, position, scale and angle. No zooming or reframing. Keep the exact heroine identity, face outline, original eye-center positions, nose, irises and eye color, hairstyle and EVERY hair strand, accessories, uniform and linework. Change ONLY eyebrows, eyelids, mouth and explicitly required cheek emotion. Head and chin never move. Preserve original colors and lighting so this can be pasted into the original image. Same delicate luminous galgame fine colored lineart and jewel-eyed cel-shading. Do NOT add text, labels, scene, symbols, panels or extra characters. Keep the existing transparency.\nFACIAL ACTING REQUIRED: Clearly CONFUSED / QUESTIONING. One eyebrow raised and the other slightly lowered, tiny sideways glance with eye centers fixed, small asymmetric half-open mouth. A questioning mildly puzzled expression, not angry, sad or flirtatious. No question-mark graphics."
+    },
+    {
+      "id": "shion_12_confused",
+      "char": "紫苑",
+      "cid": "shion",
+      "state": "困惑",
+      "ref": "sources/face_references/shion.png",
+      "target": "sources/face_candidates/shion/12_confused_困惑.png",
+      "prompt": "Use case: identity-preserve.\nImage 1 is the EXACT FIXED square face reference crop to edit, including the partial hair and uniform. Output one single square crop with IDENTICAL framing, position, scale and angle. No zooming or reframing. Keep the exact heroine identity, face outline, original eye-center positions, nose, irises and eye color, hairstyle and EVERY hair strand, accessories, uniform and linework. Change ONLY eyebrows, eyelids, mouth and explicitly required cheek emotion. Head and chin never move. Preserve original colors and lighting so this can be pasted into the original image. Same delicate luminous galgame fine colored lineart and jewel-eyed cel-shading. Do NOT add text, labels, scene, symbols, panels or extra characters. Keep the existing transparency.\nFACIAL ACTING REQUIRED: Clearly CONFUSED / QUESTIONING. One eyebrow raised and the other slightly lowered, tiny sideways glance with eye centers fixed, small asymmetric half-open mouth. A questioning mildly puzzled expression, not angry, sad or flirtatious. No question-mark graphics."
+    },
+    {
+      "id": "yukine_13_smug",
+      "char": "雪音",
+      "cid": "yukine",
+      "state": "得意",
+      "ref": "sources/face_references/yukine.png",
+      "target": "sources/face_candidates/yukine/13_smug_得意.png",
+      "prompt": "Use case: identity-preserve.\nImage 1 is the EXACT FIXED square face reference crop to edit, including the partial hair and uniform. Output one single square crop with IDENTICAL framing, position, scale and angle. No zooming or reframing. Keep the exact heroine identity, face outline, original eye-center positions, nose, irises and eye color, hairstyle and EVERY hair strand, accessories, uniform and linework. Change ONLY eyebrows, eyelids, mouth and explicitly required cheek emotion. Head and chin never move. Preserve original colors and lighting so this can be pasted into the original image. Same delicate luminous galgame fine colored lineart and jewel-eyed cel-shading. Do NOT add text, labels, scene, symbols, panels or extra characters. Keep the existing transparency.\nFACIAL ACTING REQUIRED: Subtly SMUG / PLEASED WITH HERSELF. One eyebrow slightly raised, eyes half-relaxed but both remain open, small CLOSED-MOUTH asymmetric smile with one corner lifted. Cute restrained confidence, not a villainous grin, no teeth."
+    },
+    {
+      "id": "wakaba_13_smug",
+      "char": "若叶",
+      "cid": "wakaba",
+      "state": "得意",
+      "ref": "sources/face_references/wakaba.png",
+      "target": "sources/face_candidates/wakaba/13_smug_得意.png",
+      "prompt": "Use case: identity-preserve.\nImage 1 is the EXACT FIXED square face reference crop to edit, including the partial hair and uniform. Output one single square crop with IDENTICAL framing, position, scale and angle. No zooming or reframing. Keep the exact heroine identity, face outline, original eye-center positions, nose, irises and eye color, hairstyle and EVERY hair strand, accessories, uniform and linework. Change ONLY eyebrows, eyelids, mouth and explicitly required cheek emotion. Head and chin never move. Preserve original colors and lighting so this can be pasted into the original image. Same delicate luminous galgame fine colored lineart and jewel-eyed cel-shading. Do NOT add text, labels, scene, symbols, panels or extra characters. Keep the existing transparency.\nFACIAL ACTING REQUIRED: Subtly SMUG / PLEASED WITH HERSELF. One eyebrow slightly raised, eyes half-relaxed but both remain open, small CLOSED-MOUTH asymmetric smile with one corner lifted. Cute restrained confidence, not a villainous grin, no teeth."
+    },
+    {
+      "id": "shion_13_smug",
+      "char": "紫苑",
+      "cid": "shion",
+      "state": "得意",
+      "ref": "sources/face_references/shion.png",
+      "target": "sources/face_candidates/shion/13_smug_得意.png",
+      "prompt": "Use case: identity-preserve.\nImage 1 is the EXACT FIXED square face reference crop to edit, including the partial hair and uniform. Output one single square crop with IDENTICAL framing, position, scale and angle. No zooming or reframing. Keep the exact heroine identity, face outline, original eye-center positions, nose, irises and eye color, hairstyle and EVERY hair strand, accessories, uniform and linework. Change ONLY eyebrows, eyelids, mouth and explicitly required cheek emotion. Head and chin never move. Preserve original colors and lighting so this can be pasted into the original image. Same delicate luminous galgame fine colored lineart and jewel-eyed cel-shading. Do NOT add text, labels, scene, symbols, panels or extra characters. Keep the existing transparency.\nFACIAL ACTING REQUIRED: Subtly SMUG / PLEASED WITH HERSELF. One eyebrow slightly raised, eyes half-relaxed but both remain open, small CLOSED-MOUTH asymmetric smile with one corner lifted. Cute restrained confidence, not a villainous grin, no teeth."
+    },
+    {
+      "id": "yukine_14_blink_half",
+      "char": "雪音",
+      "cid": "yukine",
+      "state": "半闭眼",
+      "ref": "sources/face_references/yukine.png",
+      "target": "sources/face_candidates/yukine/14_blink_half_半闭眼.png",
+      "prompt": "Use case: identity-preserve.\nImage 1 is the EXACT FIXED square face reference crop to edit, including the partial hair and uniform. Output one single square crop with IDENTICAL framing, position, scale and angle. No zooming or reframing. Keep the exact heroine identity, face outline, original eye-center positions, nose, irises and eye color, hairstyle and EVERY hair strand, accessories, uniform and linework. Change ONLY eyebrows, eyelids, mouth and explicitly required cheek emotion. Head and chin never move. Preserve original colors and lighting so this can be pasted into the original image. Same delicate luminous galgame fine colored lineart and jewel-eyed cel-shading. Do NOT add text, labels, scene, symbols, panels or extra characters. Keep the existing transparency.\nFACIAL ACTING REQUIRED: HALF-BLINK animation frame. Lower BOTH upper eyelids to exactly halfway across the original irises, both eye centers stay unchanged and remaining iris color stays identical. Keep original eyebrows, nose, blush and neutral CLOSED-MOUTH smile EXACTLY unchanged. No head movement, no emotional shift."
+    },
+    {
+      "id": "wakaba_14_blink_half",
+      "char": "若叶",
+      "cid": "wakaba",
+      "state": "半闭眼",
+      "ref": "sources/face_references/wakaba.png",
+      "target": "sources/face_candidates/wakaba/14_blink_half_半闭眼.png",
+      "prompt": "Use case: identity-preserve.\nImage 1 is the EXACT FIXED square face reference crop to edit, including the partial hair and uniform. Output one single square crop with IDENTICAL framing, position, scale and angle. No zooming or reframing. Keep the exact heroine identity, face outline, original eye-center positions, nose, irises and eye color, hairstyle and EVERY hair strand, accessories, uniform and linework. Change ONLY eyebrows, eyelids, mouth and explicitly required cheek emotion. Head and chin never move. Preserve original colors and lighting so this can be pasted into the original image. Same delicate luminous galgame fine colored lineart and jewel-eyed cel-shading. Do NOT add text, labels, scene, symbols, panels or extra characters. Keep the existing transparency.\nFACIAL ACTING REQUIRED: HALF-BLINK animation frame. Lower BOTH upper eyelids to exactly halfway across the original irises, both eye centers stay unchanged and remaining iris color stays identical. Keep original eyebrows, nose, blush and neutral CLOSED-MOUTH smile EXACTLY unchanged. No head movement, no emotional shift."
+    },
+    {
+      "id": "shion_14_blink_half",
+      "char": "紫苑",
+      "cid": "shion",
+      "state": "半闭眼",
+      "ref": "sources/face_references/shion.png",
+      "target": "sources/face_candidates/shion/14_blink_half_半闭眼.png",
+      "prompt": "Use case: identity-preserve.\nImage 1 is the EXACT FIXED square face reference crop to edit, including the partial hair and uniform. Output one single square crop with IDENTICAL framing, position, scale and angle. No zooming or reframing. Keep the exact heroine identity, face outline, original eye-center positions, nose, irises and eye color, hairstyle and EVERY hair strand, accessories, uniform and linework. Change ONLY eyebrows, eyelids, mouth and explicitly required cheek emotion. Head and chin never move. Preserve original colors and lighting so this can be pasted into the original image. Same delicate luminous galgame fine colored lineart and jewel-eyed cel-shading. Do NOT add text, labels, scene, symbols, panels or extra characters. Keep the existing transparency.\nFACIAL ACTING REQUIRED: HALF-BLINK animation frame. Lower BOTH upper eyelids to exactly halfway across the original irises, both eye centers stay unchanged and remaining iris color stays identical. Keep original eyebrows, nose, blush and neutral CLOSED-MOUTH smile EXACTLY unchanged. No head movement, no emotional shift."
+    },
+    {
+      "id": "yukine_15_blink_closed",
+      "char": "雪音",
+      "cid": "yukine",
+      "state": "闭眼",
+      "ref": "sources/face_references/yukine.png",
+      "target": "sources/face_candidates/yukine/15_blink_closed_闭眼.png",
+      "prompt": "Use case: identity-preserve.\nImage 1 is the EXACT FIXED square face reference crop to edit, including the partial hair and uniform. Output one single square crop with IDENTICAL framing, position, scale and angle. No zooming or reframing. Keep the exact heroine identity, face outline, original eye-center positions, nose, irises and eye color, hairstyle and EVERY hair strand, accessories, uniform and linework. Change ONLY eyebrows, eyelids, mouth and explicitly required cheek emotion. Head and chin never move. Preserve original colors and lighting so this can be pasted into the original image. Same delicate luminous galgame fine colored lineart and jewel-eyed cel-shading. Do NOT add text, labels, scene, symbols, panels or extra characters. Keep the existing transparency.\nFACIAL ACTING REQUIRED: FULL-BLINK animation frame. BOTH eyes fully closed with delicate curved upper lash lines located on the original eye region. Keep original eyebrows, nose, blush and neutral CLOSED-MOUTH smile EXACTLY unchanged. Calm relaxed expression; not laughing or crying. No head movement."
+    },
+    {
+      "id": "wakaba_15_blink_closed",
+      "char": "若叶",
+      "cid": "wakaba",
+      "state": "闭眼",
+      "ref": "sources/face_references/wakaba.png",
+      "target": "sources/face_candidates/wakaba/15_blink_closed_闭眼.png",
+      "prompt": "Use case: identity-preserve.\nImage 1 is the EXACT FIXED square face reference crop to edit, including the partial hair and uniform. Output one single square crop with IDENTICAL framing, position, scale and angle. No zooming or reframing. Keep the exact heroine identity, face outline, original eye-center positions, nose, irises and eye color, hairstyle and EVERY hair strand, accessories, uniform and linework. Change ONLY eyebrows, eyelids, mouth and explicitly required cheek emotion. Head and chin never move. Preserve original colors and lighting so this can be pasted into the original image. Same delicate luminous galgame fine colored lineart and jewel-eyed cel-shading. Do NOT add text, labels, scene, symbols, panels or extra characters. Keep the existing transparency.\nFACIAL ACTING REQUIRED: FULL-BLINK animation frame. BOTH eyes fully closed with delicate curved upper lash lines located on the original eye region. Keep original eyebrows, nose, blush and neutral CLOSED-MOUTH smile EXACTLY unchanged. Calm relaxed expression; not laughing or crying. No head movement."
+    },
+    {
+      "id": "shion_15_blink_closed",
+      "char": "紫苑",
+      "cid": "shion",
+      "state": "闭眼",
+      "ref": "sources/face_references/shion.png",
+      "target": "sources/face_candidates/shion/15_blink_closed_闭眼.png",
+      "prompt": "Use case: identity-preserve.\nImage 1 is the EXACT FIXED square face reference crop to edit, including the partial hair and uniform. Output one single square crop with IDENTICAL framing, position, scale and angle. No zooming or reframing. Keep the exact heroine identity, face outline, original eye-center positions, nose, irises and eye color, hairstyle and EVERY hair strand, accessories, uniform and linework. Change ONLY eyebrows, eyelids, mouth and explicitly required cheek emotion. Head and chin never move. Preserve original colors and lighting so this can be pasted into the original image. Same delicate luminous galgame fine colored lineart and jewel-eyed cel-shading. Do NOT add text, labels, scene, symbols, panels or extra characters. Keep the existing transparency.\nFACIAL ACTING REQUIRED: FULL-BLINK animation frame. BOTH eyes fully closed with delicate curved upper lash lines located on the original eye region. Keep original eyebrows, nose, blush and neutral CLOSED-MOUTH smile EXACTLY unchanged. Calm relaxed expression; not laughing or crying. No head movement."
+    }
+  ]
+}
