@@ -7,3 +7,5 @@
 已有质量参考包：雪音、若叶、紫苑的立绘见 [角色素材索引](assets/1122_galgame女主_配色变体/README.md)。这一批只作为画质与分层完成度的样例，不要照搬这三人的五官、发型或服装。
 
 本轮新做 3 名角色（人设沿用 `codex-12-galgame-live2d-art` 的 01-suino / 02-mio / 03-kotoha）。制作要求见 [docs/BRIEF.md](docs/BRIEF.md)，进度见 [docs/PROGRESS.md](docs/PROGRESS.md)。
+
+雪音、若叶、紫苑的说话、眨眼与发梢摆动样例见 [Live2D 半身分层素材](assets/1122_galgame女主_配色变体/live2d/README.md)。

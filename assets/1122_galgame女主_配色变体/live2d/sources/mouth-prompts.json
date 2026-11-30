@@ -1,0 +1,9 @@
+{
+  "generator": "built-in imagegen",
+  "reference": "v2_统一规范/sources/face_references/{character}.png",
+  "common": "Use the provided square galgame portrait crop as the EXACT artwork to edit. Keep the identical scale, angle, skin and hair, and preserve the eyes, brows, cheeks, nose, contours, uniform and composition. ONLY redraw the tiny mouth and tiny lip highlight, at EXACTLY the same center on the face. Draw one subtly speaking adult heroine; preserve fine colored linework and soft anime shading. Do not change the camera, rotate, tilt or resize. No text, no other panels.",
+  "shapes": {
+    "I": "Draw the Japanese vowel I / い mouth: corners stretched slightly sideways, a narrow horizontal opening, showing a fine light edge of upper teeth, very little vertical height, the interior distinctly wider than tall. The expression is neutral and friendly, not a broad grin.",
+    "U": "Draw the Japanese vowel U / う mouth: softly pursed lips with a very small compressed rounded central opening, noticeably narrower and less open than the O vowel. Keep a natural anime speaking mouth, not a kiss or pouting expression."
+  }
+}

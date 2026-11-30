@@ -1,0 +1,5 @@
+{
+  "generator": "built-in imagegen",
+  "reference": "v2_统一规范/sources/face_references/{character}.png",
+  "prompt": "Image 1 is the exact square visual novel character face crop to edit. Produce one aligned clean skin plate for Live2D facial parts. Preserve EXACT original square composition, hair line, every fringe strand and hair accessory, chin and face silhouette, ear, nose tip and nose highlight, neck, body, outfit, gradients and cheek lighting. No zoom, rotate, or recenter. Erase BOTH WHOLE EYES including irises, pupils, whites, eyelids, eyelashes and eye crease, remove BOTH eyebrows, and erase mouth and lip highlights. Seamlessly paint the vacated areas with the same soft natural pale skin tone and shading seen between facial features. No eye sockets, no lines where eyes or lips were, no makeup, no translucent ghost features. KEEP the side hair and bangs exactly where they are, in front of the skin; do not fill or change bangs. This is a faceless texture plate with nose intact. Match the original painterly Galgame rendering and skin lighting exactly. Keep existing alpha at the edges. No text, grid, guides, comparison panels or external background."
+}

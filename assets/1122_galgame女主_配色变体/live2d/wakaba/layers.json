@@ -1,0 +1,402 @@
+{
+  "character": "wakaba",
+  "name": "若叶",
+  "sourcePose": "../../v2_统一规范/native_1024x1536/若叶/bodies/P01_daily.png",
+  "canvas": [
+    1024,
+    880
+  ],
+  "color": "sRGB, 8-bit RGBA",
+  "psd": "wakaba_import.psd",
+  "parts": [
+    {
+      "name": "Body_Fixed",
+      "png": "textures/Body_Fixed.png",
+      "position": [
+        0,
+        0
+      ],
+      "size": [
+        964,
+        880
+      ],
+      "drawOrder": 0,
+      "defaultVisible": true
+    },
+    {
+      "name": "Hair_R_Outer",
+      "png": "textures/Hair_R_Outer.png",
+      "position": [
+        323,
+        194
+      ],
+      "size": [
+        111,
+        121
+      ],
+      "drawOrder": 1,
+      "defaultVisible": true
+    },
+    {
+      "name": "Hair_L_Outer",
+      "png": "textures/Hair_L_Outer.png",
+      "position": [
+        592,
+        178
+      ],
+      "size": [
+        99,
+        147
+      ],
+      "drawOrder": 2,
+      "defaultVisible": true
+    },
+    {
+      "name": "Face_Skin",
+      "png": "textures/Face_Skin.png",
+      "position": [
+        406,
+        130
+      ],
+      "size": [
+        207,
+        170
+      ],
+      "drawOrder": 3,
+      "defaultVisible": true
+    },
+    {
+      "name": "Brow_R",
+      "png": "textures/Brow_R.png",
+      "position": [
+        430,
+        158
+      ],
+      "size": [
+        59,
+        32
+      ],
+      "drawOrder": 4,
+      "defaultVisible": true
+    },
+    {
+      "name": "Brow_L",
+      "png": "textures/Brow_L.png",
+      "position": [
+        519,
+        142
+      ],
+      "size": [
+        72,
+        27
+      ],
+      "drawOrder": 5,
+      "defaultVisible": true
+    },
+    {
+      "name": "Eye_R_Open",
+      "png": "textures/Eye_R_Open.png",
+      "position": [
+        431,
+        187
+      ],
+      "size": [
+        73,
+        46
+      ],
+      "drawOrder": 6,
+      "defaultVisible": true
+    },
+    {
+      "name": "Eye_L_Open",
+      "png": "textures/Eye_L_Open.png",
+      "position": [
+        520,
+        165
+      ],
+      "size": [
+        81,
+        50
+      ],
+      "drawOrder": 7,
+      "defaultVisible": true
+    },
+    {
+      "name": "Eye_R_Half",
+      "png": "textures/Eye_R_Half.png",
+      "position": [
+        431,
+        187
+      ],
+      "size": [
+        73,
+        46
+      ],
+      "drawOrder": 8,
+      "defaultVisible": false
+    },
+    {
+      "name": "Eye_L_Half",
+      "png": "textures/Eye_L_Half.png",
+      "position": [
+        520,
+        165
+      ],
+      "size": [
+        81,
+        50
+      ],
+      "drawOrder": 9,
+      "defaultVisible": false
+    },
+    {
+      "name": "Eye_R_Closed",
+      "png": "textures/Eye_R_Closed.png",
+      "position": [
+        431,
+        187
+      ],
+      "size": [
+        73,
+        46
+      ],
+      "drawOrder": 10,
+      "defaultVisible": false
+    },
+    {
+      "name": "Eye_L_Closed",
+      "png": "textures/Eye_L_Closed.png",
+      "position": [
+        520,
+        165
+      ],
+      "size": [
+        81,
+        50
+      ],
+      "drawOrder": 11,
+      "defaultVisible": false
+    },
+    {
+      "name": "Mouth_Closed",
+      "png": "textures/Mouth_Closed.png",
+      "position": [
+        513,
+        249
+      ],
+      "size": [
+        29,
+        14
+      ],
+      "drawOrder": 12,
+      "defaultVisible": true
+    },
+    {
+      "name": "Mouth_A",
+      "png": "textures/Mouth_A.png",
+      "position": [
+        509,
+        247
+      ],
+      "size": [
+        36,
+        25
+      ],
+      "drawOrder": 13,
+      "defaultVisible": false
+    },
+    {
+      "name": "Mouth_I",
+      "png": "textures/Mouth_I.png",
+      "position": [
+        511,
+        250
+      ],
+      "size": [
+        32,
+        12
+      ],
+      "drawOrder": 14,
+      "defaultVisible": false
+    },
+    {
+      "name": "Mouth_U",
+      "png": "textures/Mouth_U.png",
+      "position": [
+        520,
+        253
+      ],
+      "size": [
+        12,
+        9
+      ],
+      "drawOrder": 15,
+      "defaultVisible": false
+    },
+    {
+      "name": "Mouth_E",
+      "png": "textures/Mouth_E.png",
+      "position": [
+        510,
+        250
+      ],
+      "size": [
+        34,
+        21
+      ],
+      "drawOrder": 16,
+      "defaultVisible": false
+    },
+    {
+      "name": "Mouth_O",
+      "png": "textures/Mouth_O.png",
+      "position": [
+        520,
+        251
+      ],
+      "size": [
+        15,
+        13
+      ],
+      "drawOrder": 17,
+      "defaultVisible": false
+    },
+    {
+      "name": "FX_Blush",
+      "png": "textures/FX_Blush.png",
+      "position": [
+        435,
+        221
+      ],
+      "size": [
+        163,
+        46
+      ],
+      "drawOrder": 18,
+      "defaultVisible": false
+    },
+    {
+      "name": "FX_Tears",
+      "png": "textures/FX_Tears.png",
+      "position": [
+        435,
+        221
+      ],
+      "size": [
+        163,
+        46
+      ],
+      "drawOrder": 19,
+      "defaultVisible": false
+    }
+  ],
+  "suggestedParameters": {
+    "ParamEyeROpen": {
+      "range": [
+        0,
+        1
+      ],
+      "default": 1,
+      "keys": [
+        0,
+        0.5,
+        1
+      ],
+      "textures": [
+        "Eye_R_Closed",
+        "Eye_R_Half",
+        "Eye_R_Open"
+      ]
+    },
+    "ParamEyeLOpen": {
+      "range": [
+        0,
+        1
+      ],
+      "default": 1,
+      "keys": [
+        0,
+        0.5,
+        1
+      ],
+      "textures": [
+        "Eye_L_Closed",
+        "Eye_L_Half",
+        "Eye_L_Open"
+      ]
+    },
+    "ParamMouthOpenY": {
+      "range": [
+        0,
+        1
+      ],
+      "default": 0,
+      "keys": [
+        0,
+        0.35,
+        1
+      ],
+      "textures": [
+        "Mouth_Closed",
+        "Mouth_O",
+        "Mouth_A"
+      ]
+    },
+    "ParamMouthForm": {
+      "range": [
+        -1,
+        1
+      ],
+      "default": 0,
+      "textures": [
+        "Mouth_I",
+        "Mouth_U",
+        "Mouth_E"
+      ]
+    },
+    "ParamBrowLY": {
+      "range": [
+        -1,
+        1
+      ],
+      "default": 0,
+      "textures": [
+        "Brow_L"
+      ]
+    },
+    "ParamBrowRY": {
+      "range": [
+        -1,
+        1
+      ],
+      "default": 0,
+      "textures": [
+        "Brow_R"
+      ]
+    },
+    "ParamHairSide": {
+      "range": [
+        -1,
+        1
+      ],
+      "default": 0,
+      "textures": [
+        "Hair_L_Outer",
+        "Hair_R_Outer"
+      ],
+      "previewMaxPixels": 4,
+      "rootFixedAboveY": 219
+    },
+    "ParamBreath": {
+      "range": [
+        0,
+        1
+      ],
+      "default": 0,
+      "deform": [
+        "Body_Fixed"
+      ],
+      "previewShoulderMaxPixels": 3.4
+    }
+  }
+}
