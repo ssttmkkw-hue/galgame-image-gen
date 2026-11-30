@@ -21,3 +21,11 @@
 
 - 核对了 11 月 30 日简报与三位成年大学生的夏装设定。日向穗乃（本轮指令称「雪乃」）的夏装重绘已在 [v4](../characters/01-suino/portraits/fullbody-v4.png)完成，并已通过[第七轮评审](REVIEW-7.md)。本轮沿用 v4 接续表情差分。
 - 使用内置 image_gen 编辑 v4，保存[夏装平常二稿](../characters/01-suino/expressions/neutral-summer-draft-v2.png)。[第九轮评审](REVIEW-9.md)认为闭口嘴形可用，但工具未能将改动限定在嘴部，差分需再修。本轮停在平常差分的对位验收。下轮先完成平常差分，再推进其余表情，之后依次制作澪、琴叶。
+
+## 2026-11-30 首轮角色预览
+
+- 依照 12:55 的优先顺序，日向穗乃沿用已通过的夏装 v4。此前的夏装平常差分仍为试稿。
+- 汐见澪由内置 image_gen 生成[全身 v1](../characters/02-mio/portraits/fullbody-v1.png)和[全身 v2](../characters/02-mio/portraits/fullbody-v2.png)。v1 的背景光晕导致[第十轮评审](REVIEW-10.md)要求重绘，v2 通过[第十一轮评审](REVIEW-11.md)，兼作平常表情。以内置 image_gen 局部编辑 v2 得到[微笑](../characters/02-mio/expressions/smile.png)，通过[第十二轮评审](REVIEW-12.md)。
+- 藤丘琴叶由内置 image_gen 生成[全身 v1](../characters/03-kotoha/portraits/fullbody-v1.png)，通过[第十三轮评审](REVIEW-13.md)。以该图局部编辑得到[闭眼开心](../characters/03-kotoha/expressions/happy.png)，通过[第十四轮评审](REVIEW-14.md)。
+- 根目录 [index.html](../index.html) 汇集三位角色的全身及表情 PNG，标注当前通过版和试稿，支持点击放大。
+- 下一轮继续补齐建议表情，优先增加新差分。三人表情齐备后统一修整留白、背景和表情切换时的轻微色差。
