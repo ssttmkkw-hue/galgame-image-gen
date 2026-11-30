@@ -16,3 +16,8 @@
 - 简报和三份角色设定已改为成年大学生与轻盈夏装。按仓库角色顺序，将本轮指令中的「雪乃」对应到 `01-suino` 日向穗乃。
 - 内置 image_gen 以 v3 为角色身份参考，重绘日向穗乃的[夏装全身 v4](../characters/01-suino/portraits/fullbody-v4.png)。[第七轮评审](REVIEW-7.md)通过，v4 为夏装表情基准。旧版评审与旧服装素材保留作版本记录。
 - 以内置 image_gen 编辑 v4，已保存[夏装平常试稿](../characters/01-suino/expressions/neutral-summer-draft-v1.png)。工具返回了 PNG，但未完成指定的局部编辑，脸部以外仍出现重绘。[第八轮评审](REVIEW-8.md)判定需重绘。本轮停在夏装平常表情，下一轮先修对位，再完成日向穗乃其余表情；通过后依次制作汐见澪、藤丘琴叶。
+
+## 夏装平常表情返修
+
+- 核对了 11 月 30 日简报与三位成年大学生的夏装设定。日向穗乃（本轮指令称「雪乃」）的夏装重绘已在 [v4](../characters/01-suino/portraits/fullbody-v4.png)完成，并已通过[第七轮评审](REVIEW-7.md)。本轮沿用 v4 接续表情差分。
+- 使用内置 image_gen 编辑 v4，保存[夏装平常二稿](../characters/01-suino/expressions/neutral-summer-draft-v2.png)。[第九轮评审](REVIEW-9.md)认为闭口嘴形可用，但工具未能将改动限定在嘴部，差分需再修。本轮停在平常差分的对位验收。下轮先完成平常差分，再推进其余表情，之后依次制作澪、琴叶。
