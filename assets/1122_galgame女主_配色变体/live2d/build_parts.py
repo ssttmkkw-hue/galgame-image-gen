@@ -69,9 +69,9 @@ def split_alpha(original, matte):
     return remaining, top
 
 
-def ellipse_mask(center, radius, feather):
+def ellipse_mask(center, radius, feather, size=FACE_SIZE):
     x, y = center
-    y_grid, x_grid = np.indices((FACE_SIZE[1], FACE_SIZE[0]), dtype=np.float32)
+    y_grid, x_grid = np.indices((size[1], size[0]), dtype=np.float32)
     radius_ratio = np.hypot((x_grid - x) / radius[0], (y_grid - y) / radius[1])
     return np.clip((1 - radius_ratio) * min(radius) / feather, 0, 1)
 
@@ -89,9 +89,9 @@ def blend_skin(reference, candidate, erase):
     return Image.fromarray(pixels)
 
 
-def mouth_ink(name, artwork, clean_skin, center, visible=False):
+def mouth_ink(name, artwork, clean_skin, center, visible=False, offset=FACE_OFFSET):
     """Use existing raster mouth art and remove the surrounding baked skin."""
-    area = ellipse_mask(center, (28, 18), 4)
+    area = ellipse_mask(center, (28, 18), 4, artwork.size)
     pixels = np.asarray(artwork, dtype=np.float32)
     skin = np.asarray(clean_skin, dtype=np.float32)
     darkening = skin[:, :, 1] - pixels[:, :, 1]
@@ -104,22 +104,22 @@ def mouth_ink(name, artwork, clean_skin, center, visible=False):
     scores = stats[1:, cv2.CC_STAT_AREA] / (1 + np.hypot(centers[1:, 0] - x, centers[1:, 1] - y))
     lips = (labels == (int(np.argmax(scores)) + 1)).astype(np.uint8)
     if visible:
-        lips |= seed & (ellipse_mask(center, (22, 10), 3) > 0.4)
+        lips |= seed & (ellipse_mask(center, (22, 10), 3, artwork.size) > 0.4)
     near_lips = cv2.dilate(lips, np.ones((5, 5), np.uint8)) > 0
     alpha = np.clip((darkening - 2) / 16, 0, 1) * near_lips * area
     color = np.divide(pixels[:, :, :3] - skin[:, :, :3] * (1 - alpha[:, :, None]),
                       alpha[:, :, None], out=np.zeros_like(pixels[:, :, :3]),
                       where=alpha[:, :, None] > 0)
     pixels[:, :, :3] = np.clip(np.rint(color), 0, 255)
-    return region_part(name, Image.fromarray(pixels.astype(np.uint8)), alpha, FACE_OFFSET, visible)
+    return region_part(name, Image.fromarray(pixels.astype(np.uint8)), alpha, offset, visible)
 
 
 def place(canvas, part):
     canvas.alpha_composite(part.image, part.origin)
 
 
-def compose(parts):
-    canvas = Image.new("RGBA", SIZE)
+def compose(parts, size=SIZE):
+    canvas = Image.new("RGBA", size)
     for part in parts:
         place(canvas, part)
     return canvas
@@ -142,8 +142,8 @@ def sway(part, amplitude, start):
     return Part(part.name, image, (left - margin, top))
 
 
-def save_psd(parts, folder, character):
-    psd = PSDImage.new(mode="RGBA", size=SIZE, depth=8)
+def save_psd(parts, folder, character, size=SIZE):
+    psd = PSDImage.new(mode="RGBA", size=size, depth=8)
     srgb = ImageCms.ImageCmsProfile(ImageCms.createProfile("sRGB")).tobytes()
     psd.image_resources[Resource.ICC_PROFILE] = ImageResource(key=Resource.ICC_PROFILE, data=srgb)
     for part in parts:
@@ -152,7 +152,7 @@ def save_psd(parts, folder, character):
     filename = folder / f"{character}_import.psd"
     psd.save(filename)
     reopened = PSDImage.open(filename)
-    assert reopened.size == SIZE and reopened.depth == 8
+    assert reopened.size == size and reopened.depth == 8
     assert len(reopened) == len(parts)
     for layer, part in zip(reopened, parts):
         assert layer.name == part.name and layer.visible == part.visible
@@ -229,7 +229,7 @@ def build_parts(character, profile):
     return base, parts, {"cleanFace": skin_registration, **eye_registrations, **mouth_registrations}
 
 
-def assemble_frame(parts, eye_r, eye_l, mouth, hair=0, breath=0, profile=None):
+def assemble_frame(parts, eye_r, eye_l, mouth, hair=0, breath=0, profile=None, size=SIZE):
     states = {f"Eye_R_{eye_r}", f"Eye_L_{eye_l}", f"Mouth_{mouth}"}
     stack = []
     for part in parts:
@@ -242,13 +242,13 @@ def assemble_frame(parts, eye_r, eye_l, mouth, hair=0, breath=0, profile=None):
                 stack.append(sway(part, strength, profile["hairStart"]))
             else:
                 stack.append(part)
-    image = compose(stack)
+    image = compose(stack, size)
     if breath:
-        rows, cols = np.indices((SIZE[1], SIZE[0]), dtype=np.float32)
+        rows, cols = np.indices((size[1], size[0]), dtype=np.float32)
         shoulder = np.clip((rows - 316) / 120, 0, 1)
-        waist = np.clip((SIZE[1] - rows) / 240, 0, 1)
+        waist = np.clip((size[1] - rows) / 240, 0, 1)
         movement = breath * shoulder * waist
-        image = remap_rgba(image, cols - (cols - SIZE[0] / 2) * movement / 280, rows + movement)
+        image = remap_rgba(image, cols - (cols - size[0] / 2) * movement / 280, rows + movement)
     return image
 
 

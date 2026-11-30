@@ -34,6 +34,7 @@
     .portrait figure, .portrait h2 { margin: 0; }
     .portrait h2 { font-size: 1.25rem; }
     .portrait p { margin: .25rem 0 0; color: #655851; font-size: .9rem; }
+    .rig-link { display: inline-block; margin: .65rem .25rem 0; color: #714031; }
     section + section { margin-top: 3rem; }
     .expressions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; margin-top: .75rem; }
     .expressions a { color: inherit; text-align: center; font-size: .85rem; }
@@ -49,7 +50,7 @@
   <main>
     <section aria-labelledby="cast-v3">
       <h1 id="cast-v3">卡司 v3</h1>
-      <p>全身立绘 3/3，表情差分 0/18（待通过对位验收）。</p>
+      <p>全身立绘与 Live2D 半身预览。</p>
       <div class="cast">
         <article>
           <a class="portrait" href="cast-v3/amamiya-hiiro/fullbody.png">
@@ -58,6 +59,7 @@
               <figcaption><h2 lang="ja">天宮 陽彩</h2><p lang="en">Amamiya Hiiro</p></figcaption>
             </figure>
           </a>
+          <a class="rig-link" href="cast-v3/amamiya-hiiro/live2d/motion-preview.webp" aria-label="播放天宮 陽彩的 Live2D 预览">播放 Live2D 预览</a>
         </article>
         <article>
           <a class="portrait" href="cast-v3/kuroba-rinka/fullbody.png">
@@ -66,6 +68,7 @@
               <figcaption><h2 lang="ja">黒羽 凛花</h2><p lang="en">Kuroba Rinka</p></figcaption>
             </figure>
           </a>
+          <a class="rig-link" href="cast-v3/kuroba-rinka/live2d/motion-preview.webp" aria-label="播放黒羽 凛花的 Live2D 预览">播放 Live2D 预览</a>
         </article>
         <article>
           <a class="portrait" href="cast-v3/kazami-suiha/fullbody.png">
@@ -74,6 +77,7 @@
               <figcaption><h2 lang="ja">風見 翠葉</h2><p lang="en">Kazami Suiha</p></figcaption>
             </figure>
           </a>
+          <a class="rig-link" href="cast-v3/kazami-suiha/live2d/motion-preview.webp" aria-label="播放風見 翠葉的 Live2D 预览">播放 Live2D 预览</a>
         </article>
       </div>
     </section>
@@ -87,6 +91,7 @@
               <figcaption><h2 lang="ja">白崎 咲月</h2><p lang="en">Shirasaki Satsuki</p></figcaption>
             </figure>
           </a>
+          <a class="rig-link" href="cast-v4/shirasaki-satsuki/live2d/motion-preview.webp" aria-label="播放白崎 咲月的 Live2D 预览">播放 Live2D 预览</a>
         </article>
         <article>
           <a class="portrait" href="cast-v4/momoi-rion/fullbody.png">
@@ -95,6 +100,7 @@
               <figcaption><h2 lang="ja">桃井 璃音</h2><p lang="en">Momoi Rion</p></figcaption>
             </figure>
           </a>
+          <a class="rig-link" href="cast-v4/momoi-rion/live2d/motion-preview.webp" aria-label="播放桃井 璃音的 Live2D 预览">播放 Live2D 预览</a>
         </article>
         <article>
           <a class="portrait" href="cast-v4/kagura-akari/fullbody.png">
@@ -103,12 +109,13 @@
               <figcaption><h2 lang="ja">神楽 灯里</h2><p lang="en">Kagura Akari</p></figcaption>
             </figure>
           </a>
+          <a class="rig-link" href="cast-v4/kagura-akari/live2d/motion-preview.webp" aria-label="播放神楽 灯里的 Live2D 预览">播放 Live2D 预览</a>
         </article>
       </div>
     </section>
     <section aria-labelledby="live2d-preview">
       <h1 id="live2d-preview">Live2D 分层样例</h1>
-      <p><a href="assets/1122_galgame女主_配色变体/live2d/README.md">PSD、透明图层与参数说明</a></p>
+      <p><a href="https://github.com/ssttmkkw-hue/galgame-image-gen/blob/main/live2d/README.md">卡司 v3/v4 的 PSD 和图层</a> · <a href="assets/1122_galgame女主_配色变体/live2d/README.md">雪音、若叶、紫苑的 PSD 和图层</a></p>
       <div class="cast">
         <a class="portrait motion" href="assets/1122_galgame女主_配色变体/live2d/yukine/motion-preview.webp">
           <figure>

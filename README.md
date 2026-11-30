@@ -9,3 +9,5 @@
 本轮新做 3 名角色（人设沿用 `codex-12-galgame-live2d-art` 的 01-suino / 02-mio / 03-kotoha）。制作要求见 [docs/BRIEF.md](docs/BRIEF.md)，进度见 [docs/PROGRESS.md](docs/PROGRESS.md)。
 
 雪音、若叶、紫苑的说话、眨眼与发梢摆动样例见 [Live2D 半身分层素材](assets/1122_galgame女主_配色变体/live2d/README.md)。
+
+[卡司 v3 与 v4 的 Live2D 分层](live2d/README.md)收录展示页六位角色的 PSD、透明图层和动画预览。
