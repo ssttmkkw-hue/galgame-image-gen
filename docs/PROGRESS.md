@@ -44,3 +44,8 @@
 
 - 澪与琴叶的夏装全身及首批差分已通过，本轮接续补充穗乃的夏装表情。以内置 image_gen 编辑全身 v4，生成并保存 [开心差分](../characters/01-suino/expressions/happy-summer.png)（1024 × 1536）。[第十七轮评审](REVIEW-17.md)通过，闭眼笑时下颌线的轻微对位变化留待统一复核。
 - [静态预览](../index.html)的日向穗乃分组已加入夏装开心差分。后续继续补充三人的夏装表情，平常试稿及切换对位留待统一处理。
+
+## 新卡司 v3
+
+- 按 [new-cast-v3.md](../prompts/new-cast-v3.md) 的共用画风和各角色英文提示词，使用 Codex 内置 image_gen 依次生成[天宮 陽彩](../cast-v3/amamiya-hiiro/fullbody.png)、[黒羽 凛花](../cast-v3/kuroba-rinka/fullbody.png)、[風見 翠葉](../cast-v3/kazami-suiha/fullbody.png)的全身站姿立绘。每人一张，均为 1024 × 1536 的浅灰底 PNG。
+- 根目录[预览页](../index.html)以「新卡司 v3」展示三张立绘，点击可打开原图。旧稿已从预览中移除。

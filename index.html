@@ -1,96 +1,77 @@
 <!doctype html>
 <html lang="zh-CN">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>夏日角色立绘</title>
-<style>
-  :root { color-scheme: light; font-family: system-ui, sans-serif; background: #f9eee3; color: #48312a; }
-  body { max-width: 74rem; margin: auto; padding: 2.5rem clamp(1rem, 5vw, 4rem); }
-  h1 { font-size: clamp(2rem, 6vw, 3.5rem); margin: 0 0 1.5rem; }
-  nav { display: flex; gap: .65rem; flex-wrap: wrap; }
-  nav a { color: #6e4030; background: #fff8f0; border: 1px solid #e8ccba; padding: .5rem .85rem; border-radius: 2rem; }
-  section { margin-top: 2rem; padding: clamp(1rem, 3vw, 2rem); background: #fff9f2; border-radius: 1.25rem; }
-  h2 { margin-top: 0; }
-  h3 { font-size: 1rem; color: #765144; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 9rem), 1fr)); gap: .85rem; }
-  button { font: inherit; color: inherit; cursor: pointer; }
-  .asset { padding: 0; overflow: hidden; border: 1px solid #ead2c1; background: #fffdfa; border-radius: .75rem; text-align: left; }
-  .asset:hover { border-color: #985e44; }
-  .asset img { width: 100%; aspect-ratio: 2 / 3; object-fit: contain; display: block; background: #f7eadd; }
-  .asset span { display: block; padding: .65rem; }
-  dialog { border: 0; border-radius: 1rem; background: #fff9f2; color: inherit; max-width: 90vw; }
-  dialog::backdrop { background: #33211cd9; }
-  dialog img { display: block; max-width: 85vw; max-height: 79dvh; margin: .65rem auto 0; object-fit: contain; }
-  .toolbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
-  .toolbar button { background: #f7e4d5; border: 1px solid #e8ccba; border-radius: .5rem; padding: .35rem .65rem; }
-  :focus-visible { outline: 3px solid #96553a; outline-offset: 3px; }
-</style>
-<header><h1>夏日角色立绘</h1><nav aria-label="角色"></nav></header>
-<main></main>
-<dialog aria-labelledby="preview-title">
-  <div class="toolbar"><strong id="preview-title"></strong><form method="dialog"><button>关闭</button></form></div>
-  <img alt="">
-</dialog>
-<script>
-  const cast = [
-    ['01-suino', '日向穗乃', [
-      ['全身立绘', 'portraits', [['fullbody-v4', '夏装 v4 · 通过'], ['fullbody-v3', '旧装 v3 · 通过'], ['fullbody-v2', '旧装 v2 · 试稿'], ['fullbody-v1', '旧装 v1 · 试稿']]],
-      ['表情差分', 'expressions', [['happy-summer', '夏装开心 · 通过'], ['neutral-summer-draft-v2', '夏装平常 · 二稿'], ['neutral-summer-draft-v1', '夏装平常 · 初稿'], ['smile', '旧装微笑 · 通过'], ['neutral-draft-v3', '旧装平常 · 三稿'], ['neutral-draft-v2', '旧装平常 · 二稿'], ['neutral-draft-v1', '旧装平常 · 初稿'], ['happy-draft-v1', '旧装开心 · 初稿']]]
-    ]],
-    ['02-mio', '汐见澪', [
-      ['全身立绘', 'portraits', [['fullbody-v2', '夏装 v2 · 通过'], ['fullbody-v1', '夏装 v1 · 试稿']]],
-      ['表情差分', 'expressions', [['smile', '微笑 · 通过'], ['surprised', '惊讶 · 通过']]]
-    ]],
-    ['03-kotoha', '藤丘琴叶', [['全身立绘', 'portraits', [['fullbody-v1', '夏装 v1 · 通过']]], ['表情差分', 'expressions', [['happy', '闭眼开心 · 通过'], ['shy', '害羞 · 通过']]]]]
-  ];
-  const preview = document.querySelector('dialog');
-  const previewImage = preview.querySelector('img');
-  const previewTitle = preview.querySelector('strong');
-  for (const [id, name, groups] of cast) {
-    const link = document.createElement('a');
-    link.href = '#' + id;
-    link.textContent = name;
-    document.querySelector('nav').append(link);
-    const section = document.createElement('section');
-    section.id = id;
-    const heading = document.createElement('h2');
-    heading.textContent = name;
-    section.append(heading);
-    for (const [category, folder, assets] of groups) {
-      const title = document.createElement('h3');
-      title.textContent = category;
-      const grid = document.createElement('div');
-      grid.className = 'grid';
-      if (!assets.length) grid.textContent = '制作中';
-      for (const [file, label] of assets) {
-        const button = document.createElement('button');
-        button.type = 'button';
-        button.className = 'asset';
-        const image = document.createElement('img');
-        image.loading = 'lazy';
-        image.alt = '';
-        image.src = 'characters/' + id + '/' + folder + '/' + file + '.png';
-        const caption = document.createElement('span');
-        caption.textContent = label;
-        button.append(image, caption);
-        button.addEventListener('click', () => {
-          previewImage.src = image.src;
-          previewImage.alt = name + ' ' + label;
-          previewTitle.textContent = previewImage.alt;
-          preview.showModal();
-        });
-        grid.append(button);
-      }
-      section.append(title, grid);
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>新卡司 v3 · 全身立绘</title>
+  <style>
+    :root {
+      color-scheme: light;
+      color: #292420;
+      background: #f8f5ef;
+      font-family: system-ui, sans-serif;
     }
-    document.querySelector('main').append(section);
-  }
-  preview.addEventListener('click', event => {
-    if (event.target === preview) {
-      const box = preview.getBoundingClientRect();
-      if (event.clientX < box.left || event.clientX > box.right ||
-          event.clientY < box.top || event.clientY > box.bottom) preview.close();
+    body { margin: 0; }
+    main { max-width: 90rem; margin: auto; padding: clamp(1rem, 4vw, 4rem); }
+    h1 {
+      margin: 0 0 1.5rem;
+      font: 600 clamp(2rem, 5vw, 4rem) / 1.2 "Noto Serif CJK SC", "Songti SC", serif;
     }
-  });
-</script>
+    .cast { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2vw, 2rem); }
+    .portrait {
+      display: block;
+      color: inherit;
+      background: #fffdf9;
+      border: 1px solid #dad1c6;
+      border-radius: .75rem;
+      text-decoration: none;
+      overflow: hidden;
+    }
+    .portrait img { display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: contain; background: #eeeae5; }
+    .portrait:hover img { filter: brightness(1.035); }
+    .portrait figcaption { padding: .9rem 1rem 1rem; }
+    .portrait figure, .portrait h2 { margin: 0; }
+    .portrait h2 { font-size: 1.25rem; }
+    .portrait p { margin: .25rem 0 0; color: #655851; font-size: .9rem; }
+    :focus-visible { outline: 3px solid #8b4935; outline-offset: 4px; }
+    @media (max-width: 46rem) {
+      .cast { grid-template-columns: minmax(0, 27rem); justify-content: center; }
+      h1 { text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>新卡司 v3</h1>
+    <div class="cast">
+      <a class="portrait" href="cast-v3/amamiya-hiiro/fullbody.png" aria-label="查看天宮陽彩的原尺寸立绘">
+        <figure>
+          <img src="cast-v3/amamiya-hiiro/fullbody.png" alt="蜜金半扎长发、珊瑚上衣和陶土色短裤，手持便携录音机的陽彩">
+          <figcaption>
+            <h2 lang="ja">天宮 陽彩</h2>
+            <p lang="en">Amamiya Hiiro</p>
+          </figcaption>
+        </figure>
+      </a>
+      <a class="portrait" href="cast-v3/kuroba-rinka/fullbody.png" aria-label="查看黒羽凛花的原尺寸立绘">
+        <figure>
+          <img src="cast-v3/kuroba-rinka/fullbody.png" alt="乌黑长直发、绯红上衣和象牙色短裙，手持古书的凛花">
+          <figcaption>
+            <h2 lang="ja">黒羽 凛花</h2>
+            <p lang="en">Kuroba Rinka</p>
+          </figcaption>
+        </figure>
+      </a>
+      <a class="portrait" href="cast-v3/kazami-suiha/fullbody.png" aria-label="查看風見翠葉的原尺寸立绘">
+        <figure>
+          <img src="cast-v3/kazami-suiha/fullbody.png" alt="烟灰绿低侧马尾、薄荷上衣和鼠尾草绿短裙的翠葉">
+          <figcaption>
+            <h2 lang="ja">風見 翠葉</h2>
+            <p lang="en">Kazami Suiha</p>
+          </figcaption>
+        </figure>
+      </a>
+    </div>
+  </main>
+</body>
 </html>
