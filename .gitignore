@@ -3,7 +3,10 @@
 refs/
 style-ref-*
 *.key
+*.pem
+auth.json
 node_modules/
+.codex/
 __pycache__/
 *.pyc
 .DS_Store

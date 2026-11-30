@@ -1,4 +1,9 @@
 # galgame-image-gen
-galgame 立绘图像生成（原创角色）
 
-雪音、若叶、紫苑的立绘发布包见 [角色素材索引](assets/1122_galgame女主_配色变体/README.md)。
+原创 galgame 立绘 **位图** 生成（不是 SVG / 代码绘图）。
+
+风格：柔和明亮、暖色光感的柚子社气质日系美少女。角色全部原创，全年龄、不性感化。
+
+已有质量参考包：雪音、若叶、紫苑的立绘见 [角色素材索引](assets/1122_galgame女主_配色变体/README.md)。这一批只作为画质与分层完成度的样例，不要照搬这三人的五官、发型或服装。
+
+本轮新做 3 名角色（人设沿用 `codex-12-galgame-live2d-art` 的 01-suino / 02-mio / 03-kotoha）。制作要求见 [docs/BRIEF.md](docs/BRIEF.md)，进度见 [docs/PROGRESS.md](docs/PROGRESS.md)。
