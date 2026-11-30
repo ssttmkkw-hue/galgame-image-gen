@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ede6db">
+  <title>海边车站重逢</title>
+  <link rel="preload" href="art/station-day.webp" as="image">
+  <link rel="stylesheet" href="scene.css">
+  <script defer src="scene.js"></script>
+</head>
+<body>
+  <main class="chapter">
+    <header class="chapter-header">
+      <h1>海边车站重逢</h1>
+      <a class="gallery-link" href="../../index.html">返回角色展</a>
+    </header>
+    <section id="stage" class="stage" aria-label="剧情场景" data-view="day" data-speaker="narrator">
+      <img class="scenery" id="scenery" src="art/station-day.webp" alt="白天的海边车站，木棚下挂着玻璃风铃" width="1664" height="936">
+      <div class="actors">
+        <img class="actor actor-left" id="hiiro" alt="天宮 陽彩" hidden>
+        <img class="actor actor-right" id="rinka" alt="黒羽 凛花" hidden>
+      </div>
+      <p class="place" id="place">海边车站 · 午后</p>
+      <div class="dialogue-wrap" id="dialogue">
+        <div class="dialogue">
+          <p class="speaker" id="speaker">旁白</p>
+          <p class="line" id="line" aria-live="polite">下行列车还有十七分钟。海风先到了，吹得木棚下的玻璃风铃一声接一声。</p>
+          <button type="button" id="next" class="next">继续</button>
+        </div>
+        <div class="choices" id="choices" aria-label="请选择陽彩的话" hidden></div>
+      </div>
+    </section>
+    <footer class="chapter-controls">
+      <p>空格或 → 继续 · 1 / 2 选择 · H 隐藏对话</p>
+      <div>
+        <button id="hide" type="button" aria-pressed="false">隐藏对话</button>
+        <button id="restart" type="button">重新开始</button>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>

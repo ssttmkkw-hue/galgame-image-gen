@@ -1,0 +1,152 @@
+{
+  "sceneryCanvas": [
+    1664,
+    936
+  ],
+  "stationAlignment": {
+    "matchingLandmarks": 367,
+    "medianDisplacementPixels": 0.809,
+    "translationPixels": [
+      1.061,
+      0.599
+    ]
+  },
+  "spriteCanvas": [
+    1024,
+    1536
+  ],
+  "expressions": [
+    {
+      "actor": "hiiro",
+      "expression": "surprise",
+      "changedPixels": 12389,
+      "outsideFaceChangedPixels": 0,
+      "alphaChangedPixels": 0,
+      "registration": {
+        "applied": true,
+        "affine": [
+          [
+            1.0000025033950806,
+            -9.4595379778184e-05,
+            -0.10437755286693573
+          ],
+          [
+            9.4595379778184e-05,
+            1.0000025033950806,
+            -0.005992405116558075
+          ]
+        ]
+      }
+    },
+    {
+      "actor": "hiiro",
+      "expression": "shy",
+      "changedPixels": 12386,
+      "outsideFaceChangedPixels": 0,
+      "alphaChangedPixels": 0,
+      "registration": {
+        "applied": true,
+        "affine": [
+          [
+            0.9998582601547241,
+            -0.0005526016466319561,
+            0.11235275864601135
+          ],
+          [
+            0.0005526016466319561,
+            0.9998582601547241,
+            -0.2592303156852722
+          ]
+        ]
+      }
+    },
+    {
+      "actor": "hiiro",
+      "expression": "relief",
+      "changedPixels": 12363,
+      "outsideFaceChangedPixels": 0,
+      "alphaChangedPixels": 0,
+      "registration": {
+        "applied": true,
+        "affine": [
+          [
+            1.0001720190048218,
+            -0.00016202047117985785,
+            -0.12469902634620667
+          ],
+          [
+            0.00016202047117985785,
+            1.0001720190048218,
+            -0.30794793367385864
+          ]
+        ]
+      }
+    },
+    {
+      "actor": "rinka",
+      "expression": "serious",
+      "changedPixels": 11312,
+      "outsideFaceChangedPixels": 0,
+      "alphaChangedPixels": 0,
+      "registration": {
+        "applied": true,
+        "affine": [
+          [
+            0.9997206330299377,
+            -0.0008559192065149546,
+            0.06562501937150955
+          ],
+          [
+            0.0008559192065149546,
+            0.9997206330299377,
+            -0.04081888496875763
+          ]
+        ]
+      }
+    },
+    {
+      "actor": "rinka",
+      "expression": "moved",
+      "changedPixels": 11335,
+      "outsideFaceChangedPixels": 0,
+      "alphaChangedPixels": 0,
+      "registration": {
+        "applied": true,
+        "affine": [
+          [
+            0.9994199872016907,
+            -0.0009617836913093925,
+            0.19220276176929474
+          ],
+          [
+            0.0009617836913093925,
+            0.9994199872016907,
+            0.06849326938390732
+          ]
+        ]
+      }
+    },
+    {
+      "actor": "rinka",
+      "expression": "warm",
+      "changedPixels": 11317,
+      "outsideFaceChangedPixels": 0,
+      "alphaChangedPixels": 0,
+      "registration": {
+        "applied": true,
+        "affine": [
+          [
+            0.9999950528144836,
+            2.201136567236972e-06,
+            -0.1505676656961441
+          ],
+          [
+            -2.201136567236972e-06,
+            0.9999950528144836,
+            0.09602399915456772
+          ]
+        ]
+      }
+    }
+  ]
+}
