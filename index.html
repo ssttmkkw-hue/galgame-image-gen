@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>新卡司 v3 · 全身立绘</title>
+  <title>卡司 v3 与 v4 · 立绘预览</title>
   <style>
     :root {
       color-scheme: light;
@@ -33,6 +33,10 @@
     .portrait figure, .portrait h2 { margin: 0; }
     .portrait h2 { font-size: 1.25rem; }
     .portrait p { margin: .25rem 0 0; color: #655851; font-size: .9rem; }
+    section + section { margin-top: 3rem; }
+    .expressions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; margin-top: .75rem; }
+    .expressions a { color: inherit; text-align: center; font-size: .85rem; }
+    .expressions img { display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: contain; }
     :focus-visible { outline: 3px solid #8b4935; outline-offset: 4px; }
     @media (max-width: 46rem) {
       .cast { grid-template-columns: minmax(0, 27rem); justify-content: center; }
@@ -42,36 +46,64 @@
 </head>
 <body>
   <main>
-    <h1>新卡司 v3</h1>
-    <div class="cast">
-      <a class="portrait" href="cast-v3/amamiya-hiiro/fullbody.png" aria-label="查看天宮陽彩的原尺寸立绘">
-        <figure>
-          <img src="cast-v3/amamiya-hiiro/fullbody.png" alt="蜜金半扎长发、珊瑚上衣和陶土色短裤，手持便携录音机的陽彩">
-          <figcaption>
-            <h2 lang="ja">天宮 陽彩</h2>
-            <p lang="en">Amamiya Hiiro</p>
-          </figcaption>
-        </figure>
-      </a>
-      <a class="portrait" href="cast-v3/kuroba-rinka/fullbody.png" aria-label="查看黒羽凛花的原尺寸立绘">
-        <figure>
-          <img src="cast-v3/kuroba-rinka/fullbody.png" alt="乌黑长直发、绯红上衣和象牙色短裙，手持古书的凛花">
-          <figcaption>
-            <h2 lang="ja">黒羽 凛花</h2>
-            <p lang="en">Kuroba Rinka</p>
-          </figcaption>
-        </figure>
-      </a>
-      <a class="portrait" href="cast-v3/kazami-suiha/fullbody.png" aria-label="查看風見翠葉的原尺寸立绘">
-        <figure>
-          <img src="cast-v3/kazami-suiha/fullbody.png" alt="烟灰绿低侧马尾、薄荷上衣和鼠尾草绿短裙的翠葉">
-          <figcaption>
-            <h2 lang="ja">風見 翠葉</h2>
-            <p lang="en">Kazami Suiha</p>
-          </figcaption>
-        </figure>
-      </a>
-    </div>
+    <section aria-labelledby="cast-v3">
+      <h1 id="cast-v3">卡司 v3</h1>
+      <div class="cast">
+        <article>
+          <a class="portrait" href="cast-v3/amamiya-hiiro/fullbody.png">
+            <figure>
+              <img src="cast-v3/amamiya-hiiro/fullbody.png" alt="天宮 陽彩的全身站姿立绘" width="1024" height="1536">
+              <figcaption><h2 lang="ja">天宮 陽彩</h2><p lang="en">Amamiya Hiiro</p></figcaption>
+            </figure>
+          </a>
+        </article>
+        <article>
+          <a class="portrait" href="cast-v3/kuroba-rinka/fullbody.png">
+            <figure>
+              <img src="cast-v3/kuroba-rinka/fullbody.png" alt="黒羽 凛花的全身站姿立绘" width="1024" height="1536">
+              <figcaption><h2 lang="ja">黒羽 凛花</h2><p lang="en">Kuroba Rinka</p></figcaption>
+            </figure>
+          </a>
+        </article>
+        <article>
+          <a class="portrait" href="cast-v3/kazami-suiha/fullbody.png">
+            <figure>
+              <img src="cast-v3/kazami-suiha/fullbody.png" alt="風見 翠葉的全身站姿立绘" width="1024" height="1536">
+              <figcaption><h2 lang="ja">風見 翠葉</h2><p lang="en">Kazami Suiha</p></figcaption>
+            </figure>
+          </a>
+        </article>
+      </div>
+    </section>
+    <section aria-labelledby="cast-v4">
+      <h1 id="cast-v4">卡司 v4</h1>
+      <div class="cast">
+        <article>
+          <a class="portrait" href="cast-v4/shirasaki-satsuki/fullbody.png">
+            <figure>
+              <img src="cast-v4/shirasaki-satsuki/fullbody.png" alt="白崎 咲月的全身站姿立绘" width="1024" height="1536">
+              <figcaption><h2 lang="ja">白崎 咲月</h2><p lang="en">Shirasaki Satsuki</p></figcaption>
+            </figure>
+          </a>
+        </article>
+        <article>
+          <a class="portrait" href="cast-v4/momoi-rion/fullbody.png">
+            <figure>
+              <img src="cast-v4/momoi-rion/fullbody.png" alt="桃井 璃音的全身站姿立绘" width="1024" height="1536">
+              <figcaption><h2 lang="ja">桃井 璃音</h2><p lang="en">Momoi Rion</p></figcaption>
+            </figure>
+          </a>
+        </article>
+        <article>
+          <a class="portrait" href="cast-v4/kagura-akari/fullbody.png">
+            <figure>
+              <img src="cast-v4/kagura-akari/fullbody.png" alt="神楽 灯里的全身站姿立绘" width="1024" height="1536">
+              <figcaption><h2 lang="ja">神楽 灯里</h2><p lang="en">Kagura Akari</p></figcaption>
+            </figure>
+          </a>
+        </article>
+      </div>
+    </section>
   </main>
 </body>
 </html>

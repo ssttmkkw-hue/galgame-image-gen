@@ -49,3 +49,10 @@
 
 - 按 [new-cast-v3.md](../prompts/new-cast-v3.md) 的共用画风和各角色英文提示词，使用 Codex 内置 image_gen 依次生成[天宮 陽彩](../cast-v3/amamiya-hiiro/fullbody.png)、[黒羽 凛花](../cast-v3/kuroba-rinka/fullbody.png)、[風見 翠葉](../cast-v3/kazami-suiha/fullbody.png)的全身站姿立绘。每人一张，均为 1024 × 1536 的浅灰底 PNG。
 - 根目录[预览页](../index.html)以「新卡司 v3」展示三张立绘，点击可打开原图。旧稿已从预览中移除。
+
+## 新卡司 v4 与 v3 表情差分
+
+- 检查了 v3 的三张全身底图，均可正常解码和显示，原文件保持原样。
+- 使用 Codex 内置 image_gen，按 [v4 共用画风和英文角色提示词](../prompts/new-cast-v4.md) 依次完成[白崎咲月](../cast-v4/shirasaki-satsuki/fullbody.png)、[桃井璃音](../cast-v4/momoi-rion/fullbody.png)、[神楽灯里](../cast-v4/kagura-akari/fullbody.png)的全身立绘。咲月的透明底首稿外缘有光晕，重画后采用浅灰底，璃音与灯里沿用浅灰底。三张均为 1024 × 1536 PNG。
+- [预览页](../index.html)现有「卡司 v3」和「卡司 v4」两个分区，已同步展示六张全身立绘。
+- v3 差分停在天宮陽彩的浅笑。两次都用原始全身 PNG 作为局部编辑输入，第二次将改动范围进一步限定到嘴部。重画仍改变了发丝、衣料与身体区域的明暗。以 8 位 RGB 通道差值核对，重画稿在第 280 行以下仍有 1.83% 的通道差值大于 15，未达到直接叠用的要求。两张试稿均未入库，v3 差分完成 0/18。下轮从陽彩的浅笑继续。
