@@ -40,6 +40,9 @@ const wardrobe = {
   "shirasaki-satsuki": ["outfit-", "outfit-03-", "outfit-04-"],
   "kuroba-rinka": ["outfit-", "outfit-03-", "outfit-04-"],
   "kazami-suiha": ["outfit-"],
+  yukine: ["summer-"],
+  wakaba: ["summer-"],
+  shion: ["summer-"],
 };
 const outfitLinks = document.querySelectorAll("[data-outfit-anchor]");
 const syllables = ["Closed", "A", "I", "U", "E", "O", "Closed"];
