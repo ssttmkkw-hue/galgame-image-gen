@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf6f4">
+  <meta name="description" content="在浏览器里切换九位原创 Galgame 角色，查看她们的眨眼、口型和待机动画。">
+  <title>角色动态展 · Galgame</title>
+  <link rel="stylesheet" href="showcase.css">
+  <script defer src="showcase.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell topbar">
+      <a class="wordmark" href="../"><span class="mark" aria-hidden="true"></span>GALGAME<span class="wordmark-divider"></span>角色画廊</a>
+      <nav aria-label="画廊">
+        <a href="../">立绘</a>
+        <a aria-current="page" href="./">动态展</a>
+        <a href="../stories/seaside-reunion/">剧情试玩</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <div class="intro">
+      <p class="intro-label" lang="en">LIVE2D SHOWCASE</p>
+      <h1>角色动态展</h1>
+      <p class="intro-description">切换角色，亲手试试眨眼和口型。</p>
+    </div>
+
+    <div class="studio">
+      <section class="stage" id="stage" data-state="loading" aria-label="角色动画预览">
+        <img class="poster" id="poster" src="../cast-v3/amamiya-hiiro/live2d/neutral-preview.png" alt="">
+        <canvas id="portrait" width="1120" height="640" role="img" aria-label="天宮 陽彩的动态半身立绘"></canvas>
+        <div class="stage-tools">
+          <div class="view-switch" id="views" role="group" aria-label="预览距离">
+            <button type="button" data-view="bust" aria-pressed="true">半身</button>
+            <button type="button" data-view="close" aria-pressed="false">特写</button>
+          </div>
+          <div class="stage-message">
+            <span id="status" role="status">正在加载图层</span>
+            <button type="button" id="retry" hidden>重试</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" aria-labelledby="character-name">
+        <div class="identity">
+          <p id="collection" class="collection">卡司 v3</p>
+          <h2 id="character-name" lang="ja">天宮 陽彩</h2>
+          <p id="roman-name" lang="en">Amamiya Hiiro</p>
+        </div>
+
+        <fieldset id="controls" disabled>
+          <legend>动作预览</legend>
+          <button type="button" class="autoplay" id="autoplay" aria-pressed="false">
+            <span class="play-icon" aria-hidden="true"></span><span id="autoplay-label">自动演示</span>
+          </button>
+          <div class="actions">
+            <button type="button" data-action="blink" title="双眼眨眼">眨眼</button>
+            <button type="button" data-action="left" title="角色自己的左眼">左眼</button>
+            <button type="button" data-action="right" title="角色自己的右眼">右眼</button>
+            <button type="button" data-action="speak">说话</button>
+          </div>
+          <p class="control-label" id="mouth-label">口型</p>
+          <div class="mouths" role="group" aria-labelledby="mouth-label">
+            <button type="button" data-mouth="Closed" aria-pressed="false">闭口</button>
+            <button type="button" data-mouth="A" aria-pressed="false">A</button>
+            <button type="button" data-mouth="I" aria-pressed="false">I</button>
+            <button type="button" data-mouth="U" aria-pressed="false">U</button>
+            <button type="button" data-mouth="E" aria-pressed="false">E</button>
+            <button type="button" data-mouth="O" aria-pressed="false">O</button>
+          </div>
+        </fieldset>
+
+        <div class="files">
+          <a id="psd-link" href="../cast-v3/amamiya-hiiro/live2d/amamiya-hiiro_import.psd" download>下载 PSD</a>
+          <a id="clip-link" href="../cast-v3/amamiya-hiiro/live2d/motion-preview.webp" target="_blank" rel="noopener">动画样片</a>
+        </div>
+      </section>
+    </div>
+
+    <section class="cast" aria-labelledby="cast-title">
+      <div class="cast-heading">
+        <h2 id="cast-title">选择角色</h2>
+        <span>9 位角色</span>
+      </div>
+      <div class="roster" id="roster"></div>
+      <noscript><p>请启用 JavaScript 使用动态预览，或回到<a href="../">立绘画廊</a>查看动画样片。</p></noscript>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <p>使用 PSD 的透明图层实时合成。Cubism 模型需在编辑器内完成绑定后导出。</p>
+    <a href="https://github.com/ssttmkkw-hue/galgame-image-gen/blob/main/live2d/README.md">分层素材与使用说明</a>
+  </footer>
+</body>
+</html>

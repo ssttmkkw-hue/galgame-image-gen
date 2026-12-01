@@ -1,5 +1,9 @@
 # 展示页角色的 Live2D 素材
 
+[打开角色动态展](https://ssttmkkw-hue.github.io/galgame-image-gen/live2d/)。页面直接读取 `layers.json` 和透明 PNG，用 Canvas 实时预览这六位角色及雪音、若叶、紫苑。可测试单眼和双眼眨动、说话与手选口型，并切换半身或特写。每位角色的面板也有 PSD 下载和原始动画样片。
+
+本地预览可在仓库根目录运行 `python -m http.server 8000`，然后打开 `http://localhost:8000/live2d/`。选择角色后，地址末尾的 `#角色目录名` 可直接分享。
+
 这六套素材沿用展示页对应的 `fullbody.png`，保持角色姿势、发型、服装和配饰。雪音、若叶、紫苑沿用[已有的分层包](../assets/1122_galgame女主_配色变体/live2d/README.md)。
 
 | 批次 | 角色 | 半身分层 | 预览与图层清单 |

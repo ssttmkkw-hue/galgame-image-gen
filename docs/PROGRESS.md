@@ -82,3 +82,8 @@
 - 在重逢 CG 后增设两条分支。使用内置 imagegen 生成[海边步道](../stories/seaside-reunion/art/boardwalk.webp)与[候车室](../stories/seaside-reunion/art/waiting-room.webp)背景，以及[海浪的声音](../stories/seaside-reunion/art/coast-cg.webp)与[车票背面](../stories/seaside-reunion/art/waiting-cg.webp)两张结尾 CG。
 - 風見翠葉沿用卡司 v3 的原画，新增[垂眼倾听、微讶、闭眼笑](../stories/seaside-reunion/art/sprites/suiha/)三张静态差分。原始 PNG 和[生成提示词](../stories/seaside-reunion/sources/branch-prompts.json)随素材入库。
 - [第二十轮评审](REVIEW-20.md)通过图像与试玩检查。后续可继续补同一场景的时段差分，或扩充剧情中的道具特写。
+
+### 角色动态展
+
+- Galgame 展示页新增[角色动态展](../live2d/index.html)，直接调用九位角色的图层与坐标，支持自动演示、左右眼独立眨眼、五种元音口型和半身／特写。每张角色卡可直接进入该角色的预览，PSD 与 WebP 样片也可从预览页打开。
+- 在桌面和手机尺寸下验证了九套资产、口型、左右眨眼、特写、触屏切换、减少动态效果偏好及加载失败后的重试。

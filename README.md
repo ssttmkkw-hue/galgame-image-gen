@@ -12,4 +12,6 @@
 
 [卡司 v3 与 v4 的 Live2D 分层](live2d/README.md)收录展示页六位角色的 PSD、透明图层和动画预览。
 
+[角色动态展](https://ssttmkkw-hue.github.io/galgame-image-gen/live2d/)可切换上述九位角色，查看半身与特写、待机动画、独立眨眼和五种元音口型。
+
 [《海边车站重逢》试玩](stories/seaside-reunion/)收录陽彩、凛花和翠葉的故事，含海边步道与候车室两条分支。[剧情美术索引](stories/seaside-reunion/README.md)
