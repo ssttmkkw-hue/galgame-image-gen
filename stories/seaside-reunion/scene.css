@@ -62,6 +62,10 @@ button { font: inherit; cursor: pointer; }
 .stage[data-view="dusk"] .actor.listening { filter: brightness(.84) sepia(.09) drop-shadow(0 .15rem .3rem #2b17376e); }
 .stage[data-speaker="narrator"] .actor.listening { filter: drop-shadow(0 .15rem .3rem #35213e38); }
 .stage[data-view="dusk"][data-speaker="narrator"] .actor.listening { filter: brightness(.9) sepia(.1); }
+.stage[data-view="boardwalk"] .actor { filter: brightness(.78) saturate(.83) drop-shadow(0 .15rem .3rem #281d5470); }
+.stage[data-view="boardwalk"] .actor.listening { filter: brightness(.71) saturate(.8) drop-shadow(0 .15rem .3rem #281d5470); }
+.stage[data-view="waiting"] .actor { filter: brightness(.91) sepia(.2) drop-shadow(0 .15rem .3rem #45202a70); }
+.stage[data-view="waiting"] .actor.listening { filter: brightness(.84) sepia(.18) drop-shadow(0 .15rem .3rem #45202a70); }
 
 .place {
   position: absolute;
@@ -110,6 +114,7 @@ button { font: inherit; cursor: pointer; }
 }
 .stage[data-speaker="hiiro"] .speaker { color: #9a4231; }
 .stage[data-speaker="rinka"] .speaker { color: #6d304b; }
+.stage[data-speaker="suiha"] .speaker { color: #526143; }
 .line {
   margin: 0;
   min-height: 2.55em;
@@ -163,12 +168,21 @@ button { font: inherit; cursor: pointer; }
 }
 .chapter-controls button:hover { background: #eddbcb; }
 .chapter-controls button[aria-pressed="true"] { border-color: #a96057; background: #ebe0e8; }
+@media (min-width: 42.01rem) {
+  .stage[data-view="waiting-cg"] .dialogue-wrap {
+    inset-inline-start: auto;
+    width: min(36%, 28rem);
+  }
+}
 @media (max-width: 42rem) {
   .chapter { width: calc(100% - 1.35rem); }
   .chapter-header { margin-bottom: .7rem; }
   .gallery-link { font-size: .78rem; }
   .stage { aspect-ratio: 4 / 5; }
-  .stage.clean-view[data-view="cg"] .scenery { object-fit: contain; background: #3a2e40; }
+  .stage[data-kind="cg"] .scenery { object-fit: contain; object-position: center 31%; background: #332b3b; }
+  .stage[data-view="coast-cg"] .scenery { background: #28283f; }
+  .stage[data-view="waiting-cg"] .scenery { background: #352637; }
+  .stage.clean-view[data-kind="cg"] .scenery { object-position: center; }
   .actor { top: 9%; height: 122%; }
   .actor-left { left: 25%; }
   .actor-right { left: 72%; }

@@ -1,10 +1,14 @@
 "use strict";
 
-const names = { hiiro: "天宮 陽彩", rinka: "黒羽 凛花" };
+const names = { hiiro: "天宮 陽彩", rinka: "黒羽 凛花", suiha: "風見 翠葉" };
 const backgrounds = {
   day: { src: "art/station-day.webp", alt: "白天的海边车站，木棚下挂着玻璃风铃", label: "海边车站 · 午后" },
   dusk: { src: "art/station-dusk.webp", alt: "同一座海边车站入黄昏，海面映着晚霞", label: "海边车站 · 黄昏" },
-  cg: { src: "art/reunion-cg.webp", alt: "晚霞下，凛花把夹着旧车票的红色硬壳书递给陽彩", label: "海边车站 · 黄昏" },
+  cg: { src: "art/reunion-cg.webp", alt: "晚霞下，凛花把夹着旧车票的红色硬壳书递给陽彩", label: "海边车站 · 黄昏", kind: "cg" },
+  boardwalk: { src: "art/boardwalk.webp", alt: "沿海步道绕过山脚，蓝紫色海浪拍打岩岸", label: "海边步道 · 蓝调时刻" },
+  waiting: { src: "art/waiting-room.webp", alt: "木窗外是入夜的海岸，候车室亮着琥珀色的吊灯", label: "临海候车室 · 入夜" },
+  "coast-cg": { src: "art/coast-cg.webp", alt: "陽彩把录音机朝向海面，翠葉倚着栏杆听浪", label: "海边步道 · 海浪的声音", kind: "cg" },
+  "waiting-cg": { src: "art/waiting-cg.webp", alt: "凛花俯身在旧车票的背面写字，陽彩在旁看着", label: "临海候车室 · 车票背面", kind: "cg" },
 };
 const story = {
   arrival: {
@@ -78,7 +82,55 @@ const story = {
   ending: {
     view: "cg",
     text: "风铃又响了一声。这一次，谁都没有急着赶车。",
-    end: true,
+    next: "branch-choice",
+  },
+  "branch-choice": {
+    view: "dusk",
+    text: "候车室亮了灯。离末班车还有一点时间，站外的小路也还看得见。",
+    choices: [
+      { label: "沿海边步道走走", next: "coast-arrive" },
+      { label: "和凛花去候车室", next: "waiting-arrive" },
+    ],
+  },
+  "coast-arrive": {
+    view: "boardwalk", hiiro: "base", suiha: "listen", speaker: "suiha",
+    text: "嘘。浪退下去的时候，你仔细听，石子会响。",
+    next: "coast-recorder",
+  },
+  "coast-recorder": {
+    view: "boardwalk", hiiro: "base", suiha: "surprise", speaker: "hiiro",
+    text: "我带了录音机。翠葉，你要不要听听它收进去的声音？",
+    next: "coast-laugh",
+  },
+  "coast-laugh": {
+    view: "boardwalk", hiiro: "relief", suiha: "smile", speaker: "suiha",
+    text: "原来连我的笑也会录进去。那你留着吧，下次放给我听。",
+    next: "coast-end",
+  },
+  "coast-end": {
+    view: "coast-cg",
+    text: "陽彩把录音机转向海面。等下一道浪退去，翠葉才在她耳边小声说，听，就是这个。",
+    next: "branch-choice", button: "回到分岔",
+  },
+  "waiting-arrive": {
+    view: "waiting", hiiro: "base", rinka: "serious", speaker: "rinka",
+    text: "坐这儿吧，灯底下亮一点。你把车票翻过来看看。",
+    next: "waiting-ticket",
+  },
+  "waiting-ticket": {
+    view: "waiting", hiiro: "surprise", rinka: "base", speaker: "hiiro",
+    text: "原来背面还是空的。要把下次的日期写上去吗？",
+    next: "waiting-promise",
+  },
+  "waiting-promise": {
+    view: "waiting", hiiro: "shy", rinka: "warm", speaker: "rinka",
+    text: "日期慢慢定。我先写一件已经说好的事。",
+    next: "waiting-end",
+  },
+  "waiting-end": {
+    view: "waiting-cg",
+    text: "凛花只写了五个字。下次一起走。墨水干了，陽彩才把票夹回书里。",
+    next: "branch-choice", button: "回到分岔",
   },
 };
 
@@ -95,6 +147,7 @@ const restart = document.querySelector("#restart");
 const actors = {
   hiiro: document.querySelector("#hiiro"),
   rinka: document.querySelector("#rinka"),
+  suiha: document.querySelector("#suiha"),
 };
 
 let current = "arrival";
@@ -127,6 +180,7 @@ function show(id, focusChoice = false) {
   stage.dataset.view = entry.view;
   stage.dataset.speaker = entry.speaker || "narrator";
   const bg = backgrounds[entry.view];
+  stage.dataset.kind = bg.kind || "background";
   if (scenery.getAttribute("src") !== bg.src) scenery.src = bg.src;
   scenery.alt = bg.alt;
   place.textContent = bg.label;
@@ -137,7 +191,7 @@ function show(id, focusChoice = false) {
   choices.replaceChildren();
   choices.hidden = !entry.choices;
   next.hidden = Boolean(entry.choices);
-  next.textContent = entry.end ? "重新开始" : "继续";
+  next.textContent = entry.button || "继续";
   if (entry.choices) {
     for (const choice of entry.choices) {
       const option = document.createElement("button");
@@ -156,7 +210,7 @@ function show(id, focusChoice = false) {
 
 function advance() {
   if (hidden || story[current].choices) return;
-  show(story[current].end ? "arrival" : story[current].next, true);
+  show(story[current].next, true);
 }
 
 next.addEventListener("click", advance);

@@ -147,6 +147,72 @@
           ]
         ]
       }
+    },
+    {
+      "actor": "suiha",
+      "expression": "listen",
+      "changedPixels": 11167,
+      "outsideFaceChangedPixels": 0,
+      "alphaChangedPixels": 0,
+      "registration": {
+        "applied": true,
+        "affine": [
+          [
+            1.0009396076202393,
+            0.0005927553866058588,
+            -0.4874953329563141
+          ],
+          [
+            -0.0005927553866058588,
+            1.0009396076202393,
+            -0.21630185842514038
+          ]
+        ]
+      }
+    },
+    {
+      "actor": "suiha",
+      "expression": "surprise",
+      "changedPixels": 11138,
+      "outsideFaceChangedPixels": 0,
+      "alphaChangedPixels": 0,
+      "registration": {
+        "applied": true,
+        "affine": [
+          [
+            0.9993233680725098,
+            0.0008312475401908159,
+            -0.313717782497406
+          ],
+          [
+            -0.0008312475401908159,
+            0.9993233680725098,
+            0.4276207983493805
+          ]
+        ]
+      }
+    },
+    {
+      "actor": "suiha",
+      "expression": "smile",
+      "changedPixels": 11167,
+      "outsideFaceChangedPixels": 0,
+      "alphaChangedPixels": 0,
+      "registration": {
+        "applied": true,
+        "affine": [
+          [
+            0.9998464584350586,
+            6.136149022495374e-05,
+            -0.11572214215993881
+          ],
+          [
+            -6.136149022495374e-05,
+            0.9998464584350586,
+            0.26733773946762085
+          ]
+        ]
+      }
     }
   ]
 }

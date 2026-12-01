@@ -32,6 +32,13 @@ CHARACTERS = {
                       (275, 136), (273, 171), (268, 192), (258, 217), (238, 239),
                       (213, 232), (186, 221), (164, 207), (150, 188), (143, 167)],
     },
+    "suiha": {
+        "path": "cast-v3/kazami-suiha",
+        "states": ("listen", "surprise", "smile"),
+        "face_mask": [(121, 148), (149, 128), (179, 123), (209, 111), (237, 115),
+                      (254, 135), (249, 173), (242, 199), (229, 221), (206, 236),
+                      (179, 230), (155, 216), (137, 197), (124, 175)],
+    },
 }
 
 
@@ -124,7 +131,10 @@ if __name__ == "__main__":
     ART.mkdir(exist_ok=True)
     day, dusk = scenery_image("station-day"), scenery_image("station-dusk")
     registration = scene_registration(day, dusk)
-    for stem, image in (("station-day", day), ("station-dusk", dusk), ("reunion-cg", scenery_image("reunion-cg"))):
+    additional_scenes = ("reunion-cg", "boardwalk", "waiting-room", "coast-cg", "waiting-cg")
+    scenes = [("station-day", day), ("station-dusk", dusk)]
+    scenes.extend((stem, scenery_image(stem)) for stem in additional_scenes)
+    for stem, image in scenes:
         image.save(ART / f"{stem}.webp", quality=95, method=6)
     sprites = [report for actor, profile in CHARACTERS.items() for report in build_sprite_set(actor, profile)]
     output = {"sceneryCanvas": list(SCENE_SIZE), "stationAlignment": registration,

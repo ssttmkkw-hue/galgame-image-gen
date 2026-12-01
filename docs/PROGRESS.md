@@ -76,3 +76,9 @@
 
 - 使用内置 image_gen 为卡司 v3 的天宮陽彩和黒羽凛花补齐[短章美术](../stories/seaside-reunion/README.md)。交付日景、黄昏、重逢 CG 和六张剧情表情。
 - 增加[试玩入口](../stories/seaside-reunion/index.html)，包含对话、双选项和 CG 转场。[第十九轮评审](REVIEW-19.md)记录美术对位与桌面、手机验证。
+
+### 海边步道与候车室分支
+
+- 在重逢 CG 后增设两条分支。使用内置 imagegen 生成[海边步道](../stories/seaside-reunion/art/boardwalk.webp)与[候车室](../stories/seaside-reunion/art/waiting-room.webp)背景，以及[海浪的声音](../stories/seaside-reunion/art/coast-cg.webp)与[车票背面](../stories/seaside-reunion/art/waiting-cg.webp)两张结尾 CG。
+- 風見翠葉沿用卡司 v3 的原画，新增[垂眼倾听、微讶、闭眼笑](../stories/seaside-reunion/art/sprites/suiha/)三张静态差分。原始 PNG 和[生成提示词](../stories/seaside-reunion/sources/branch-prompts.json)随素材入库。
+- [第二十轮评审](REVIEW-20.md)通过图像与试玩检查。后续可继续补同一场景的时段差分，或扩充剧情中的道具特写。
