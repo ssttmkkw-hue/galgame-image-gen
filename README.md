@@ -28,6 +28,8 @@
 
 [戀、璃音、灯里的清凉夏装](https://ssttmkkw-hue.github.io/galgame-image-gen/#summer-draw)收录随机抽到的三位角色的夏季便服和不同站姿。[全身原图与提示词](prompts/random-summer-looks.md)
 
+[颯、瑠璃、楓、凪的夏装](https://ssttmkkw-hue.github.io/galgame-image-gen/#summer-four)收录四套衣装和全身动作立绘，涵盖运动薄织、丝绉、棉麻和短工装。[全身原图与中英提示词](prompts/summer-four-looks.md)
+
 [雪音、若叶和紫苑的夏装](https://ssttmkkw-hue.github.io/galgame-image-gen/#legacy-summer)收录三套夏日便服全身立绘。[原图索引与提示词](prompts/original-trio-summer.md)
 
 [《海边车站重逢》试玩](stories/seaside-reunion/)收录陽彩、凛花和翠葉的故事，含海边步道与候车室两条分支。[剧情美术索引](stories/seaside-reunion/README.md)

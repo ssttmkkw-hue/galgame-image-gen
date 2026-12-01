@@ -43,6 +43,8 @@ const wardrobe = {
   "hoshimi-ren": ["summer-draw-"],
   "momoi-rion": ["summer-draw-"],
   "kagura-akari": ["summer-draw-"],
+  "makino-hayate": ["summer-four-"],
+  "segawa-ruri": ["summer-four-"],
   yukine: ["summer-"],
   wakaba: ["summer-"],
   shion: ["summer-"],
