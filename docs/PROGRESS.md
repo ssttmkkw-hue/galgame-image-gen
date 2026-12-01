@@ -147,3 +147,8 @@
 
 - 内置 ImageGen 生成两张原生 1024×1536 全身 PNG。雾蓝月弧裙配举玻璃风铃的姿势，柿绯罗纹与烟灰短裤配倾身递车票的姿势。[原图与中英提示词](../prompts/rinka-looks-07-08.md)
 - [画廊](../index.html#rinka-looks-kuroba-rinka)并排展示新款。凛花的静态角色卡和动态展面板均可直接跳转。[第三十一轮评审](REVIEW-31.md)
+
+### 陽彩第十至第十二套
+
+- 内置 ImageGen 生成三张原生 1024×1536 全身 PNG。复古圆点短裙配摘墨镜，户外轻徒步装配屈膝系鞋带，靛蓝长礼裙配侧身提裙。[原图与中英提示词](../prompts/hiiro-looks-10-12.md)
+- 画廊首页、陽彩角色卡及动态展均可进入[新衣装展区](../index.html#hiiro-looks-10-12-amamiya-hiiro)。[第三十二轮评审](REVIEW-32.md)

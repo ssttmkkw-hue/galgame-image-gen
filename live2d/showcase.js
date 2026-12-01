@@ -36,7 +36,7 @@ const mouths = [...controls.querySelectorAll("[data-mouth]")];
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const cache = new Map();
 const wardrobe = {
-  "amamiya-hiiro": ["outfit-", "outfit-03-", "outfit-04-", "light-looks-", "hiiro-looks-"],
+  "amamiya-hiiro": ["outfit-", "outfit-03-", "outfit-04-", "light-looks-", "hiiro-looks-", "hiiro-looks-10-12-"],
   "shirasaki-satsuki": ["outfit-", "outfit-03-", "outfit-04-", "light-looks-"],
   "kuroba-rinka": ["outfit-", "outfit-03-", "outfit-04-", "light-looks-", "rinka-looks-"],
   "kazami-suiha": ["outfit-"],

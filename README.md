@@ -32,6 +32,8 @@
 
 [凛花第七、八套](https://ssttmkkw-hue.github.io/galgame-image-gen/#rinka-looks-kuroba-rinka)收录雾蓝月弧裙、柿绯罗纹与烟灰短裤，以及举风铃、递车票两个动作。[全身原图与中英提示词](prompts/rinka-looks-07-08.md)
 
+[陽彩第十至第十二套](https://ssttmkkw-hue.github.io/galgame-image-gen/#hiiro-looks-10-12-amamiya-hiiro)收录紫罗兰圆点短裙、橄榄轻徒步装和靛蓝星纱礼裙。[全身原图与中英提示词](prompts/hiiro-looks-10-12.md)
+
 [雪音、若叶和紫苑的夏装](https://ssttmkkw-hue.github.io/galgame-image-gen/#legacy-summer)收录三套夏日便服全身立绘。[原图索引与提示词](prompts/original-trio-summer.md)
 
 [《海边车站重逢》试玩](stories/seaside-reunion/)收录陽彩、凛花和翠葉的故事，含海边步道与候车室两条分支。[剧情美术索引](stories/seaside-reunion/README.md)
