@@ -22,6 +22,8 @@
 
 [第四套清凉版](prompts/summer-wardrobe-04-light.md)收录陽彩、咲月、凛花的新版常态、动作、全身表情和透明脸部图层。
 
+[第五、六套夏装](https://ssttmkkw-hue.github.io/galgame-image-gen/#outfits-05-06)为陽彩、咲月、凛花各补两款清凉衣装和不同姿势。[六张原图与提示词](prompts/summer-looks-05-06.md)
+
 [雪音、若叶和紫苑的夏装](https://ssttmkkw-hue.github.io/galgame-image-gen/#legacy-summer)收录三套夏日便服全身立绘。[原图索引与提示词](prompts/original-trio-summer.md)
 
 [《海边车站重逢》试玩](stories/seaside-reunion/)收录陽彩、凛花和翠葉的故事，含海边步道与候车室两条分支。[剧情美术索引](stories/seaside-reunion/README.md)
