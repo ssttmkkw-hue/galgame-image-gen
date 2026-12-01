@@ -190,6 +190,7 @@ legend { padding: 0; margin-bottom: .6rem; font-size: .88rem; color: #f1d7e3; }
 .cast-heading { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: .85rem; gap: 1rem; }
 .cast-heading h2 { font: 700 1.45rem/1.3 var(--serif); }
 .cast-heading span { font-size: .88rem; color: var(--muted); }
+.cast-heading .style-link { color: #79425c; }
 .roster { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .6rem; }
 .character {
   display: flex;

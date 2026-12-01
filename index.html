@@ -41,6 +41,8 @@
     .outfit-cast-four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .outfit-pair img, .outfit-shot img { height: auto; }
     .outfit-pair figcaption { padding: .5rem .6rem; font-size: .9rem; }
+    .style-comparison { max-width: 57rem; gap: clamp(.65rem, 2vw, 1.5rem); }
+    .style-comparison .portrait img { aspect-ratio: 1; }
     section + section { margin-top: 3rem; }
     .expressions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; margin-top: .75rem; }
     .expressions a { color: inherit; text-align: center; font-size: .85rem; }
@@ -58,8 +60,27 @@
 <body>
   <main>
     <nav aria-label="立绘与互动预览">
-      <p><a class="rig-link" href="#satsuki-look-07-shirasaki-satsuki">咲月第七套</a> · <a class="rig-link" href="#hiiro-looks-10-12-amamiya-hiiro">陽彩第十至十二套</a> · <a class="rig-link" href="#rinka-looks-kuroba-rinka">凛花新衣装</a> · <a class="rig-link" href="#summer-four">四人夏装</a> · <a class="rig-link" href="#summer-draw">戀、璃音、灯里夏装</a> · <a class="rig-link" href="#hiiro-looks-amamiya-hiiro">陽彩第七至九套</a> · <a class="rig-link" href="#outfits-05-06">第五、六套夏装</a> · <a class="rig-link" href="#outfits-04">第四套服装</a> · <a class="rig-link" href="#outfits-03">第三套服装</a> · <a class="rig-link" href="#outfits-02">第二套服装</a> · <a class="rig-link" href="#legacy-summer">雪音、若叶、紫苑夏装</a> · <a class="rig-link" href="live2d/">角色动态展</a> · <a class="rig-link" href="stories/seaside-reunion/">试玩《海边车站重逢》</a></p>
+      <p><a class="rig-link" href="#style-cast">两种画风对照</a> · <a class="rig-link" href="#satsuki-look-07-shirasaki-satsuki">咲月第七套</a> · <a class="rig-link" href="#hiiro-looks-10-12-amamiya-hiiro">陽彩第十至十二套</a> · <a class="rig-link" href="#rinka-looks-kuroba-rinka">凛花新衣装</a> · <a class="rig-link" href="#summer-four">四人夏装</a> · <a class="rig-link" href="#summer-draw">戀、璃音、灯里夏装</a> · <a class="rig-link" href="#hiiro-looks-amamiya-hiiro">陽彩第七至九套</a> · <a class="rig-link" href="#outfits-05-06">第五、六套夏装</a> · <a class="rig-link" href="#outfits-04">第四套服装</a> · <a class="rig-link" href="#outfits-03">第三套服装</a> · <a class="rig-link" href="#outfits-02">第二套服装</a> · <a class="rig-link" href="#legacy-summer">雪音、若叶、紫苑夏装</a> · <a class="rig-link" href="live2d/">角色动态展</a> · <a class="rig-link" href="stories/seaside-reunion/">试玩《海边车站重逢》</a></p>
     </nav>
+    <section aria-labelledby="style-cast">
+      <h1 id="style-cast">两种画风对照</h1>
+      <p>点头像查看全身立绘。</p>
+      <div class="outfit-pair style-comparison">
+        <a class="portrait" href="cast-v7/kuze-sumi/fullbody.png" aria-label="查看久世 澄的全身立绘">
+          <figure>
+            <img src="cast-v7/kuze-sumi/portrait.webp" alt="久世 澄，岩青短发与灰琥珀眼睛" width="384" height="384" loading="lazy">
+            <figcaption><h2 lang="ja">久世 澄</h2><p>前六位的细腻光影</p></figcaption>
+          </figure>
+        </a>
+        <a class="portrait" href="cast-v7/fujino-koyori/fullbody.png" aria-label="查看藤野 こより的全身立绘">
+          <figure>
+            <img src="cast-v7/fujino-koyori/portrait.webp" alt="藤野 こより，杏茶色中发与清蓝眼睛" width="384" height="384" loading="lazy">
+            <figcaption><h2 lang="ja">藤野 こより</h2><p>后三位的明快萌系</p></figcaption>
+          </figure>
+        </a>
+      </div>
+      <p><a class="rig-link" href="https://github.com/ssttmkkw-hue/galgame-image-gen/blob/main/prompts/style-cast-v7.md">角色设定、对照说明与生成提示词</a></p>
+    </section>
     <section aria-labelledby="satsuki-look-07-shirasaki-satsuki">
       <h1 id="satsuki-look-07-shirasaki-satsuki">白崎 咲月 · 松针绿马甲与燕麦中裙</h1>
       <div class="outfit-pair">

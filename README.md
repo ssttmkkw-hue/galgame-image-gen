@@ -36,6 +36,8 @@
 
 [咲月第七套衣装与表情](https://ssttmkkw-hue.github.io/galgame-image-gen/#satsuki-look-07-shirasaki-satsuki)收录松针绿马甲、燕麦色中裙与忍笑破功表情。[原图、透明脸部图层与中英提示词](prompts/satsuki-look-07.md)
 
+[两种画风对照](https://ssttmkkw-hue.github.io/galgame-image-gen/#style-cast)收录久世澄和藤野こより，分别沿用细腻光影与明快萌系的渲染方向。[人设、全身原图与中英提示词](prompts/style-cast-v7.md)
+
 [雪音、若叶和紫苑的夏装](https://ssttmkkw-hue.github.io/galgame-image-gen/#legacy-summer)收录三套夏日便服全身立绘。[原图索引与提示词](prompts/original-trio-summer.md)
 
 [《海边车站重逢》试玩](stories/seaside-reunion/)收录陽彩、凛花和翠葉的故事，含海边步道与候车室两条分支。[剧情美术索引](stories/seaside-reunion/README.md)
