@@ -152,3 +152,8 @@
 
 - 内置 ImageGen 生成三张原生 1024×1536 全身 PNG。复古圆点短裙配摘墨镜，户外轻徒步装配屈膝系鞋带，靛蓝长礼裙配侧身提裙。[原图与中英提示词](../prompts/hiiro-looks-10-12.md)
 - 画廊首页、陽彩角色卡及动态展均可进入[新衣装展区](../index.html#hiiro-looks-10-12-amamiya-hiiro)。[第三十二轮评审](REVIEW-32.md)
+
+### 咲月第七套衣装与表情
+
+- 内置 ImageGen 生成松针绿棉麻马甲与燕麦色开衩中裙的原生 1024×1536 常态立绘，补绘「忍笑破功」并贴回同一画幅。[原图、图层坐标与中英提示词](../prompts/satsuki-look-07.md)
+- [画廊](../index.html#satsuki-look-07-shirasaki-satsuki)并排展示常态和表情差分。咲月角色卡与动态展面板均增加跳转入口。[第三十三轮评审](REVIEW-33.md)
