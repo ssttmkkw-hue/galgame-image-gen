@@ -24,6 +24,8 @@ Premium original Japanese visual novel full-body standing sprite. Adult woman Ar
 
 铂金色贴头指波短发，冷灰眼瞳。晚冬轻礼服以粉蓝丝绒短斗篷、浅金丝罗衬衫、象牙白礼服马甲、香槟色阔腿礼裤叠搭。珍珠发梳、水晶耳坠、蓝灰玻璃胸针、铂金腕表、珍珠戒与缎面手包延续冷暖交错的配色。
 
+[全身 PNG](../cast-v6/hakuouji-tsumugi/fullbody.png)
+
 ### 英文提示词
 
 Original heroine Hakuouji Tsumugi, 28, an auction-house interpreter. A grounded, direct woman with a composed face that lights up on hearing someone speak about what they love. Porcelain skin with peach undertones, broad cool gray eyes and softly arched brows. Platinum-blond close-cropped finger waves with a sharp side part, structured S-shaped ridges and a close tapered nape. Late-winter formal separates: a fully buttoned pale-gold silk faille mock-neck blouse under a close tailored ivory barathea evening waistcoat, with a cropped powder-blue silk velvet capelet held at one shoulder and full-length champagne palazzo trousers with a double front pleat and jacquard side stripe. Pale-blue closed satin pumps. Six distinct accessories: white seed-pearl hair comb over one ear, two crystal drop earrings, a faceted smoky-blue glass brooch securing the cape, slender brushed-platinum watch, small pearl signet ring, and pearl-gray satin envelope clutch held at one side. Make the faille cross-ribs, crushed velvet pile at folds, faint woven jacquard and luminous satin visibly different. Pearls get broad soft nacre, crystal facets get tiny sharp reflections, the glass brooch has translucent edges and a darker core. Softly smiling three-quarter standing pose, weight evenly balanced, free hand relaxed beside the trouser seam. Large diffuse neutral key with cool winter bounce and a fine rim, nearly white pale blue-gray backdrop. Show every shoe and the full head with generous top and bottom margins.
