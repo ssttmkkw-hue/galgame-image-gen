@@ -24,6 +24,8 @@
 
 [第五、六套夏装](https://ssttmkkw-hue.github.io/galgame-image-gen/#outfits-05-06)为陽彩、咲月、凛花各补两款清凉衣装和不同姿势。[六张原图与提示词](prompts/summer-looks-05-06.md)
 
+[陽彩第七至第九套](https://ssttmkkw-hue.github.io/galgame-image-gen/#hiiro-looks-amamiya-hiiro)收录海蓝运动装、杏橘斜裁缎裙、奶白钩针与青釉裹裙。[三张原图与提示词](prompts/hiiro-looks-07-09.md)
+
 [雪音、若叶和紫苑的夏装](https://ssttmkkw-hue.github.io/galgame-image-gen/#legacy-summer)收录三套夏日便服全身立绘。[原图索引与提示词](prompts/original-trio-summer.md)
 
 [《海边车站重逢》试玩](stories/seaside-reunion/)收录陽彩、凛花和翠葉的故事，含海边步道与候车室两条分支。[剧情美术索引](stories/seaside-reunion/README.md)
