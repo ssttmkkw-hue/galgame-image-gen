@@ -49,6 +49,7 @@
           <p id="collection" class="collection">卡司 v3</p>
           <h2 id="character-name" lang="ja">天宮 陽彩</h2>
           <p id="roman-name" lang="en">Amamiya Hiiro</p>
+          <button type="button" class="profile-button" id="open-profile" aria-haspopup="dialog">人设与提示词</button>
         </div>
 
         <fieldset id="controls" disabled>
@@ -94,5 +95,50 @@
     <p>使用 PSD 的透明图层实时合成。Cubism 模型需在编辑器内完成绑定后导出。</p>
     <a href="https://github.com/ssttmkkw-hue/galgame-image-gen/blob/main/live2d/README.md">分层素材与使用说明</a>
   </footer>
+
+  <dialog class="profile" id="profile" aria-labelledby="profile-name">
+    <header class="profile-header">
+      <div>
+        <p>角色资料</p>
+        <h2 id="profile-name">天宮 陽彩</h2>
+      </div>
+      <form method="dialog">
+        <button type="submit" autofocus>关闭</button>
+      </form>
+    </header>
+    <div class="profile-body" id="profile-body" tabindex="0" role="region" aria-label="人设与提示词">
+      <p id="profile-status" role="status"></p>
+      <button id="profile-retry" type="button" hidden>重新加载</button>
+      <div id="profile-content" hidden>
+        <section class="profile-intro" aria-labelledby="bio-title">
+          <img id="profile-thumb" width="192" height="160" alt="">
+          <div>
+            <h3 id="bio-title">人设</h3>
+            <p id="profile-bio"></p>
+            <p id="profile-design"></p>
+          </div>
+        </section>
+        <details class="extra-prompt" id="extra-prompt" hidden>
+          <summary id="extra-title"></summary>
+          <h4>英文原文</h4>
+          <p id="extra-en" class="prompt-text" lang="en"></p>
+          <h4>中文译文</h4>
+          <p id="extra-zh" class="prompt-text"></p>
+          <a id="extra-source" class="prompt-source" target="_blank" rel="noopener">查看仓库原稿</a>
+        </details>
+        <section class="prompt-section" aria-labelledby="prompt-title">
+          <div class="prompt-heading">
+            <h3 id="prompt-title">首版立绘提示词</h3>
+            <button type="button" id="jump-translation">跳到中文译文</button>
+          </div>
+          <h4>英文原文</h4>
+          <p id="profile-en" class="prompt-text" lang="en"></p>
+          <h4 id="translation-title" tabindex="-1">中文译文</h4>
+          <p id="profile-zh" class="prompt-text"></p>
+          <a id="profile-source" class="prompt-source" target="_blank" rel="noopener">查看仓库原稿</a>
+        </section>
+      </div>
+    </div>
+  </dialog>
 </body>
 </html>

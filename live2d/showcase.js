@@ -27,6 +27,8 @@ const autoplay = byId("autoplay");
 const roster = byId("roster");
 const views = byId("views");
 const retry = byId("retry");
+const profile = byId("profile");
+const profileBody = byId("profile-body");
 const mouths = [...controls.querySelectorAll("[data-mouth]")];
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const cache = new Map();
@@ -41,6 +43,7 @@ let action = null;
 let start = performance.now();
 let frameRequest = 0;
 let lastPaint = 0;
+let profileRequest;
 
 function selectButtons(container, dataKey, value) {
   for (const button of container.querySelectorAll(`[data-${dataKey}]`)) {
@@ -117,6 +120,7 @@ async function showCharacter(character) {
   selectButtons(roster, "character", character.id);
   setLoadState("loading");
   renderControlState();
+  if (profile.open) renderProfile();
   try {
     const loaded = await cachedRig(character);
     if (character !== selected) return;
@@ -128,6 +132,60 @@ async function showCharacter(character) {
   } catch (error) {
     if (character === selected) setLoadState("error");
     console.error(error);
+  }
+}
+
+function loadProfiles() {
+  profileRequest ??= fetch("character-notes.json").then(response => {
+    if (!response.ok) throw new Error("Could not retrieve character notes");
+    return response.json();
+  }).catch(error => {
+    profileRequest = undefined;
+    throw error;
+  });
+  return profileRequest;
+}
+
+function setPrompt(prefix, prompt) {
+  byId(prefix + "-en").textContent = prompt.en;
+  byId(prefix + "-zh").textContent = prompt.zh;
+  const source = byId(prefix + "-source");
+  source.href = "https://github.com/ssttmkkw-hue/galgame-image-gen/blob/main/" + prompt.source;
+}
+
+async function renderProfile() {
+  const character = selected;
+  const content = byId("profile-content");
+  const status = byId("profile-status");
+  const retryProfile = byId("profile-retry");
+  byId("profile-name").textContent = character.name;
+  content.hidden = true;
+  retryProfile.hidden = true;
+  status.textContent = "正在加载角色资料";
+  try {
+    const notes = await loadProfiles();
+    if (!profile.open || character !== selected) return;
+    const note = notes.characters[character.id];
+    byId("profile-thumb").src = "thumbs/" + character.id + ".webp";
+    byId("profile-thumb").style.backgroundColor = character.colors[1];
+    byId("profile-bio").textContent = note.bio;
+    byId("profile-design").textContent = note.design;
+    setPrompt("profile", note.prompt);
+    const extra = note.uniform || notes.styles[note.style];
+    const details = byId("extra-prompt");
+    details.hidden = !extra;
+    details.open = false;
+    if (extra) {
+      byId("extra-title").textContent = extra.title;
+      setPrompt("extra", extra);
+    }
+    status.textContent = "";
+    content.hidden = false;
+    profileBody.scrollTop = 0;
+  } catch (error) {
+    if (!profile.open || character !== selected) return;
+    status.textContent = "角色资料加载失败";
+    retryProfile.hidden = false;
   }
 }
 
@@ -283,6 +341,16 @@ controls.addEventListener("click", event => {
 });
 
 retry.addEventListener("click", () => showCharacter(selected));
+byId("open-profile").addEventListener("click", () => {
+  profile.showModal();
+  renderProfile();
+});
+byId("profile-retry").addEventListener("click", renderProfile);
+byId("jump-translation").addEventListener("click", () => {
+  const heading = byId("translation-title");
+  heading.focus({ preventScroll: true });
+  heading.scrollIntoView({ block: "start" });
+});
 window.addEventListener("hashchange", () => {
   const character = hashCharacter();
   if (character !== selected) showCharacter(character);
