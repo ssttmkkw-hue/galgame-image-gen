@@ -20,6 +20,8 @@
 
 [翠葉第二套夏装](https://ssttmkkw-hue.github.io/galgame-image-gen/#outfit-kazami-suiha)与[三位角色的第四套夏装](https://ssttmkkw-hue.github.io/galgame-image-gen/#outfits-04)提供新造型与动作。第四套也提供同姿势表情与脸部图层。[原图索引与提示词](prompts/summer-wardrobe-04.md)
 
+[第四套清凉版](prompts/summer-wardrobe-04-light.md)收录陽彩、咲月、凛花的新版常态、动作、全身表情和透明脸部图层。
+
 [雪音、若叶和紫苑的夏装](https://ssttmkkw-hue.github.io/galgame-image-gen/#legacy-summer)收录三套夏日便服全身立绘。[原图索引与提示词](prompts/original-trio-summer.md)
 
 [《海边车站重逢》试玩](stories/seaside-reunion/)收录陽彩、凛花和翠葉的故事，含海边步道与候车室两条分支。[剧情美术索引](stories/seaside-reunion/README.md)
