@@ -16,4 +16,6 @@
 
 [第二套服装 · 盛夏版](https://ssttmkkw-hue.github.io/galgame-image-gen/#outfits-02)收录天宮陽彩、白崎咲月与黒羽凛花的夏装常态和动作立绘。[设计与生成提示词](prompts/second-outfits.md)
 
+[第三套服装](https://ssttmkkw-hue.github.io/galgame-image-gen/#outfits-03)为三位角色新增海盐蓝格纹短裙、银灰与雾紫短褶裙、丝巾式挂脖上衣与轻薄阔腿裤。每套含常态与动作两张。[设计与生成提示词](prompts/third-outfits.md)
+
 [《海边车站重逢》试玩](stories/seaside-reunion/)收录陽彩、凛花和翠葉的故事，含海边步道与候车室两条分支。[剧情美术索引](stories/seaside-reunion/README.md)
