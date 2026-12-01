@@ -35,6 +35,11 @@
     .portrait h2 { font-size: 1.25rem; }
     .portrait p { margin: .25rem 0 0; color: #655851; font-size: .9rem; }
     .rig-link { display: inline-block; margin: .65rem .25rem 0; color: #714031; }
+    .outfit-heading { margin: 0 0 .65rem; font-size: 1.25rem; }
+    .outfit-heading small { display: block; margin-top: .2rem; color: #655851; font-size: .9rem; font-weight: 450; }
+    .outfit-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
+    .outfit-pair img { height: auto; }
+    .outfit-pair figcaption { padding: .5rem .6rem; font-size: .9rem; }
     section + section { margin-top: 3rem; }
     .expressions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; margin-top: .75rem; }
     .expressions a { color: inherit; text-align: center; font-size: .85rem; }
@@ -49,8 +54,65 @@
 <body>
   <main>
     <nav aria-label="立绘与互动预览">
-      <p><a class="rig-link" href="live2d/">角色动态展</a> · <a class="rig-link" href="stories/seaside-reunion/">试玩《海边车站重逢》</a></p>
+      <p><a class="rig-link" href="#outfits-02">第二套服装</a> · <a class="rig-link" href="live2d/">角色动态展</a> · <a class="rig-link" href="stories/seaside-reunion/">试玩《海边车站重逢》</a></p>
     </nav>
+    <section aria-labelledby="outfits-02">
+      <h1 id="outfits-02">第二套服装</h1>
+      <div class="cast">
+        <article id="outfit-amamiya-hiiro">
+          <h2 class="outfit-heading"><span lang="ja">天宮 陽彩</span><small>清晨采声</small></h2>
+          <div class="outfit-pair">
+            <a class="portrait" href="cast-v3/amamiya-hiiro/outfits/02/standing.png">
+              <figure>
+                <img src="cast-v3/amamiya-hiiro/outfits/02/standing.png" alt="天宮 陽彩穿第二套服装的常态全身立绘" width="1024" height="1536" loading="lazy">
+                <figcaption>常态全身</figcaption>
+              </figure>
+            </a>
+            <a class="portrait" href="cast-v3/amamiya-hiiro/outfits/02/action.png">
+              <figure>
+                <img src="cast-v3/amamiya-hiiro/outfits/02/action.png" alt="天宮 陽彩举起录音机的全身动作立绘" width="1024" height="1536" loading="lazy">
+                <figcaption>举起录音机</figcaption>
+              </figure>
+            </a>
+          </div>
+        </article>
+        <article id="outfit-shirasaki-satsuki">
+          <h2 class="outfit-heading"><span lang="ja">白崎 咲月</span><small>学生会审稿</small></h2>
+          <div class="outfit-pair">
+            <a class="portrait" href="cast-v4/shirasaki-satsuki/outfits/02/standing.png">
+              <figure>
+                <img src="cast-v4/shirasaki-satsuki/outfits/02/standing.png" alt="白崎 咲月穿第二套服装的常态全身立绘" width="1024" height="1536" loading="lazy">
+                <figcaption>常态全身</figcaption>
+              </figure>
+            </a>
+            <a class="portrait" href="cast-v4/shirasaki-satsuki/outfits/02/action.png">
+              <figure>
+                <img src="cast-v4/shirasaki-satsuki/outfits/02/action.png" alt="白崎 咲月执笔指出一处的全身动作立绘" width="1024" height="1536" loading="lazy">
+                <figcaption>执笔指出一处</figcaption>
+              </figure>
+            </a>
+          </div>
+        </article>
+        <article id="outfit-kuroba-rinka">
+          <h2 class="outfit-heading"><span lang="ja">黒羽 凛花</span><small>古本咖啡店值班</small></h2>
+          <div class="outfit-pair">
+            <a class="portrait" href="cast-v3/kuroba-rinka/outfits/02/standing.png">
+              <figure>
+                <img src="cast-v3/kuroba-rinka/outfits/02/standing.png" alt="黒羽 凛花穿第二套服装的常态全身立绘" width="1024" height="1536" loading="lazy">
+                <figcaption>常态全身</figcaption>
+              </figure>
+            </a>
+            <a class="portrait" href="cast-v3/kuroba-rinka/outfits/02/action.png">
+              <figure>
+                <img src="cast-v3/kuroba-rinka/outfits/02/action.png" alt="黒羽 凛花翻阅旧书的全身动作立绘" width="1024" height="1536" loading="lazy">
+                <figcaption>翻阅旧书</figcaption>
+              </figure>
+            </a>
+          </div>
+        </article>
+      </div>
+      <p><a class="rig-link" href="https://github.com/ssttmkkw-hue/galgame-image-gen/blob/main/prompts/second-outfits.md">衣装设计与生成提示词</a></p>
+    </section>
     <section aria-labelledby="cast-v6">
       <h1 id="cast-v6">卡司 v6</h1>
       <div class="cast">

@@ -35,6 +35,7 @@ const profileBody = byId("profile-body");
 const mouths = [...controls.querySelectorAll("[data-mouth]")];
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const cache = new Map();
+const secondOutfits = new Set(["amamiya-hiiro", "shirasaki-satsuki", "kuroba-rinka"]);
 const syllables = ["Closed", "A", "I", "U", "E", "O", "Closed"];
 
 let selected;
@@ -116,6 +117,9 @@ async function showCharacter(character) {
   canvas.setAttribute("aria-label", character.name + "的动态半身立绘");
   byId("psd-link").href = character.path + character.id + "_import.psd";
   byId("clip-link").href = character.path + "motion-preview.webp";
+  const outfitLink = byId("outfit-link");
+  outfitLink.hidden = !secondOutfits.has(character.id);
+  outfitLink.href = "../#outfit-" + character.id;
   poster.src = character.path + "neutral-preview.png";
   for (const [index, color] of ["light", "middle", "dark"].entries()) {
     stage.style.setProperty("--stage-" + color, character.colors[index]);
