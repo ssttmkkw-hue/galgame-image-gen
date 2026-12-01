@@ -10,8 +10,8 @@
 
 雪音、若叶、紫苑的说话、眨眼与发梢摆动样例见 [Live2D 半身分层素材](assets/1122_galgame女主_配色变体/live2d/README.md)。
 
-[卡司 v3 与 v4 的 Live2D 分层](live2d/README.md)收录展示页六位角色的 PSD、透明图层和动画预览。
+[卡司 v3 至 v5 的 Live2D 分层](live2d/README.md)收录九位角色的 PSD、透明图层和动画预览。[卡司 v5 人设与生成提示词](prompts/new-cast-v5.md)
 
-[角色动态展](https://ssttmkkw-hue.github.io/galgame-image-gen/live2d/)可切换上述九位角色，查看半身与特写、待机动画、独立眨眼和五种元音口型。
+[角色动态展](https://ssttmkkw-hue.github.io/galgame-image-gen/live2d/)可切换上述十二位角色，查看半身与特写、待机动画、独立眨眼和五种元音口型。
 
 [《海边车站重逢》试玩](stories/seaside-reunion/)收录陽彩、凛花和翠葉的故事，含海边步道与候车室两条分支。[剧情美术索引](stories/seaside-reunion/README.md)

@@ -1,4 +1,4 @@
-"""Separate the v3/v4 gallery artwork into PSD and PNG textures.
+"""Separate gallery artwork into PSD and PNG textures.
 
 Raster face changes come from the supplied ImageGen source atlas and clean plate.
 The original fullbody.png supplies the pose, colors and silhouette throughout.
@@ -54,7 +54,7 @@ def facial_regions(profile):
                      (31, -23), (19, -19), (-13, -20), (-29, -17)]
     eye = {side: region(profile["eye" + side], eye_template, 5) for side in ("R", "L")}
     brow = {side: region(profile["eye" + side], brow_template, 5) for side in ("R", "L")}
-    mouth = ellipse_mask(profile["mouth"], (37, 25), 6, FACE_SIZE)
+    mouth = ellipse_mask(profile["mouth"], profile.get("mouthRadius", (37, 25)), 6, FACE_SIZE)
     return eye, brow, mouth
 
 

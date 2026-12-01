@@ -8,6 +8,9 @@ const characters = [
   ["shirasaki-satsuki", "白崎 咲月", "Shirasaki Satsuki", "v4", ["#e7edf9", "#d3d9ed", "#9a9ec1"]],
   ["momoi-rion", "桃井 璃音", "Momoi Rion", "v4", ["#ffe3ec", "#f0c1d7", "#c387ae"]],
   ["kagura-akari", "神楽 灯里", "Kagura Akari", "v4", ["#ffe7ce", "#f0d0bd", "#bd9397"]],
+  ["hoshimi-ren", "星見 戀", "Hoshimi Ren", "v5", ["#f7e9d8", "#e4c8cc", "#ad8396"]],
+  ["makino-hayate", "槙野 颯", "Makino Hayate", "v5", ["#e5f2e7", "#bddee0", "#79a3a0"]],
+  ["segawa-ruri", "瀬川 瑠璃", "Segawa Ruri", "v5", ["#ede5f8", "#cfc1de", "#9881ac"]],
   ["yukine", "雪音", "Yukine", "", ["#e0f0f7", "#bfd5e6", "#91a9cb"]],
   ["wakaba", "若叶", "Wakaba", "", ["#e8f3db", "#c2dfca", "#86ae9d"]],
   ["shion", "紫苑", "Shion", "", ["#efe3fa", "#d8c7ed", "#a087be"]],
@@ -285,6 +288,7 @@ function hashCharacter() {
   return characters.find(character => "#" + character.id === location.hash) || characters[0];
 }
 
+byId("cast-count").textContent = characters.length + " 位角色";
 for (const character of characters) {
   const tile = document.createElement("button");
   tile.className = "character";
