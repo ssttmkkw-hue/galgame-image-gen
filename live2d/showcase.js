@@ -38,7 +38,7 @@ const cache = new Map();
 const wardrobe = {
   "amamiya-hiiro": ["outfit-", "outfit-03-", "outfit-04-", "light-looks-", "hiiro-looks-"],
   "shirasaki-satsuki": ["outfit-", "outfit-03-", "outfit-04-", "light-looks-"],
-  "kuroba-rinka": ["outfit-", "outfit-03-", "outfit-04-", "light-looks-"],
+  "kuroba-rinka": ["outfit-", "outfit-03-", "outfit-04-", "light-looks-", "rinka-looks-"],
   "kazami-suiha": ["outfit-"],
   "hoshimi-ren": ["summer-draw-"],
   "momoi-rion": ["summer-draw-"],

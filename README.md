@@ -30,6 +30,8 @@
 
 [颯、瑠璃、楓、凪的夏装](https://ssttmkkw-hue.github.io/galgame-image-gen/#summer-four)收录四套衣装和全身动作立绘，涵盖运动薄织、丝绉、棉麻和短工装。[全身原图与中英提示词](prompts/summer-four-looks.md)
 
+[凛花第七、八套](https://ssttmkkw-hue.github.io/galgame-image-gen/#rinka-looks-kuroba-rinka)收录雾蓝月弧裙、柿绯罗纹与烟灰短裤，以及举风铃、递车票两个动作。[全身原图与中英提示词](prompts/rinka-looks-07-08.md)
+
 [雪音、若叶和紫苑的夏装](https://ssttmkkw-hue.github.io/galgame-image-gen/#legacy-summer)收录三套夏日便服全身立绘。[原图索引与提示词](prompts/original-trio-summer.md)
 
 [《海边车站重逢》试玩](stories/seaside-reunion/)收录陽彩、凛花和翠葉的故事，含海边步道与候车室两条分支。[剧情美术索引](stories/seaside-reunion/README.md)
