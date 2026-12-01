@@ -14,6 +14,6 @@
 
 [角色动态展](https://ssttmkkw-hue.github.io/galgame-image-gen/live2d/)可切换上述十二位角色，查看半身与特写、待机动画、独立眨眼和五种元音口型。
 
-[第二套服装](https://ssttmkkw-hue.github.io/galgame-image-gen/#outfits-02)收录天宮陽彩、白崎咲月与黒羽凛花的新服装常态和动作立绘。[设计与生成提示词](prompts/second-outfits.md)
+[第二套服装 · 盛夏版](https://ssttmkkw-hue.github.io/galgame-image-gen/#outfits-02)收录天宮陽彩、白崎咲月与黒羽凛花的夏装常态和动作立绘。[设计与生成提示词](prompts/second-outfits.md)
 
 [《海边车站重逢》试玩](stories/seaside-reunion/)收录陽彩、凛花和翠葉的故事，含海边步道与候车室两条分支。[剧情美术索引](stories/seaside-reunion/README.md)
