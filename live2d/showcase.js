@@ -35,7 +35,12 @@ const profileBody = byId("profile-body");
 const mouths = [...controls.querySelectorAll("[data-mouth]")];
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const cache = new Map();
-const wardrobeCast = new Set(["amamiya-hiiro", "shirasaki-satsuki", "kuroba-rinka"]);
+const wardrobe = {
+  "amamiya-hiiro": ["outfit-", "outfit-03-", "outfit-04-"],
+  "shirasaki-satsuki": ["outfit-", "outfit-03-", "outfit-04-"],
+  "kuroba-rinka": ["outfit-", "outfit-03-", "outfit-04-"],
+  "kazami-suiha": ["outfit-"],
+};
 const outfitLinks = document.querySelectorAll("[data-outfit-anchor]");
 const syllables = ["Closed", "A", "I", "U", "E", "O", "Closed"];
 
@@ -119,7 +124,7 @@ async function showCharacter(character) {
   byId("psd-link").href = character.path + character.id + "_import.psd";
   byId("clip-link").href = character.path + "motion-preview.webp";
   for (const link of outfitLinks) {
-    link.hidden = !wardrobeCast.has(character.id);
+    link.hidden = !wardrobe[character.id]?.includes(link.dataset.outfitAnchor);
     link.href = "../#" + link.dataset.outfitAnchor + character.id;
   }
   poster.src = character.path + "neutral-preview.png";

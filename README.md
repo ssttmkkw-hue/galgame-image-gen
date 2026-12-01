@@ -18,4 +18,6 @@
 
 [第三套服装](https://ssttmkkw-hue.github.io/galgame-image-gen/#outfits-03)为三位角色新增海盐蓝格纹短裙、银灰与雾紫短褶裙、丝巾式挂脖上衣与轻薄阔腿裤。每套含常态与动作两张。[设计与生成提示词](prompts/third-outfits.md)
 
+[翠葉第二套夏装](https://ssttmkkw-hue.github.io/galgame-image-gen/#outfit-kazami-suiha)与[三位角色的第四套夏装](https://ssttmkkw-hue.github.io/galgame-image-gen/#outfits-04)提供新造型与动作。第四套也提供同姿势表情与脸部图层。[原图索引与提示词](prompts/summer-wardrobe-04.md)
+
 [《海边车站重逢》试玩](stories/seaside-reunion/)收录陽彩、凛花和翠葉的故事，含海边步道与候车室两条分支。[剧情美术索引](stories/seaside-reunion/README.md)

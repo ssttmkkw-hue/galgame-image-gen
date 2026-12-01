@@ -38,6 +38,7 @@
     .outfit-heading { margin: 0 0 .65rem; font-size: 1.25rem; }
     .outfit-heading small { display: block; margin-top: .2rem; color: #655851; font-size: .9rem; font-weight: 450; }
     .outfit-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
+    .outfit-cast-four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .outfit-pair img { height: auto; }
     .outfit-pair figcaption { padding: .5rem .6rem; font-size: .9rem; }
     section + section { margin-top: 3rem; }
@@ -45,6 +46,9 @@
     .expressions a { color: inherit; text-align: center; font-size: .85rem; }
     .expressions img { display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: contain; }
     :focus-visible { outline: 3px solid #8b4935; outline-offset: 4px; }
+    @media (min-width: 76rem) {
+      .outfit-cast-four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
     @media (max-width: 46rem) {
       .cast { grid-template-columns: minmax(0, 27rem); justify-content: center; }
       h1 { text-align: center; }
@@ -54,8 +58,68 @@
 <body>
   <main>
     <nav aria-label="立绘与互动预览">
-      <p><a class="rig-link" href="#outfits-03">第三套服装</a> · <a class="rig-link" href="#outfits-02">第二套服装</a> · <a class="rig-link" href="live2d/">角色动态展</a> · <a class="rig-link" href="stories/seaside-reunion/">试玩《海边车站重逢》</a></p>
+      <p><a class="rig-link" href="#outfits-04">第四套服装</a> · <a class="rig-link" href="#outfits-03">第三套服装</a> · <a class="rig-link" href="#outfits-02">第二套服装</a> · <a class="rig-link" href="live2d/">角色动态展</a> · <a class="rig-link" href="stories/seaside-reunion/">试玩《海边车站重逢》</a></p>
     </nav>
+    <section aria-labelledby="outfits-04">
+      <h1 id="outfits-04">第四套服装</h1>
+      <div class="cast">
+        <article id="outfit-04-amamiya-hiiro">
+          <h2 class="outfit-heading"><span lang="ja">天宮 陽彩</span><small>柚橙汽水</small></h2>
+          <div class="outfit-pair">
+            <a class="portrait" href="cast-v3/amamiya-hiiro/outfits/04/standing.png">
+              <figure>
+                <img src="cast-v3/amamiya-hiiro/outfits/04/standing.png" alt="天宮 陽彩的柚橙汽水常态全身立绘" width="1024" height="1536" loading="lazy">
+                <figcaption>常态全身</figcaption>
+              </figure>
+            </a>
+            <a class="portrait" href="cast-v3/amamiya-hiiro/outfits/04/action.png">
+              <figure>
+                <img src="cast-v3/amamiya-hiiro/outfits/04/action.png" alt="天宮 陽彩举瓶眨眼的全身动作立绘" width="1024" height="1536" loading="lazy">
+                <figcaption>举瓶眨眼</figcaption>
+              </figure>
+            </a>
+          </div>
+          <a class="rig-link" href="cast-v3/amamiya-hiiro/outfits/04/expression.png">表情差分 · 忍笑弯眼</a>
+        </article>
+        <article id="outfit-04-shirasaki-satsuki">
+          <h2 class="outfit-heading"><span lang="ja">白崎 咲月</span><small>雾玫花礼</small></h2>
+          <div class="outfit-pair">
+            <a class="portrait" href="cast-v4/shirasaki-satsuki/outfits/04/standing.png">
+              <figure>
+                <img src="cast-v4/shirasaki-satsuki/outfits/04/standing.png" alt="白崎 咲月的雾玫花礼常态全身立绘" width="1024" height="1536" loading="lazy">
+                <figcaption>常态全身</figcaption>
+              </figure>
+            </a>
+            <a class="portrait" href="cast-v4/shirasaki-satsuki/outfits/04/action.png">
+              <figure>
+                <img src="cast-v4/shirasaki-satsuki/outfits/04/action.png" alt="白崎 咲月递出桔梗的全身动作立绘" width="1024" height="1536" loading="lazy">
+                <figcaption>递出桔梗</figcaption>
+              </figure>
+            </a>
+          </div>
+          <a class="rig-link" href="cast-v4/shirasaki-satsuki/outfits/04/expression.png">表情差分 · 害羞移开视线</a>
+        </article>
+        <article id="outfit-04-kuroba-rinka">
+          <h2 class="outfit-heading"><span lang="ja">黒羽 凛花</span><small>墨玉茶歇</small></h2>
+          <div class="outfit-pair">
+            <a class="portrait" href="cast-v3/kuroba-rinka/outfits/04/standing.png">
+              <figure>
+                <img src="cast-v3/kuroba-rinka/outfits/04/standing.png" alt="黒羽 凛花的墨玉茶歇常态全身立绘" width="1024" height="1536" loading="lazy">
+                <figcaption>常态全身</figcaption>
+              </figure>
+            </a>
+            <a class="portrait" href="cast-v3/kuroba-rinka/outfits/04/action.png">
+              <figure>
+                <img src="cast-v3/kuroba-rinka/outfits/04/action.png" alt="黒羽 凛花举杯轻嗅的全身动作立绘" width="1024" height="1536" loading="lazy">
+                <figcaption>举杯轻嗅</figcaption>
+              </figure>
+            </a>
+          </div>
+          <a class="rig-link" href="cast-v3/kuroba-rinka/outfits/04/expression.png">表情差分 · 垂眸浅笑</a>
+        </article>
+      </div>
+      <p><a class="rig-link" href="https://github.com/ssttmkkw-hue/galgame-image-gen/blob/main/prompts/summer-wardrobe-04.md">衣装设计与生成提示词</a></p>
+    </section>
     <section aria-labelledby="outfits-03">
       <h1 id="outfits-03">第三套服装</h1>
       <div class="cast">
@@ -115,7 +179,24 @@
     </section>
     <section aria-labelledby="outfits-02">
       <h1 id="outfits-02">第二套服装 · 盛夏版</h1>
-      <div class="cast">
+      <div class="cast outfit-cast-four">
+        <article id="outfit-kazami-suiha">
+          <h2 class="outfit-heading"><span lang="ja">風見 翠葉</span><small>香草写生</small></h2>
+          <div class="outfit-pair">
+            <a class="portrait" href="cast-v3/kazami-suiha/outfits/02/standing.png">
+              <figure>
+                <img src="cast-v3/kazami-suiha/outfits/02/standing.png" alt="風見 翠葉的香草写生常态全身立绘" width="1024" height="1536" loading="lazy">
+                <figcaption>常态全身</figcaption>
+              </figure>
+            </a>
+            <a class="portrait" href="cast-v3/kazami-suiha/outfits/02/action.png">
+              <figure>
+                <img src="cast-v3/kazami-suiha/outfits/02/action.png" alt="風見 翠葉轻嗅薄荷的全身动作立绘" width="1024" height="1536" loading="lazy">
+                <figcaption>轻嗅薄荷</figcaption>
+              </figure>
+            </a>
+          </div>
+        </article>
         <article id="outfit-amamiya-hiiro">
           <h2 class="outfit-heading"><span lang="ja">天宮 陽彩</span><small>晴日采声</small></h2>
           <div class="outfit-pair">
@@ -169,6 +250,7 @@
         </article>
       </div>
       <p><a class="rig-link" href="https://github.com/ssttmkkw-hue/galgame-image-gen/blob/main/prompts/second-outfits.md">衣装设计与生成提示词</a></p>
+      <p><a class="rig-link" href="https://github.com/ssttmkkw-hue/galgame-image-gen/blob/main/prompts/summer-wardrobe-04.md">翠葉的衣装设计与生成提示词</a></p>
     </section>
     <section aria-labelledby="cast-v6">
       <h1 id="cast-v6">卡司 v6</h1>
